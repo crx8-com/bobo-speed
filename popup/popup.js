@@ -347,3 +347,38 @@
     if (next >= 6) showReviewWidget();
   });
 })();
+
+// === 波波倍速 Cross-Promo：用倍速的流量带其他产品 ===
+// 弹窗底部常驻“更多波波工具”区：下载助手（免费、与看视频场景最相关）+ 小红书获客助手（旗舰）
+// + 查看全部（tihub.com 矩阵页）。点一次就关掉的 × 会记下来，以后不再显示，不打扰。
+// 链接统一走 tihub.com 产品页（Chrome / Edge 两端通用，不用各找商店 GUID），带 UTM 方便在
+// Cloudflare 里看引流效果。打开方式沿用上面留评引导的 chrome.tabs.create，不新增权限。
+(() => {
+  const KEY = 'bobo_speed_crosspromo_v1';
+  const section = document.getElementById('cross-promo');
+  if (!section) return;
+
+  // 以前关过就不再显示
+  chrome.storage.local.get(KEY, (res) => {
+    if (res[KEY] && res[KEY].dismissed) {
+      section.remove();
+    }
+  });
+
+  // 关闭按钮：记下来，以后不再显示
+  const dismissBtn = document.getElementById('cross-promo-dismiss');
+  dismissBtn?.addEventListener('click', (e) => {
+    e.preventDefault();
+    e.stopPropagation();
+    chrome.storage.local.set({ [KEY]: { dismissed: true } });
+    section.remove();
+  });
+
+  // 点产品行 / 查看全部：在新标签页打开 tihub 产品页
+  section.addEventListener('click', (e) => {
+    const link = e.target?.closest?.('a[data-href]');
+    if (!link) return;
+    e.preventDefault();
+    chrome.tabs.create({ url: link.dataset.href });
+  });
+})();

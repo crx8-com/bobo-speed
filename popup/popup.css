@@ -447,3 +447,97 @@ body {
 .toast-tip.hide {
   display: none;
 }
+
+/* ================= 更多波波工具 Cross-Promo ================= */
+.cross-promo {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  padding-top: 2px;
+}
+
+.cross-promo-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.cross-promo-dismiss {
+  border: none;
+  background: none;
+  color: var(--text-sub);
+  font-size: 14px;
+  line-height: 1;
+  cursor: pointer;
+  padding: 2px 4px;
+}
+
+.cross-promo-dismiss:hover {
+  color: var(--text-main);
+}
+
+.cross-promo-list {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.cross-promo-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 8px 10px;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--border-light);
+  background: #FFFFFF;
+  text-decoration: none;
+  cursor: pointer;
+  box-shadow: var(--shadow-sm);
+  transition: all 0.18s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.cross-promo-item:hover {
+  border-color: var(--accent-cyan);
+  transform: translateY(-1px);
+  box-shadow: var(--shadow-md);
+}
+
+.cross-promo-text {
+  display: flex;
+  flex-direction: column;
+  gap: 1px;
+  min-width: 0;
+}
+
+.cross-promo-name {
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--text-main);
+}
+
+.cross-promo-desc {
+  font-size: 11px;
+  color: var(--text-muted);
+}
+
+.cross-promo-chevron {
+  font-size: 16px;
+  color: var(--text-sub);
+  flex-shrink: 0;
+}
+
+.cross-promo-more {
+  text-align: center;
+  font-size: 11px;
+  font-weight: 600;
+  color: var(--accent-cyan);
+  text-decoration: none;
+  cursor: pointer;
+  padding: 2px 0;
+}
+
+.cross-promo-more:hover {
+  color: var(--accent-blue);
+  text-decoration: underline;
+}
