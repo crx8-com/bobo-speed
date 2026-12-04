@@ -8,13 +8,13 @@
 
 [![CRX8 Ecosystem](https://img.shields.io/badge/Powered%20by-CRX8.com-2563eb?style=for-the-badge&logo=googlechrome&logoColor=white)](https://crx8.com)
 [![Chrome Web Store](https://img.shields.io/badge/Chrome%20Web%20Store-Install-4285F4?style=for-the-badge&logo=googlechrome&logoColor=white)](https://chromewebstore.google.com/detail/hefjfbkjdcnnfabcjinadgemanbkamaa)
-[![Microsoft Edge](https://img.shields.io/badge/Edge%20Add--ons-Install-0078d7?style=for-the-badge&logo=microsoftedge&logoColor=white)](https://microsoftedge.microsoft.com/addons/detail/a8638e0e-4e17-4d6e-9f61-e4fab9e750e9)
+[![Microsoft Edge](https://img.shields.io/badge/Edge%20Add--ons-Install-0078d7?style=for-the-badge&logo=microsoftedge&logoColor=white)](https://microsoftedge.microsoft.com/addons/detail/kaephlignbhbmcpgnpnbodnbphehamlh)
 [![GitHub Release](https://img.shields.io/badge/Release-Offline%20ZIP-10b981?style=for-the-badge&logo=github&logoColor=white)](https://github.com/crx8-com/bobo-speed-dev/releases)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg?style=for-the-badge)](https://opensource.org/licenses/MIT)
 
 **[CRX8 (https://crx8.com)](https://crx8.com)** Official Open Source Project • Modern Manifest V3 HTML5 Video Speed Controller for Chrome, Edge, and Chromium-based browsers.
 
-[🌐 Visit CRX8 Hub](https://crx8.com) • [🚀 Install from Chrome Web Store (Recommended)](https://chromewebstore.google.com/detail/hefjfbkjdcnnfabcjinadgemanbkamaa) • [⚡ Install from Edge Add-ons](https://microsoftedge.microsoft.com/addons/detail/a8638e0e-4e17-4d6e-9f61-e4fab9e750e9) • [📦 Offline ZIP Download](https://github.com/crx8-com/bobo-speed-dev/releases)
+[🌐 Visit CRX8 Hub](https://crx8.com) • [🚀 Install from Chrome Web Store (Recommended)](https://chromewebstore.google.com/detail/hefjfbkjdcnnfabcjinadgemanbkamaa) • [⚡ Install from Edge Add-ons](https://microsoftedge.microsoft.com/addons/detail/kaephlignbhbmcpgnpnbodnbphehamlh) • [📦 Offline ZIP Download](https://github.com/crx8-com/bobo-speed-dev/releases)
 
 </div>
 

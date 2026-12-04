@@ -266,7 +266,7 @@
   const KEY = 'bobo_speed_review_v1';
   const COOLDOWN = 7 * 24 * 60 * 60 * 1000;
   const CHROME_URL = 'https://chromewebstore.google.com/detail/hefjfbkjdcnnfabcjinadgemanbkamaa/reviews';
-  const EDGE_URL = 'https://microsoftedge.microsoft.com/addons/detail/a8638e0e-4e17-4d6e-9f61-e4fab9e750e9';
+  const EDGE_URL = 'https://microsoftedge.microsoft.com/addons/detail/kaephlignbhbmcpgnpnbodnbphehamlh';
   const ACCENT = '#0ea5e9';
   const TITLE = '⚡ 波波倍速用得顺手吗？';
   const DESC = '纯净无广告、开源免费，给个 5 星好评就是最大的支持！';

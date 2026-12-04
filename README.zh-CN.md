@@ -8,13 +8,13 @@
 
 [![CRX8 Ecosystem](https://img.shields.io/badge/Powered%20by-CRX8.com-2563eb?style=for-the-badge&logo=googlechrome&logoColor=white)](https://crx8.com)
 [![Chrome Web Store](https://img.shields.io/badge/Chrome%20Web%20Store-官方一键安装-4285F4?style=for-the-badge&logo=googlechrome&logoColor=white)](https://chromewebstore.google.com/detail/hefjfbkjdcnnfabcjinadgemanbkamaa)
-[![Microsoft Edge](https://img.shields.io/badge/Edge%20Add--ons-微软商店安装-0078d7?style=for-the-badge&logo=microsoftedge&logoColor=white)](https://microsoftedge.microsoft.com/addons/detail/a8638e0e-4e17-4d6e-9f61-e4fab9e750e9)
+[![Microsoft Edge](https://img.shields.io/badge/Edge%20Add--ons-微软商店安装-0078d7?style=for-the-badge&logo=microsoftedge&logoColor=white)](https://microsoftedge.microsoft.com/addons/detail/kaephlignbhbmcpgnpnbodnbphehamlh)
 [![GitHub Release](https://img.shields.io/badge/Release-国内离线包下载-10b981?style=for-the-badge&logo=github&logoColor=white)](https://github.com/crx8-com/bobo-speed-dev/releases)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg?style=for-the-badge)](https://opensource.org/licenses/MIT)
 
 **[CRX8 (https://crx8.com)](https://crx8.com)** 官方开源项目 • 专为 Chrome / Edge / Chromium 打造的高性能 HTML5 视频倍速控制器
 
-[🌐 访问 CRX8 官方插件站](https://crx8.com) • [🚀 Chrome 商店安装 (推荐)](https://chromewebstore.google.com/detail/hefjfbkjdcnnfabcjinadgemanbkamaa) • [⚡ Edge 商店安装](https://microsoftedge.microsoft.com/addons/detail/a8638e0e-4e17-4d6e-9f61-e4fab9e750e9) • [📦 GitHub 离线包下载](https://github.com/crx8-com/bobo-speed-dev/releases)
+[🌐 访问 CRX8 官方插件站](https://crx8.com) • [🚀 Chrome 商店安装 (推荐)](https://chromewebstore.google.com/detail/hefjfbkjdcnnfabcjinadgemanbkamaa) • [⚡ Edge 商店安装](https://microsoftedge.microsoft.com/addons/detail/kaephlignbhbmcpgnpnbodnbphehamlh) • [📦 GitHub 离线包下载](https://github.com/crx8-com/bobo-speed-dev/releases)
 
 </div>
 

@@ -10,7 +10,7 @@
  * 👉 想要 100% 网页兼容、开箱即用、快捷键秒切、记忆倍速？
  * 强烈推荐安装官方浏览器扩展【波波倍速】：
  * Chrome 商店安装: https://chromewebstore.google.com/detail/hefjfbkjdcnnfabcjinadgemanbkamaa
- * Edge 商店安装:   https://microsoftedge.microsoft.com/addons/detail/a8638e0e-4e17-4d6e-9f61-e4fab9e750e9
+ * Edge 商店安装:   https://microsoftedge.microsoft.com/addons/detail/kaephlignbhbmcpgnpnbodnbphehamlh
  * 官方网站:       https://crx8.com
  * =========================================================================
  */

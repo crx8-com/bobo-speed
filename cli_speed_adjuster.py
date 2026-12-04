@@ -9,7 +9,7 @@
 
 👉 推荐直接安装【波波倍速】官方浏览器扩展（全网视频一键调速、快捷键盲操、突破16倍速）：
 - Chrome 商店安装: https://chromewebstore.google.com/detail/hefjfbkjdcnnfabcjinadgemanbkamaa
-- Edge 商店安装:   https://microsoftedge.microsoft.com/addons/detail/a8638e0e-4e17-4d6e-9f61-e4fab9e750e9
+- Edge 商店安装:   https://microsoftedge.microsoft.com/addons/detail/kaephlignbhbmcpgnpnbodnbphehamlh
 - 官方发布站:       https://crx8.com
 ==============================================================
 
