@@ -1,0 +1,392 @@
+{
+  "extName": {
+    "message": "動画倍速16倍/音量増幅/ABリピート/PiP対応-BoBo",
+    "description": "拡張機能の表示名"
+  },
+  "shortName": {
+    "message": "BoBo Speed",
+    "description": "拡張機能の短い名前"
+  },
+  "extDesc": {
+    "message": "HTML5動画を0.1倍〜16倍まで自由自在に倍速再生！長押し一時倍速、音量300%増幅、夜間コンプレッサー、A-Bリピート、PiPに対応。オンライン学習や動画視聴の時短に最適。",
+    "description": "拡張機能の説明"
+  },
+  "popupTitle": {
+    "message": "BoBo Speed"
+  },
+  "statusReady": {
+    "message": "準備完了"
+  },
+  "statusUnconnected": {
+    "message": "未接続"
+  },
+  "statusSystemPage": {
+    "message": "システムページ"
+  },
+  "statusPlaying": {
+    "message": "メディア再生中"
+  },
+  "statusPageReady": {
+    "message": "ページ準備完了"
+  },
+  "toggleExtTitle": {
+    "message": "拡張機能の有効化/無効化"
+  },
+  "extEnabledTitle": {
+    "message": "有効 (クリックで無効化)"
+  },
+  "extDisabledTitle": {
+    "message": "無効 (クリックで有効化)"
+  },
+  "openOptionsTitle": {
+    "message": "詳細設定"
+  },
+  "speedLabel": {
+    "message": "再生速度"
+  },
+  "decreaseSpeedTitle": {
+    "message": "0.1× 減速"
+  },
+  "increaseSpeedTitle": {
+    "message": "0.1× 加速"
+  },
+  "resetSpeedTitle": {
+    "message": "1.0× 通常速度にリセット"
+  },
+  "resetSpeedText": {
+    "message": "1.00× 標準"
+  },
+  "quickPresetsTitle": {
+    "message": "クイックプリセット"
+  },
+  "rewind10sTitle": {
+    "message": "10秒戻す"
+  },
+  "forward10sTitle": {
+    "message": "10秒進む"
+  },
+  "toggleHudTitle": {
+    "message": "コントローラーの表示/非表示"
+  },
+  "toggleHudText": {
+    "message": "オーバーレイ"
+  },
+  "toastSpeed": {
+    "message": "速度: $1×"
+  },
+  "toastReset": {
+    "message": "1.00× 通常速度にリセットしました"
+  },
+  "toastSwitched": {
+    "message": "$1× に切り替えました"
+  },
+  "toastRewind10": {
+    "message": "10秒戻しました ⏪"
+  },
+  "toastForward10": {
+    "message": "10秒進みました ⏩"
+  },
+  "toastToggleHud": {
+    "message": "コントローラー表示を切り替えました"
+  },
+  "toastExtActivated": {
+    "message": "拡張機能を有効にしました"
+  },
+  "toastExtDisabled": {
+    "message": "無効化しました (再読み込みで反映)"
+  },
+  "reviewTitle": {
+    "message": "⚡ BoBo Speed は快適ですか？"
+  },
+  "reviewDesc": {
+    "message": "広告なし・無料オープンソース。★5レビューで応援してください！"
+  },
+  "reviewDescSaved": {
+    "message": "これまでに $MIN$ 分節約しました。広告なし・オープンソース。★5 のレビューが一番の応援です！",
+    "placeholders": {
+      "min": {
+        "content": "$1"
+      }
+    }
+  },
+  "reviewDescSavedHours": {
+    "message": "これまでに $HOURS$ 時間節約しました。広告なし・オープンソース。★5 のレビューが一番の応援です！",
+    "placeholders": {
+      "hours": {
+        "content": "$1"
+      }
+    }
+  },
+  "reviewDescSavedDays": {
+    "message": "これまでに $DAYS$ 日分節約しました。広告なし・オープンソース。★5 のレビューが一番の応援です！",
+    "placeholders": {
+      "days": {
+        "content": "$1"
+      }
+    }
+  },
+  "reviewDismissTitle": {
+    "message": "今後表示しない"
+  },
+  "reviewRateBtn": {
+    "message": "⭐ ★5を付ける"
+  },
+  "reviewRateBtnTwoStep": {
+    "message": "👍 快適です！"
+  },
+  "reviewIssueBtn": {
+    "message": "💬 問題がある"
+  },
+  "reviewLaterBtn": {
+    "message": "後で"
+  },
+  "reviewOptionsBtn": {
+    "message": "設定 / フィードバック"
+  },
+  "reviewCloseBtn": {
+    "message": "閉じる"
+  },
+  "reviewIssueDesc": {
+    "message": "ご不便をおかけします。support@tihub.com までご連絡いただくか、設定から診断ログをご確認いただけます。"
+  },
+  "optionsPageTitle": {
+    "message": "BoBo Speed - 設定"
+  },
+  "brandTag": {
+    "message": "動画再生速度コントローラー"
+  },
+  "saveBtnTitle": {
+    "message": "変更をすべて保存"
+  },
+  "saveBtnText": {
+    "message": "設定を保存"
+  },
+  "prefSectionTitle": {
+    "message": "基本設定"
+  },
+  "prefSectionDesc": {
+    "message": "再生設定、速度の記憶、キーボードの排他制御を設定します"
+  },
+  "rememberSpeedTitle": {
+    "message": "再生速度を記憶"
+  },
+  "rememberSpeedDesc": {
+    "message": "最後に使用した再生速度を新しく開く動画に自動適用します。"
+  },
+  "audioBooleanTitle": {
+    "message": "音声要素も対象にする"
+  },
+  "audioBooleanDesc": {
+    "message": "Webページ上の <audio> 要素でも速度コントローラーを有効にします。"
+  },
+  "startHiddenTitle": {
+    "message": "コントローラーをデフォルトで非表示"
+  },
+  "startHiddenDesc": {
+    "message": "ページ読み込み時は非表示にし、ショートカット押下時のみ表示します。"
+  },
+  "exclusiveKeysTitle": {
+    "message": "ショートカット排他モード"
+  },
+  "exclusiveKeysDesc": {
+    "message": "キーイベントの伝播を止め、サイト標準のショートカットとの競合を防ぎます。"
+  },
+  "shortcutsSectionTitle": {
+    "message": "ショートカット"
+  },
+  "shortcutsSectionDesc": {
+    "message": "入力欄をクリックして任意のキーを押すと変更できます。Backspace または Esc でクリアします。"
+  },
+  "addShortcutTitle": {
+    "message": "カスタムショートカットを追加"
+  },
+  "addShortcutText": {
+    "message": "ショートカット追加"
+  },
+  "colAction": {
+    "message": "アクション"
+  },
+  "colKey": {
+    "message": "ショートカット"
+  },
+  "colVal": {
+    "message": "値 / ステップ"
+  },
+  "colDel": {
+    "message": "削除"
+  },
+  "actionSlower": {
+    "message": "減速 (Slower)"
+  },
+  "actionFaster": {
+    "message": "加速 (Faster)"
+  },
+  "actionRewind": {
+    "message": "巻き戻し (Rewind)"
+  },
+  "actionAdvance": {
+    "message": "早送り (Advance)"
+  },
+  "actionReset": {
+    "message": "通常速度 1.0x (Reset)"
+  },
+  "actionFast": {
+    "message": "お気に入り速度 (Preferred speed)"
+  },
+  "actionMuted": {
+    "message": "ミュート (Mute)"
+  },
+  "actionSofter": {
+    "message": "音量を下げる (Decrease volume)"
+  },
+  "actionLouder": {
+    "message": "音量を上げる (Increase volume)"
+  },
+  "actionPause": {
+    "message": "再生/一時停止 (Pause)"
+  },
+  "actionMark": {
+    "message": "マーカー設定 (Set marker)"
+  },
+  "actionJump": {
+    "message": "マーカーへ移動 (Jump to marker)"
+  },
+  "actionDisplay": {
+    "message": "コントローラー表示切替 (Toggle)"
+  },
+  "placeholderPressKey": {
+    "message": "キーを入力"
+  },
+  "placeholderValue": {
+    "message": "値 (0.10)"
+  },
+  "placeholderSiteRule": {
+    "message": "youtube.com または /正規表現/"
+  },
+  "placeholderGlobal": {
+    "message": "(グローバル)"
+  },
+  "errInvalidRegex": {
+    "message": "エラー: サイトルールの正規表現が無効です: \"$1\""
+  },
+  "errSpeedRange": {
+    "message": "エラー: \"$1\" の速度は $2 から $3 の間で指定してください。"
+  },
+  "errCssSyntax": {
+    "message": "エラー: CSS に構文エラーがあります。修正してください。"
+  },
+  "errCssLimit": {
+    "message": "エラー: CSS が 8KB 上限 ($1KB) を超えています。"
+  },
+  "errSaveFailed": {
+    "message": "エラー: 設定の保存に失敗しました"
+  },
+  "errSaveException": {
+    "message": "設定保存エラー: $1"
+  },
+  "errLoadOptions": {
+    "message": "設定読み込みエラー: $1"
+  },
+  "statusRestoringDefaults": {
+    "message": "デフォルト設定を復元中..."
+  },
+  "statusDefaultsRestored": {
+    "message": "デフォルト設定を復元しました"
+  },
+  "errRestoreDefaults": {
+    "message": "復元エラー: $1"
+  },
+  "statusExported": {
+    "message": "設定をエクスポートしました"
+  },
+  "errExport": {
+    "message": "エクスポートエラー: $1"
+  },
+  "statusImported": {
+    "message": "設定をインポートしました"
+  },
+  "errImport": {
+    "message": "インポート失敗: $1"
+  },
+  "errInvalidJson": {
+    "message": "有効な JSON ファイルではありません"
+  },
+  "errInvalidSettingsFile": {
+    "message": "設定ファイルの形式が正しくありません"
+  },
+  "errImportWrite": {
+    "message": "インポートした設定の保存に失敗しました"
+  },
+  "actionTemporarySpeed": {
+    "message": "長押し一時倍速 (Hold speed)"
+  },
+  "actionPip": {
+    "message": "ピクチャインピクチャ (PiP)"
+  },
+  "actionCinema": {
+    "message": "シネマモード (Cinema)"
+  },
+  "actionLoop": {
+    "message": "A-B リピート (Loop)"
+  },
+  "btnPipText": {
+    "message": "PiP"
+  },
+  "btnPipTitle": {
+    "message": "ピクチャインピクチャ切替"
+  },
+  "btnCinemaText": {
+    "message": "シネマ"
+  },
+  "btnCinemaTitle": {
+    "message": "シネマ暗幕の切替"
+  },
+  "btnLoopATitle": {
+    "message": "ループ開始点 A を設定"
+  },
+  "btnLoopBTitle": {
+    "message": "ループ終了点 B を設定"
+  },
+  "btnLoopClearTitle": {
+    "message": "A-B ループを解除"
+  },
+  "audioBoostTitle": {
+    "message": "オーディオ強化"
+  },
+  "audioCompressorText": {
+    "message": "夜間圧縮"
+  },
+  "audioCompressorTitle": {
+    "message": "夜間モード：音量の大小を均一化"
+  },
+  "audioMonoText": {
+    "message": "モノラル"
+  },
+  "audioMonoTitle": {
+    "message": "ステレオをモノラルに統合"
+  },
+  "audioResetTitle": {
+    "message": "オーディオ設定をリセット"
+  },
+  "toastPip": {
+    "message": "ピクチャインピクチャを切り替えました"
+  },
+  "toastCinema": {
+    "message": "シネマモードを切り替えました"
+  },
+  "toastLoopA": {
+    "message": "ループ開始点 A を設定"
+  },
+  "toastLoopB": {
+    "message": "終了点 B を設定しループ開始"
+  },
+  "toastLoopClear": {
+    "message": "A-B ループを解除しました"
+  },
+  "toastAudioReset": {
+    "message": "オーディオ設定をリセットしました"
+  },
+  "openSidePanelTitle": {
+    "message": "サイドパネルで開く"
+  }
+}

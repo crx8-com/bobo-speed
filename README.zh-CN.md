@@ -1,0 +1,136 @@
+# ⚡ 波波倍速 (BoBo Speed) - 全网视频倍速播放器与网页加速器
+
+<div align="center">
+
+<p>
+  <a href="README.md">English</a> | <strong>简体中文</strong>
+</p>
+
+[![CRX8 Ecosystem](https://img.shields.io/badge/Powered%20by-CRX8.com-2563eb?style=for-the-badge&logo=googlechrome&logoColor=white)](https://crx8.com)
+[![Chrome Web Store](https://img.shields.io/badge/Chrome%20Web%20Store-官方一键安装-4285F4?style=for-the-badge&logo=googlechrome&logoColor=white)](https://chromewebstore.google.com/detail/hefjfbkjdcnnfabcjinadgemanbkamaa)
+[![Microsoft Edge](https://img.shields.io/badge/Edge%20Add--ons-微软商店安装-0078d7?style=for-the-badge&logo=microsoftedge&logoColor=white)](https://microsoftedge.microsoft.com/addons/detail/kaephlignbhbmcpgnpnbodnbphehamlh)
+[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg?style=for-the-badge)](https://opensource.org/licenses/MIT)
+
+**[CRX8 (https://crx8.com)](https://crx8.com)** 官方开源项目 • 专为 Edge / Chrome / Chromium 打造的高性能 HTML5 视频倍速控制器与声音增强扩展
+
+[🌐 访问 CRX8 官方插件站](https://crx8.com) • [⚡ Edge 商店安装 (推荐)](https://microsoftedge.microsoft.com/addons/detail/kaephlignbhbmcpgnpnbodnbphehamlh) • [🚀 Chrome 商店安装](https://chromewebstore.google.com/detail/hefjfbkjdcnnfabcjinadgemanbkamaa)
+
+<br />
+
+<img src="docs/promo/zh_CN/hero-1280x800.png" alt="波波倍速 - 视频倍速与声音增强" width="760" />
+
+</div>
+
+---
+
+> [!TIP]
+> **🚀 针对 2026 全网最新网页播放器持续优化维护**：彻底突破网页播放器原生最高仅 2.0x 的硬编码限制！支持 `0.1x ~ 16.0x` 任意无级调速、键盘快捷键盲操、快进快退与**浏览器图标角标（Live Badge）毫秒级联动**。无论是 B站追番、YouTube 高清学习、高校网课刷课（慕课/学习通/智慧树/高校邦），还是夸克/百度网盘在线视频，一键极速起飞！
+
+---
+
+### 💡 快速上手：选择适合您的调速方案
+
+| 方案 | 适合人群 | 功能亮点与局限 | 操作途径 |
+| :--- | :--- | :--- | :--- |
+| **🥇 浏览器扩展 (强烈推荐)** | 大学生刷课 / 考研备考 / 自媒体运营 / 全网追剧极客 | **100% 网页兼容**、无视跨域 iframe/ShadowDOM 限制、**全套全局快捷键**盲操、记忆倍速、**图标右上角实时速度角标** | [👉 点击前往 Chrome 商店一键安装](https://chromewebstore.google.com/detail/hefjfbkjdcnnfabcjinadgemanbkamaa)<br>[👉 国内用户前往 Edge 商店安装](https://microsoftedge.microsoft.com/addons/detail/kaephlignbhbmcpgnpnbodnbphehamlh) |
+| **🥈 控制台/书签脚本 (临时体验)** | 前端开发者 / 极客免安装体验 | 免安装插件，但**每次页面刷新/切集直接失效**，遇到跨域 iframe 网课**报错无法穿透**，且无快捷键支持 | 复制运行 [`quick_speed.js`](quick_speed.js) 中的代码或书签脚本 |
+| **🥉 本地 Python CLI (离线压制)** | 视频剪辑师 / 自动化脚本爱好者 | 仅支持**已下载到本地**的视频文件批量压制变速，需安装 Python 3 与 FFmpeg 环境 | 运行 `python3 cli_speed_adjuster.py -i <视频目录> -s 2.0` |
+
+---
+
+### 🆚 为什么选择波波倍速？（与其他调速工具深度对比）
+
+| 功能特性 | 几年前老旧未维护插件 (如经典原版) | 浏览器 F12 控制台 / Bookmarklet | 波波倍速 (BoBo Speed - 本扩展) |
+| :--- | :--- | :--- | :--- |
+| **UI 交互美学** | ❌ 停留在十年前粗暴表单，排版杂乱 | ❌ 无任何可视化 UI 界面 | ✅ **现代亮色科技风 (Light Tech-Chic)** Bento 极简卡片面板 |
+| **图标实时角标 (Live Badge)** | ❌ 无角标显示，无法感知当前倍速 | ❌ 不支持 | ✅ **右上角图标毫秒级同步当前倍速** (如 `1.5`, `2.0`, `16`) |
+| **Mini Media Hub 动态弹窗** | ❌ 静态灰色方块，无播放状态反馈 | ❌ 不支持 | ✅ **等宽 HUD 数码读数、连接感知呼吸灯、0.1 步进胶囊** |
+| **跨域与复杂沙箱穿透** | ⚠️ 遇到部分嵌套 iframe / ShadowDOM 失效 | ❌ 彻底失效报错 | ✅ **双层 Isolated/Main 架构，稳定穿透各类网页播放器** |
+| **快捷键盲操体验** | ⚠️ 快捷键录制繁琐，易与网页原生冲突 | ❌ 无键盘快捷键操控 | ✅ **Cyber 键帽快捷键中心，D/S/R/G/Z/X 毫秒响应** |
+| **代码与运行开销** | ⚠️ 积攒数年冗余历史补丁与过时代码 | - | ✅ **原生零依赖架构，体积仅 ~400KB，0 内存浪费** |
+
+---
+
+## 🌟 核心特性与亮点
+
+1. **实时倍速图标角标 (Badge 联动)**
+   * 对标 *Global Speed*，在浏览器右上角扩展图标上实时呈现当前视频的播放倍速（如 `1.0`、`1.5`、`2.0`、`1.25`、`16` 等）。
+   * 采用高对比度科技亮青蓝底色（`#0EA5E9`），支持在弹窗滑块、网页快捷键调速或切换标签页时毫秒级自动同步。
+
+2. **现代化亮色科技风 Popup 弹窗 (Mini Media Hub)**
+   * **动态连接感知灯**：绿色脉冲灯提示“媒体播放中”，青蓝灯提示“页面就绪”，灰度提示“系统页面”。
+   * **超大 HUD 数码读数**：等宽数码字体展示当前倍速，支持 `0.25× ~ 4.00×` 无级平滑拖拽滑杆。
+   * **步进微调与原速复位**：自带 `-0.1` / `+0.1` 触控胶囊，一键归位 `1.00×` 原速。
+   * **快捷媒体动作与观影工具箱**：内置快退 10 秒（⏪）、快进 10 秒（⏩）、显隐悬浮窗（👁️）、**一键画中画（PiP）**、**影院聚光灯暗幕**以及 **A-B 片段循环**（`A` / `B` / `×`）。
+   * **轻量声音增强（Audio Enhancer）**：支持 **100%~300% 音量放大**、**夜间压缩模式**（压低突发高音、抬高人声）及**单声道合并**。
+   * **侧边栏常驻（Side Panel）**：支持将控制面板固定在 Edge / Chrome 右侧边栏，看课调速无需反复开关弹窗。
+
+3. **精致流畅的 Options 设置中心与 10 国语言支持**
+   * **内置 10 国语言**：英语（默认）、简体中文、繁体中文、日语、韩语、德语、法语、西班牙语、葡萄牙语（巴西）、俄语。
+   * **现代 iOS/macOS 风格 Switch 开关**：优雅管理记忆倍速、音频调速、默认隐藏浮层及独占按键模式。
+   * **Cyber 键帽快捷键中心**：内置 10 组常用默认快捷键（含 `[H]` 按住临时倍速），点击键帽即可重新录制。
+
+---
+
+## ⌨️ 默认快捷键一览
+
+| 动作 | 默认按键 | 功能说明 |
+| :--- | :---: | :--- |
+| **增加速度** | `D` | 每次递增 0.1× 倍速（长按连续加速） |
+| **减慢速度** | `S` | 每次递减 0.1× 倍速 |
+| **恢复原速** | `R` | 一键重置为 1.00× 正常播放 |
+| **切换预设速度** | `G` | 快速切到常用速度（默认 1.8×，可在设置自定义） |
+| **快退视频** | `Z` | 倒退 10 秒（时间跨度可在设置修改） |
+| **快进视频** | `X` | 快进 10 秒 |
+| **显隐悬浮窗** | `V` | 隐藏或唤出视频左上角的悬浮控制球 |
+| **按住临时倍速** | `H` | 长按期间临时 3.0× 加速，松开立即恢复原速 |
+| **静音开关** | `M` | 一键静音 / 解除静音 |
+| **暂停/播放** | `P` | 媒体播放与暂停切换 |
+
+---
+
+## 📦 安装
+
+请从官方商店安装，可自动获取更新：
+
+- **Chrome**：[Chrome 网上应用店](https://chromewebstore.google.com/detail/hefjfbkjdcnnfabcjinadgemanbkamaa)
+- **Microsoft Edge**：[Edge 外接程序商店](https://microsoftedge.microsoft.com/addons/detail/kaephlignbhbmcpgnpnbodnbphehamlh)
+
+> 国内打不开 Chrome 商店的用户，推荐使用 Edge 浏览器，从 Edge 外接程序商店安装，国内可以直接访问。
+
+---
+
+## 🛠️ 免安装小脚本
+
+### 1. 网页控制台与书签脚本 (`quick_speed.js`)
+不想安装任何工具时，可在浏览器按 `F12` 打开开发者控制台（Console），粘贴运行：
+```javascript
+document.querySelectorAll('video').forEach(v => v.playbackRate = 2.0);
+```
+> *注：该方法在页面跳转或遇到跨域嵌入视频时失效，日常使用建议直接安装波波倍速扩展。*
+
+### 2. 本地视频批量压制 CLI (`cli_speed_adjuster.py`)
+针对已下载到本地的网课录像或会议视频，可利用单文件 Python 脚本批量变速导出：
+```bash
+# 单视频转 2.0x 倍速
+python3 cli_speed_adjuster.py -i input.mp4 -s 2.0
+
+# 整个网课视频目录批量转换为 1.5x 倍速并导出到指定文件夹
+python3 cli_speed_adjuster.py -i ./网课视频/ -s 1.5 -o ./倍速导出/
+```
+
+---
+
+## 🎯 深度适配的热门场景与网站 (SEO 覆盖)
+
+- 🎓 **高校网课与在线慕课**：中国大学MOOC (icourse163)、超星尔雅/学习通、智慧树 (Zhihuishu)、高校邦、学堂在线等平台突破播放器倍速锁。
+- 📺 **综合视频与弹幕网站**：Bilibili (B站)、YouTube、爱奇艺、腾讯视频、优酷、AcFun、TikTok、Twitter/X。
+- 💾 **云盘与离线播放**：夸克网盘、百度网盘网页版、阿里云盘、115网盘等在线视频 16x 极速追剧。
+- 💼 **办公录屏与技术讲座**：Zoom 会议录像、腾讯会议录播、B站科技公开课、网易云课堂。
+
+---
+
+## 📄 License
+
+This project is licensed under the [MIT License](LICENSE).  
+Part of the open-source browser extension ecosystem at [CRX8.com](https://crx8.com).
