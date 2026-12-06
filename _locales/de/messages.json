@@ -388,5 +388,26 @@
   },
   "openSidePanelTitle": {
     "message": "In Seitenleiste öffnen"
+  },
+  "matrixTitle": {
+    "message": "More Free Tools by BoBo"
+  },
+  "matrixDesc": {
+    "message": "Open-source, ad-free browser extensions by the same developer."
+  },
+  "matrixXinsName": {
+    "message": "XinsSaver"
+  },
+  "matrixXinsDesc": {
+    "message": "1-click HD video & photo downloader for X, Instagram & Threads."
+  },
+  "matrixDlName": {
+    "message": "BoBo Downloader"
+  },
+  "matrixDlDesc": {
+    "message": "Batch download original media & posts from Patreon, Fanbox & Fantia."
+  },
+  "matrixGetBtn": {
+    "message": "Get ↗"
   }
 }

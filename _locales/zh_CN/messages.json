@@ -388,5 +388,26 @@
   },
   "openSidePanelTitle": {
     "message": "在侧边栏打开"
+  },
+  "matrixTitle": {
+    "message": "更多开源免费工具"
+  },
+  "matrixDesc": {
+    "message": "同一作者维护的无广告、零追踪扩展矩阵。"
+  },
+  "matrixXinsName": {
+    "message": "XinsSaver"
+  },
+  "matrixXinsDesc": {
+    "message": "一键保存 X (Twitter)、Instagram 与 Threads 高清视频与图片。"
+  },
+  "matrixDlName": {
+    "message": "波波存图 (BoBo Downloader)"
+  },
+  "matrixDlDesc": {
+    "message": "批量下载 Patreon、Pixiv Fanbox、Fantia 原图与视频。"
+  },
+  "matrixGetBtn": {
+    "message": "获取 ↗"
   }
 }

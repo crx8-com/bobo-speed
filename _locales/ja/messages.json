@@ -388,5 +388,26 @@
   },
   "openSidePanelTitle": {
     "message": "サイドパネルで開く"
+  },
+  "matrixTitle": {
+    "message": "開発者の他の無料拡張機能"
+  },
+  "matrixDesc": {
+    "message": "広告なし・トラッキングなしのオープンソース拡張機能。"
+  },
+  "matrixXinsName": {
+    "message": "XinsSaver"
+  },
+  "matrixXinsDesc": {
+    "message": "X (Twitter)・Instagram・Threads の高画質動画や画像をワンクリック保存。"
+  },
+  "matrixDlName": {
+    "message": "BoBo Downloader"
+  },
+  "matrixDlDesc": {
+    "message": "Patreon・Pixiv Fanbox・Fantia の原画や動画を一括ダウンロード。"
+  },
+  "matrixGetBtn": {
+    "message": "入手 ↗"
   }
 }

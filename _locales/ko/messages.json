@@ -388,5 +388,26 @@
   },
   "openSidePanelTitle": {
     "message": "사이드 패널에서 열기"
+  },
+  "matrixTitle": {
+    "message": "개발자의 다른 무료 확장 프로그램"
+  },
+  "matrixDesc": {
+    "message": "광고 및 추적 없는 오픈소스 브라우저 확장 프로그램."
+  },
+  "matrixXinsName": {
+    "message": "XinsSaver"
+  },
+  "matrixXinsDesc": {
+    "message": "X(Twitter), Instagram, Threads 고화질 동영상/이미지 원클릭 저장."
+  },
+  "matrixDlName": {
+    "message": "BoBo Downloader"
+  },
+  "matrixDlDesc": {
+    "message": "Patreon, Pixiv Fanbox, Fantia 원본 이미지 및 동영상 일괄 다운로드."
+  },
+  "matrixGetBtn": {
+    "message": "설치 ↗"
   }
 }

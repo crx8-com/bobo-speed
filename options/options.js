@@ -2023,3 +2023,10 @@ meet.google.com`.replace(regStrip, ""),
     });
   });
 })();
+
+document.addEventListener("DOMContentLoaded", () => {
+  const isEdge = /\bEdg\//.test(navigator.userAgent);
+  document.querySelectorAll("a[data-chrome][data-edge]").forEach((a) => {
+    a.href = isEdge ? a.dataset.edge : a.dataset.chrome;
+  });
+});
