@@ -13,7 +13,7 @@
 
 **[CRX8 (https://crx8.com)](https://crx8.com)** 官方开源项目 • 专为 Edge / Chrome / Chromium 打造的高性能 HTML5 视频倍速控制器与声音增强扩展
 
-[🌐 访问 CRX8 官方插件站](https://crx8.com) • [⚡ Edge 商店安装 (推荐)](https://microsoftedge.microsoft.com/addons/detail/kaephlignbhbmcpgnpnbodnbphehamlh) • [🚀 Chrome 商店安装](https://chromewebstore.google.com/detail/hefjfbkjdcnnfabcjinadgemanbkamaa)
+[🌐 官网与倍速教程 (TIHUB)](https://tihub.com/speed) • [🧩 CRX8 插件站](https://crx8.com) • [⚡ Edge 商店安装 (推荐)](https://microsoftedge.microsoft.com/addons/detail/kaephlignbhbmcpgnpnbodnbphehamlh) • [🚀 Chrome 商店安装](https://chromewebstore.google.com/detail/hefjfbkjdcnnfabcjinadgemanbkamaa)
 
 <br />
 
