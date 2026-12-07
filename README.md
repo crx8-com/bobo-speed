@@ -98,6 +98,12 @@ Install from the official store to get automatic updates:
 
 > If Chrome Web Store is not reachable in your region, use Microsoft Edge and install from Edge Add-ons. Edge Add-ons is available without restrictions in most regions, including mainland China.
 
+### 🔒 Security Audit & Offline Installation (via CRX8)
+
+- **Verify Permissions & Source Code**: Inspect our Manifest V3 permissions or unpack the official store package into a `.zip` directly online (no login required) using [CRX8 Extension Source Viewer](https://crx8.com/tools/chrome-extension-source-viewer) or [CRX8 Permission Checker](https://crx8.com/tools/extension-permission-checker).
+- **Offline Edge / Chrome Install**: Need to install offline on `edge://extensions` or `chrome://extensions`? Download the official `.crx` or unpacked `.zip` package via [CRX8 Edge CRX Downloader](https://crx8.com/tools/edge-crx-downloader).
+
+
 ---
 
 ## 🛠️ Free Standalone Scripts
