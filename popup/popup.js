@@ -56,7 +56,11 @@
     const configBtn = document.querySelector("#config");
     const sidePanelBtn = document.querySelector("#btn-sidepanel");
     const isSidePanelMode = window.location.search.includes("mode=sidepanel");
-    if (isSidePanelMode && sidePanelBtn) {
+    const hasSidePanelApi = Boolean(
+      chrome.sidePanel?.open ||
+      (typeof browser !== "undefined" && browser.sidebarAction?.open)
+    );
+    if ((isSidePanelMode || !hasSidePanelApi) && sidePanelBtn) {
       sidePanelBtn.style.display = "none";
     }
     const statusElement = document.querySelector("#status");
@@ -352,6 +356,9 @@
               await chrome.sidePanel.open({ windowId: win.id });
               window.close();
             }
+          } else if (typeof browser !== "undefined" && browser.sidebarAction?.open) {
+            await browser.sidebarAction.open();
+            window.close();
           }
         } catch {
         }
