@@ -430,5 +430,11 @@
   },
   "whatsNewLink": {
     "message": "更新履歴 ↗"
+  },
+  "matrixXhsName": {
+    "message": "RedNote (小紅書) ダウンローダー"
+  },
+  "matrixXhsDesc": {
+    "message": "RedNote の透かしなし高画質画像・1080P 動画・Live Photo を一括保存。"
   }
 }

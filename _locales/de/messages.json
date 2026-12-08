@@ -430,5 +430,11 @@
   },
   "whatsNewLink": {
     "message": "What's new ↗"
+  },
+  "matrixXhsName": {
+    "message": "RedNote Downloader"
+  },
+  "matrixXhsDesc": {
+    "message": "HD-Fotos, 1080P-Videos & Live Photos ohne Wasserzeichen von RedNote laden."
   }
 }

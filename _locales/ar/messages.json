@@ -430,5 +430,11 @@
   },
   "whatsNewLink": {
     "message": "What's new ↗"
+  },
+  "matrixXhsName": {
+    "message": "RedNote Downloader"
+  },
+  "matrixXhsDesc": {
+    "message": "تنزيل صور HD وفيديوهات 1080P وLive Photo بدون علامة مائية من RedNote."
   }
 }

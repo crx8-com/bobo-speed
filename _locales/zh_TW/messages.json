@@ -430,5 +430,11 @@
   },
   "whatsNewLink": {
     "message": "更新日誌 ↗"
+  },
+  "matrixXhsName": {
+    "message": "波波小紅書下載助手 (RedNote)"
+  },
+  "matrixXhsDesc": {
+    "message": "一鍵儲存小紅書無浮水印原圖、1080P 影片與 Live Photo 實況照片。"
   }
 }

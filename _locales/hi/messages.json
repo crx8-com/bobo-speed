@@ -430,5 +430,11 @@
   },
   "whatsNewLink": {
     "message": "What's new ↗"
+  },
+  "matrixXhsName": {
+    "message": "RedNote Downloader"
+  },
+  "matrixXhsDesc": {
+    "message": "Save watermark-free HD photos, 1080P videos & Live Photos from RedNote (Xiaohongshu)."
   }
 }
