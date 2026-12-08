@@ -1,0 +1,413 @@
+{
+  "extName": {
+    "message": "Tăng Tốc Độ Video 16x/Tăng Âm 300%/Lặp AB - BoBo",
+    "description": "Extension display name"
+  },
+  "shortName": {
+    "message": "BoBo Speed",
+    "description": "Extension short name"
+  },
+  "extDesc": {
+    "message": "Điều chỉnh tốc độ video HTML5 từ 0.1x đến 16x với phím tắt, tăng âm lượng 300%, chế độ ban đêm, lặp A-B và PiP.",
+    "description": "Extension description"
+  },
+  "popupTitle": {
+    "message": "BoBo Speed"
+  },
+  "statusReady": {
+    "message": "Sẵn sàng"
+  },
+  "statusUnconnected": {
+    "message": "Chưa kết nối"
+  },
+  "statusSystemPage": {
+    "message": "Trang hệ thống"
+  },
+  "statusPlaying": {
+    "message": "Đang phát"
+  },
+  "statusPageReady": {
+    "message": "Trang sẵn sàng"
+  },
+  "toggleExtTitle": {
+    "message": "Bật / Tắt tiện ích"
+  },
+  "extEnabledTitle": {
+    "message": "Đang bật (nhấn để tắt)"
+  },
+  "extDisabledTitle": {
+    "message": "Đang tắt (nhấn để bật)"
+  },
+  "openOptionsTitle": {
+    "message": "Cài đặt"
+  },
+  "speedLabel": {
+    "message": "TỐC ĐỘ PHÁT"
+  },
+  "decreaseSpeedTitle": {
+    "message": "Giảm tốc độ 0.1×"
+  },
+  "increaseSpeedTitle": {
+    "message": "Tăng tốc độ 0.1×"
+  },
+  "resetSpeedTitle": {
+    "message": "Đặt lại tốc độ chuẩn 1.0×"
+  },
+  "resetSpeedText": {
+    "message": "1.00× Chuẩn"
+  },
+  "quickPresetsTitle": {
+    "message": "Mức nhanh"
+  },
+  "rewind10sTitle": {
+    "message": "Tua lùi 10 giây"
+  },
+  "forward10sTitle": {
+    "message": "Tua tới 10 giây"
+  },
+  "toggleHudTitle": {
+    "message": "Hiện / Ẩn thanh nổi"
+  },
+  "toggleHudText": {
+    "message": "Lớp phủ"
+  },
+  "toastSpeed": {
+    "message": "Tốc độ: $1×"
+  },
+  "toastReset": {
+    "message": "Đã đặt lại 1.00×"
+  },
+  "toastSwitched": {
+    "message": "Đã chuyển sang $1×"
+  },
+  "toastRewind10": {
+    "message": "Lùi 10 giây ⏪"
+  },
+  "toastForward10": {
+    "message": "Tới 10 giây ⏩"
+  },
+  "toastToggleHud": {
+    "message": "Đã bật/tắt thanh nổi"
+  },
+  "toastExtActivated": {
+    "message": "Đã bật tiện ích"
+  },
+  "toastExtDisabled": {
+    "message": "Đã tắt tiện ích (tải lại trang)"
+  },
+  "reviewTitle": {
+    "message": "⚡ Bạn thích BoBo Speed chứ?"
+  },
+  "reviewDesc": {
+    "message": "Không quảng cáo & mã nguồn mở. Đánh giá 5 sao là sự ủng hộ tuyệt vời nhất!"
+  },
+  "reviewDescSaved": {
+    "message": "Đã giúp bạn tiết kiệm $MIN$ phút. Miễn phí & không quảng cáo. Đánh giá 5 sao nhé!",
+    "placeholders": {
+      "min": {
+        "content": "$1"
+      }
+    }
+  },
+  "reviewDescSavedHours": {
+    "message": "Đã giúp bạn tiết kiệm $HOURS$ giờ. Miễn phí & không quảng cáo. Đánh giá 5 sao nhé!",
+    "placeholders": {
+      "hours": {
+        "content": "$1"
+      }
+    }
+  },
+  "reviewDescSavedDays": {
+    "message": "Đã giúp bạn tiết kiệm $DAYS$ ngày. Miễn phí & không quảng cáo. Đánh giá 5 sao nhé!",
+    "placeholders": {
+      "days": {
+        "content": "$1"
+      }
+    }
+  },
+  "reviewDismissTitle": {
+    "message": "Không hiện lại"
+  },
+  "reviewRateBtn": {
+    "message": "⭐ Đánh giá 5 sao"
+  },
+  "reviewRateBtnTwoStep": {
+    "message": "👍 Dùng rất tốt!"
+  },
+  "reviewIssueBtn": {
+    "message": "💬 Báo lỗi"
+  },
+  "reviewLaterBtn": {
+    "message": "Để sau"
+  },
+  "reviewOptionsBtn": {
+    "message": "Cài đặt / Phản hồi"
+  },
+  "reviewCloseBtn": {
+    "message": "Đóng"
+  },
+  "reviewIssueDesc": {
+    "message": "Xin lỗi vì sự bất tiện. Gửi email tới support@tihub.com hoặc sao chép nhật ký chẩn đoán trong Cài đặt."
+  },
+  "optionsPageTitle": {
+    "message": "BoBo Speed - Cài đặt"
+  },
+  "brandTag": {
+    "message": "Điều chỉnh tốc độ video"
+  },
+  "saveBtnTitle": {
+    "message": "Lưu tất cả thay đổi"
+  },
+  "saveBtnText": {
+    "message": "Lưu cài đặt"
+  },
+  "prefSectionTitle": {
+    "message": "Tùy chọn"
+  },
+  "prefSectionDesc": {
+    "message": "Cấu hình phát lại, ghi nhớ tốc độ và phím tắt độc quyền"
+  },
+  "rememberSpeedTitle": {
+    "message": "Ghi nhớ tốc độ phát"
+  },
+  "rememberSpeedDesc": {
+    "message": "Tự động áp dụng tốc độ gần nhất cho video mới mở."
+  },
+  "audioBooleanTitle": {
+    "message": "Bật cho âm thanh"
+  },
+  "audioBooleanDesc": {
+    "message": "Bật điều khiển tốc độ cho phần tử HTML5 <audio>."
+  },
+  "startHiddenTitle": {
+    "message": "Ẩn thanh điều khiển mặc định"
+  },
+  "startHiddenDesc": {
+    "message": "Ẩn thanh nổi khi tải trang; chỉ hiện khi nhấn phím tắt."
+  },
+  "exclusiveKeysTitle": {
+    "message": "Chế độ phím tắt độc quyền"
+  },
+  "exclusiveKeysDesc": {
+    "message": "Chặn xung đột với phím tắt mặc định của trang web."
+  },
+  "shortcutsSectionTitle": {
+    "message": "Phím tắt"
+  },
+  "shortcutsSectionDesc": {
+    "message": "Nhấn vào ô và bấm phím bất kỳ; bấm Backspace hoặc Esc để xóa."
+  },
+  "addShortcutTitle": {
+    "message": "Thêm phím tắt tùy chỉnh"
+  },
+  "addShortcutText": {
+    "message": "Thêm phím tắt"
+  },
+  "colAction": {
+    "message": "Hành động"
+  },
+  "colKey": {
+    "message": "Phím tắt"
+  },
+  "colVal": {
+    "message": "Bước / Giá trị"
+  },
+  "colDel": {
+    "message": "Xóa"
+  },
+  "actionSlower": {
+    "message": "Chậm hơn"
+  },
+  "actionFaster": {
+    "message": "Nhanh hơn"
+  },
+  "actionRewind": {
+    "message": "Tua lùi"
+  },
+  "actionAdvance": {
+    "message": "Tua tới"
+  },
+  "actionReset": {
+    "message": "Đặt lại (1.0x)"
+  },
+  "actionFast": {
+    "message": "Tốc độ yêu thích"
+  },
+  "actionMuted": {
+    "message": "Tắt tiếng"
+  },
+  "actionSofter": {
+    "message": "Giảm âm lượng"
+  },
+  "actionLouder": {
+    "message": "Tăng âm lượng"
+  },
+  "actionPause": {
+    "message": "Tạm dừng / Phát"
+  },
+  "actionMark": {
+    "message": "Đặt dấu mốc"
+  },
+  "actionJump": {
+    "message": "Nhảy đến dấu mốc"
+  },
+  "actionDisplay": {
+    "message": "Hiện / Ẩn thanh nổi"
+  },
+  "placeholderPressKey": {
+    "message": "nhấn một phím"
+  },
+  "placeholderValue": {
+    "message": "giá trị (0.10)"
+  },
+  "placeholderSiteRule": {
+    "message": "youtube.com hoặc /regex/"
+  },
+  "placeholderGlobal": {
+    "message": "(toàn cục)"
+  },
+  "errInvalidRegex": {
+    "message": "Lỗi: Regex quy tắc trang không hợp lệ: \"$1\". Không thể lưu."
+  },
+  "errSpeedRange": {
+    "message": "Lỗi: Tốc độ cho \"$1\" phải nằm trong khoảng $2 đến $3."
+  },
+  "errCssSyntax": {
+    "message": "Lỗi: CSS có lỗi cú pháp. Hãy sửa trước khi lưu."
+  },
+  "errCssLimit": {
+    "message": "Lỗi: CSS vượt quá giới hạn 8KB ($1KB). Hãy rút gọn."
+  },
+  "errSaveFailed": {
+    "message": "Lỗi: không thể lưu cài đặt"
+  },
+  "errSaveException": {
+    "message": "Lỗi khi lưu cài đặt: $1"
+  },
+  "errLoadOptions": {
+    "message": "Lỗi khi tải cài đặt: $1"
+  },
+  "statusRestoringDefaults": {
+    "message": "Đang khôi phục mặc định..."
+  },
+  "statusDefaultsRestored": {
+    "message": "Đã khôi phục cài đặt mặc định"
+  },
+  "errRestoreDefaults": {
+    "message": "Lỗi khôi phục: $1"
+  },
+  "statusExported": {
+    "message": "Đã xuất cài đặt"
+  },
+  "errExport": {
+    "message": "Lỗi xuất cài đặt: $1"
+  },
+  "statusImported": {
+    "message": "Nhập cài đặt thành công"
+  },
+  "errImport": {
+    "message": "Nhập thất bại: $1"
+  },
+  "errInvalidJson": {
+    "message": "Tệp không phải JSON hợp lệ"
+  },
+  "errInvalidSettingsFile": {
+    "message": "Tệp không phải cấu hình BoBo Speed"
+  },
+  "errImportWrite": {
+    "message": "Không thể ghi cài đặt đã nhập"
+  },
+  "actionTemporarySpeed": {
+    "message": "Giữ phím để tăng tốc tạm"
+  },
+  "actionPip": {
+    "message": "Hình trong hình (PiP)"
+  },
+  "actionCinema": {
+    "message": "Chế độ Rạp chiếu"
+  },
+  "actionLoop": {
+    "message": "Lặp A-B"
+  },
+  "btnPipText": {
+    "message": "PiP"
+  },
+  "btnPipTitle": {
+    "message": "Bật/Tắt Hình trong hình"
+  },
+  "btnCinemaText": {
+    "message": "Rạp"
+  },
+  "btnCinemaTitle": {
+    "message": "Bật/Tắt làm tối nền Rạp chiếu"
+  },
+  "btnLoopATitle": {
+    "message": "Đặt điểm đầu vòng lặp (A)"
+  },
+  "btnLoopBTitle": {
+    "message": "Đặt điểm cuối vòng lặp (B)"
+  },
+  "btnLoopClearTitle": {
+    "message": "Xóa vòng lặp A-B"
+  },
+  "audioBoostTitle": {
+    "message": "Tăng cường âm thanh"
+  },
+  "audioCompressorText": {
+    "message": "Ban đêm"
+  },
+  "audioCompressorTitle": {
+    "message": "Chế độ ban đêm: cân bằng âm lớn và nhỏ"
+  },
+  "audioMonoText": {
+    "message": "Mono"
+  },
+  "audioMonoTitle": {
+    "message": "Gộp stereo thành mono"
+  },
+  "audioResetTitle": {
+    "message": "Đặt lại âm thanh"
+  },
+  "toastPip": {
+    "message": "Đã bật/tắt PiP"
+  },
+  "toastCinema": {
+    "message": "Đã bật/tắt chế độ Rạp"
+  },
+  "toastLoopA": {
+    "message": "Đã đặt điểm A"
+  },
+  "toastLoopB": {
+    "message": "Đã đặt điểm B — đang lặp"
+  },
+  "toastLoopClear": {
+    "message": "Đã xóa vòng lặp A-B"
+  },
+  "toastAudioReset": {
+    "message": "Đã đặt lại âm thanh"
+  },
+  "openSidePanelTitle": {
+    "message": "Mở ở bảng bên"
+  },
+  "matrixTitle": {
+    "message": "Thêm công cụ miễn phí từ BoBo"
+  },
+  "matrixDesc": {
+    "message": "Tiện ích mã nguồn mở, không quảng cáo từ cùng tác giả."
+  },
+  "matrixXinsName": {
+    "message": "XinsSaver"
+  },
+  "matrixXinsDesc": {
+    "message": "Tải video & ảnh HD từ X, Instagram & Threads chỉ với 1 nhấp."
+  },
+  "matrixDlName": {
+    "message": "BoBo Downloader"
+  },
+  "matrixDlDesc": {
+    "message": "Tải hàng loạt ảnh/video gốc từ Patreon, Fanbox & Fantia."
+  },
+  "matrixGetBtn": {
+    "message": "Tải ngay ↗"
+  }
+}

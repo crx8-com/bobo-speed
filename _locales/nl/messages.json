@@ -1,0 +1,413 @@
+{
+  "extName": {
+    "message": "Video Snelheid 16x/Volume 300%/A-B Loop - BoBo",
+    "description": "Extension display name"
+  },
+  "shortName": {
+    "message": "BoBo Speed",
+    "description": "Extension short name"
+  },
+  "extDesc": {
+    "message": "Regel HTML5-videosnelheid van 0.1x tot 16x met sneltoetsen, 300% volumeboost, nachtmodus, A-B loop en PiP.",
+    "description": "Extension description"
+  },
+  "popupTitle": {
+    "message": "BoBo Speed"
+  },
+  "statusReady": {
+    "message": "Gereed"
+  },
+  "statusUnconnected": {
+    "message": "Niet verbonden"
+  },
+  "statusSystemPage": {
+    "message": "Systeempagina"
+  },
+  "statusPlaying": {
+    "message": "Media speelt af"
+  },
+  "statusPageReady": {
+    "message": "Pagina gereed"
+  },
+  "toggleExtTitle": {
+    "message": "Extensie in-/uitschakelen"
+  },
+  "extEnabledTitle": {
+    "message": "Extensie ingeschakeld (klik om uit te schakelen)"
+  },
+  "extDisabledTitle": {
+    "message": "Extensie uitgeschakeld (klik om in te schakelen)"
+  },
+  "openOptionsTitle": {
+    "message": "Instellingen"
+  },
+  "speedLabel": {
+    "message": "AFSPEELSNELHEID"
+  },
+  "decreaseSpeedTitle": {
+    "message": "Verlaag snelheid met 0.1×"
+  },
+  "increaseSpeedTitle": {
+    "message": "Verhoog snelheid met 0.1×"
+  },
+  "resetSpeedTitle": {
+    "message": "Herstel naar 1.0× normaal"
+  },
+  "resetSpeedText": {
+    "message": "1.00× Normaal"
+  },
+  "quickPresetsTitle": {
+    "message": "Snelle presets"
+  },
+  "rewind10sTitle": {
+    "message": "10 seconden terug"
+  },
+  "forward10sTitle": {
+    "message": "10 seconden vooruit"
+  },
+  "toggleHudTitle": {
+    "message": "Zwevende controller tonen/verbergen"
+  },
+  "toggleHudText": {
+    "message": "Overlay"
+  },
+  "toastSpeed": {
+    "message": "Snelheid: $1×"
+  },
+  "toastReset": {
+    "message": "Hersteld naar 1.00× normaal"
+  },
+  "toastSwitched": {
+    "message": "Gewijzigd naar $1×"
+  },
+  "toastRewind10": {
+    "message": "10s terug ⏪"
+  },
+  "toastForward10": {
+    "message": "10s vooruit ⏩"
+  },
+  "toastToggleHud": {
+    "message": "Zwevende controller gewisseld"
+  },
+  "toastExtActivated": {
+    "message": "Extensie ingeschakeld"
+  },
+  "toastExtDisabled": {
+    "message": "Extensie uitgeschakeld (vernieuw pagina)"
+  },
+  "reviewTitle": {
+    "message": "⚡ Bevalt BoBo Speed?"
+  },
+  "reviewDesc": {
+    "message": "Advertentievrij en open source. Een 5-sterrenreview is de beste steun!"
+  },
+  "reviewDescSaved": {
+    "message": "Je hebt al $MIN$ minuten bespaard. Gratis & open source. Geef ons 5 sterren!",
+    "placeholders": {
+      "min": {
+        "content": "$1"
+      }
+    }
+  },
+  "reviewDescSavedHours": {
+    "message": "Je hebt al $HOURS$ uur bespaard. Gratis & open source. Geef ons 5 sterren!",
+    "placeholders": {
+      "hours": {
+        "content": "$1"
+      }
+    }
+  },
+  "reviewDescSavedDays": {
+    "message": "Je hebt al $DAYS$ dagen bespaard. Gratis & open source. Geef ons 5 sterren!",
+    "placeholders": {
+      "days": {
+        "content": "$1"
+      }
+    }
+  },
+  "reviewDismissTitle": {
+    "message": "Niet meer tonen"
+  },
+  "reviewRateBtn": {
+    "message": "⭐ Geef 5 sterren"
+  },
+  "reviewRateBtnTwoStep": {
+    "message": "👍 Werkt geweldig!"
+  },
+  "reviewIssueBtn": {
+    "message": "💬 Probleem"
+  },
+  "reviewLaterBtn": {
+    "message": "Later"
+  },
+  "reviewOptionsBtn": {
+    "message": "Instellingen / Feedback"
+  },
+  "reviewCloseBtn": {
+    "message": "Sluiten"
+  },
+  "reviewIssueDesc": {
+    "message": "Excuses voor het ongemak. Mail support@tihub.com of kopieer diagnostische logs in Instellingen."
+  },
+  "optionsPageTitle": {
+    "message": "BoBo Speed - Instellingen"
+  },
+  "brandTag": {
+    "message": "Video Snelheidscontroller"
+  },
+  "saveBtnTitle": {
+    "message": "Alle wijzigingen opslaan"
+  },
+  "saveBtnText": {
+    "message": "Instellingen opslaan"
+  },
+  "prefSectionTitle": {
+    "message": "Voorkeuren"
+  },
+  "prefSectionDesc": {
+    "message": "Configureer mediaweergave, snelheidsgeheugen en exclusieve sneltoetsen"
+  },
+  "rememberSpeedTitle": {
+    "message": "Snelheid onthouden"
+  },
+  "rememberSpeedDesc": {
+    "message": "Pas laatst gebruikte snelheid automatisch toe op nieuwe video's."
+  },
+  "audioBooleanTitle": {
+    "message": "Inschakelen voor audio"
+  },
+  "audioBooleanDesc": {
+    "message": "Schakel snelheidsregeling in voor HTML5 <audio>-elementen."
+  },
+  "startHiddenTitle": {
+    "message": "Controller standaard verbergen"
+  },
+  "startHiddenDesc": {
+    "message": "Verberg overlay bij laden; toon alleen via sneltoets."
+  },
+  "exclusiveKeysTitle": {
+    "message": "Exclusieve sneltoetsmodus"
+  },
+  "exclusiveKeysDesc": {
+    "message": "Voorkom conflicten met ingebouwde sneltoetsen van websites."
+  },
+  "shortcutsSectionTitle": {
+    "message": "Sneltoetsen"
+  },
+  "shortcutsSectionDesc": {
+    "message": "Klik op een veld en druk op een toets; druk op Backspace of Esc om te wissen."
+  },
+  "addShortcutTitle": {
+    "message": "Aangepaste sneltoets toevoegen"
+  },
+  "addShortcutText": {
+    "message": "Sneltoets toevoegen"
+  },
+  "colAction": {
+    "message": "Actie"
+  },
+  "colKey": {
+    "message": "Sneltoets"
+  },
+  "colVal": {
+    "message": "Stap / Waarde"
+  },
+  "colDel": {
+    "message": "Verwijderen"
+  },
+  "actionSlower": {
+    "message": "Langzamer"
+  },
+  "actionFaster": {
+    "message": "Sneller"
+  },
+  "actionRewind": {
+    "message": "Terugspoelen"
+  },
+  "actionAdvance": {
+    "message": "Vooruitspoelen"
+  },
+  "actionReset": {
+    "message": "Herstel snelheid (1.0x)"
+  },
+  "actionFast": {
+    "message": "Voorkeurssnelheid"
+  },
+  "actionMuted": {
+    "message": "Dempen"
+  },
+  "actionSofter": {
+    "message": "Volume lager"
+  },
+  "actionLouder": {
+    "message": "Volume hoger"
+  },
+  "actionPause": {
+    "message": "Pauzeren / Afspelen"
+  },
+  "actionMark": {
+    "message": "Markering zetten"
+  },
+  "actionJump": {
+    "message": "Spring naar markering"
+  },
+  "actionDisplay": {
+    "message": "Controller tonen/verbergen"
+  },
+  "placeholderPressKey": {
+    "message": "druk op toets"
+  },
+  "placeholderValue": {
+    "message": "waarde (0.10)"
+  },
+  "placeholderSiteRule": {
+    "message": "youtube.com of /regex/"
+  },
+  "placeholderGlobal": {
+    "message": "(globaal)"
+  },
+  "errInvalidRegex": {
+    "message": "Fout: Ongeldige regex voor siteregel: \"$1\". Opslaan mislukt."
+  },
+  "errSpeedRange": {
+    "message": "Fout: Snelheid voor \"$1\" moet tussen $2 en $3 liggen."
+  },
+  "errCssSyntax": {
+    "message": "Fout: Controller-CSS bevat syntaxisfouten. Los deze eerst op."
+  },
+  "errCssLimit": {
+    "message": "Fout: CSS overschrijdt de limiet van 8KB ($1KB). Verklein de CSS."
+  },
+  "errSaveFailed": {
+    "message": "Fout: opslaan van instellingen mislukt"
+  },
+  "errSaveException": {
+    "message": "Fout bij opslaan: $1"
+  },
+  "errLoadOptions": {
+    "message": "Fout bij laden van instellingen: $1"
+  },
+  "statusRestoringDefaults": {
+    "message": "Standaard herstellen..."
+  },
+  "statusDefaultsRestored": {
+    "message": "Standaardinstellingen hersteld"
+  },
+  "errRestoreDefaults": {
+    "message": "Fout bij herstellen: $1"
+  },
+  "statusExported": {
+    "message": "Instellingen geëxporteerd"
+  },
+  "errExport": {
+    "message": "Fout bij exporteren: $1"
+  },
+  "statusImported": {
+    "message": "Instellingen succesvol geïmporteerd"
+  },
+  "errImport": {
+    "message": "Importeren mislukt: $1"
+  },
+  "errInvalidJson": {
+    "message": "Bestand is geen geldige JSON"
+  },
+  "errInvalidSettingsFile": {
+    "message": "Bestand lijkt geen BoBo Speed-configuratie te zijn"
+  },
+  "errImportWrite": {
+    "message": "Kon geïmporteerde instellingen niet opslaan"
+  },
+  "actionTemporarySpeed": {
+    "message": "Vasthouden voor tijd. snelheid"
+  },
+  "actionPip": {
+    "message": "Picture-in-Picture"
+  },
+  "actionCinema": {
+    "message": "Bioscoopmodus"
+  },
+  "actionLoop": {
+    "message": "A-B Loop"
+  },
+  "btnPipText": {
+    "message": "PiP"
+  },
+  "btnPipTitle": {
+    "message": "Picture-in-Picture wisselen"
+  },
+  "btnCinemaText": {
+    "message": "Bioscoop"
+  },
+  "btnCinemaTitle": {
+    "message": "Bioscoop-dimmer wisselen"
+  },
+  "btnLoopATitle": {
+    "message": "Startpunt Loop (A) instellen"
+  },
+  "btnLoopBTitle": {
+    "message": "Eindpunt Loop (B) instellen"
+  },
+  "btnLoopClearTitle": {
+    "message": "A-B Loop wissen"
+  },
+  "audioBoostTitle": {
+    "message": "Audioversterker"
+  },
+  "audioCompressorText": {
+    "message": "Nacht"
+  },
+  "audioCompressorTitle": {
+    "message": "Nachtmodus: balanceert harde en zachte geluiden"
+  },
+  "audioMonoText": {
+    "message": "Mono"
+  },
+  "audioMonoTitle": {
+    "message": "Stereo samenvoegen naar mono"
+  },
+  "audioResetTitle": {
+    "message": "Audio resetten"
+  },
+  "toastPip": {
+    "message": "Picture-in-Picture gewisseld"
+  },
+  "toastCinema": {
+    "message": "Bioscoopmodus gewisseld"
+  },
+  "toastLoopA": {
+    "message": "Loop A ingesteld"
+  },
+  "toastLoopB": {
+    "message": "Loop B ingesteld — herhalen actief"
+  },
+  "toastLoopClear": {
+    "message": "A-B Loop gewist"
+  },
+  "toastAudioReset": {
+    "message": "Audioversterker gereset"
+  },
+  "openSidePanelTitle": {
+    "message": "Openen in zijpaneel"
+  },
+  "matrixTitle": {
+    "message": "Meer gratis tools van BoBo"
+  },
+  "matrixDesc": {
+    "message": "Open-source, advertentievrije browserextensies van dezelfde maker."
+  },
+  "matrixXinsName": {
+    "message": "XinsSaver"
+  },
+  "matrixXinsDesc": {
+    "message": "Download HD-video's en foto's van X, Instagram & Threads in 1 klik."
+  },
+  "matrixDlName": {
+    "message": "BoBo Downloader"
+  },
+  "matrixDlDesc": {
+    "message": "Batch-download originele media van Patreon, Fanbox & Fantia."
+  },
+  "matrixGetBtn": {
+    "message": "Download ↗"
+  }
+}

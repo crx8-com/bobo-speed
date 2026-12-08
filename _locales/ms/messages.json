@@ -1,0 +1,413 @@
+{
+  "extName": {
+    "message": "Pengawal Kelajuan Video 16x/Audio 300%/Gelung AB - BoBo",
+    "description": "Extension display name"
+  },
+  "shortName": {
+    "message": "BoBo Speed",
+    "description": "Extension short name"
+  },
+  "extDesc": {
+    "message": "Kawal kelajuan video HTML5 0.1x–16x dengan pintasan, penguat bunyi 300%, mod malam, gelung A-B dan PiP.",
+    "description": "Extension description"
+  },
+  "popupTitle": {
+    "message": "BoBo Speed"
+  },
+  "statusReady": {
+    "message": "Sedia"
+  },
+  "statusUnconnected": {
+    "message": "Tidak disambung"
+  },
+  "statusSystemPage": {
+    "message": "Halaman sistem"
+  },
+  "statusPlaying": {
+    "message": "Sedang dimainkan"
+  },
+  "statusPageReady": {
+    "message": "Halaman sedia"
+  },
+  "toggleExtTitle": {
+    "message": "Aktifkan / Nyahaktifkan sambungan"
+  },
+  "extEnabledTitle": {
+    "message": "Diaktifkan (klik untuk nyahaktif)"
+  },
+  "extDisabledTitle": {
+    "message": "Dinyahaktifkan (klik untuk aktif)"
+  },
+  "openOptionsTitle": {
+    "message": "Tetapan"
+  },
+  "speedLabel": {
+    "message": "KELAJUAN"
+  },
+  "decreaseSpeedTitle": {
+    "message": "Perlahankan 0.1×"
+  },
+  "increaseSpeedTitle": {
+    "message": "Lajukan 0.1×"
+  },
+  "resetSpeedTitle": {
+    "message": "Tetapkan semula ke 1.0× biasa"
+  },
+  "resetSpeedText": {
+    "message": "1.00× Biasa"
+  },
+  "quickPresetsTitle": {
+    "message": "Pratetap Pantas"
+  },
+  "rewind10sTitle": {
+    "message": "Undur 10 saat"
+  },
+  "forward10sTitle": {
+    "message": "Maju 10 saat"
+  },
+  "toggleHudTitle": {
+    "message": "Papar / Sembunyi kawalan terapung"
+  },
+  "toggleHudText": {
+    "message": "Tindanan"
+  },
+  "toastSpeed": {
+    "message": "Kelajuan: $1×"
+  },
+  "toastReset": {
+    "message": "Ditetapkan semula ke 1.00×"
+  },
+  "toastSwitched": {
+    "message": "Ditukar ke $1×"
+  },
+  "toastRewind10": {
+    "message": "Undur 10s ⏪"
+  },
+  "toastForward10": {
+    "message": "Maju 10s ⏩"
+  },
+  "toastToggleHud": {
+    "message": "Kawalan terapung ditukar"
+  },
+  "toastExtActivated": {
+    "message": "Sambungan diaktifkan"
+  },
+  "toastExtDisabled": {
+    "message": "Sambungan dinyahaktifkan (muat semula)"
+  },
+  "reviewTitle": {
+    "message": "⚡ Suka BoBo Speed?"
+  },
+  "reviewDesc": {
+    "message": "Tiada iklan & sumber terbuka. Ulasan 5 bintang adalah sokongan terbaik!"
+  },
+  "reviewDescSaved": {
+    "message": "Anda telah menjimatkan $MIN$ minit. Percuma & tiada iklan. Beri kami 5 bintang!",
+    "placeholders": {
+      "min": {
+        "content": "$1"
+      }
+    }
+  },
+  "reviewDescSavedHours": {
+    "message": "Anda telah menjimatkan $HOURS$ jam. Percuma & tiada iklan. Beri kami 5 bintang!",
+    "placeholders": {
+      "hours": {
+        "content": "$1"
+      }
+    }
+  },
+  "reviewDescSavedDays": {
+    "message": "Anda telah menjimatkan $DAYS$ hari. Percuma & tiada iklan. Beri kami 5 bintang!",
+    "placeholders": {
+      "days": {
+        "content": "$1"
+      }
+    }
+  },
+  "reviewDismissTitle": {
+    "message": "Jangan tunjuk lagi"
+  },
+  "reviewRateBtn": {
+    "message": "⭐ Beri 5 Bintang"
+  },
+  "reviewRateBtnTwoStep": {
+    "message": "👍 Berfungsi hebat!"
+  },
+  "reviewIssueBtn": {
+    "message": "💬 Masalah"
+  },
+  "reviewLaterBtn": {
+    "message": "Nanti"
+  },
+  "reviewOptionsBtn": {
+    "message": "Tetapan / Maklum balas"
+  },
+  "reviewCloseBtn": {
+    "message": "Tutup"
+  },
+  "reviewIssueDesc": {
+    "message": "Maaf atas kesulitan. E-mel support@tihub.com atau salin log diagnostik dalam Tetapan."
+  },
+  "optionsPageTitle": {
+    "message": "BoBo Speed - Tetapan"
+  },
+  "brandTag": {
+    "message": "Pengawal Kelajuan Video"
+  },
+  "saveBtnTitle": {
+    "message": "Simpan semua perubahan"
+  },
+  "saveBtnText": {
+    "message": "Simpan Tetapan"
+  },
+  "prefSectionTitle": {
+    "message": "Keutamaan"
+  },
+  "prefSectionDesc": {
+    "message": "Konfigurasi main balik, memori kelajuan dan pintasan eksklusif"
+  },
+  "rememberSpeedTitle": {
+    "message": "Ingat kelajuan"
+  },
+  "rememberSpeedDesc": {
+    "message": "Gunakan kelajuan terakhir secara automatik pada video baharu."
+  },
+  "audioBooleanTitle": {
+    "message": "Aktifkan untuk audio"
+  },
+  "audioBooleanDesc": {
+    "message": "Aktifkan kawalan kelajuan untuk elemen HTML5 <audio>."
+  },
+  "startHiddenTitle": {
+    "message": "Sembunyikan kawalan secara lalai"
+  },
+  "startHiddenDesc": {
+    "message": "Sembunyi semasa dimuatkan; papar hanya dengan pintasan."
+  },
+  "exclusiveKeysTitle": {
+    "message": "Mod pintasan eksklusif"
+  },
+  "exclusiveKeysDesc": {
+    "message": "Elakkan konflik dengan pintasan terbina dalam laman web."
+  },
+  "shortcutsSectionTitle": {
+    "message": "Pintasan Papan Kekunci"
+  },
+  "shortcutsSectionDesc": {
+    "message": "Klik kotak dan tekan kekunci; Backspace atau Esc untuk kosongkan."
+  },
+  "addShortcutTitle": {
+    "message": "Tambah pintasan tersuai"
+  },
+  "addShortcutText": {
+    "message": "Tambah Pintasan"
+  },
+  "colAction": {
+    "message": "Tindakan"
+  },
+  "colKey": {
+    "message": "Pintasan"
+  },
+  "colVal": {
+    "message": "Langkah / Nilai"
+  },
+  "colDel": {
+    "message": "Buang"
+  },
+  "actionSlower": {
+    "message": "Lebih perlahan"
+  },
+  "actionFaster": {
+    "message": "Lebih laju"
+  },
+  "actionRewind": {
+    "message": "Undur"
+  },
+  "actionAdvance": {
+    "message": "Maju"
+  },
+  "actionReset": {
+    "message": "Tetap semula (1.0x)"
+  },
+  "actionFast": {
+    "message": "Kelajuan kegemaran"
+  },
+  "actionMuted": {
+    "message": "Senyapkan"
+  },
+  "actionSofter": {
+    "message": "Kurangkan bunyi"
+  },
+  "actionLouder": {
+    "message": "Kuatkan bunyi"
+  },
+  "actionPause": {
+    "message": "Jeda / Main"
+  },
+  "actionMark": {
+    "message": "Tetapkan penanda"
+  },
+  "actionJump": {
+    "message": "Lompat ke penanda"
+  },
+  "actionDisplay": {
+    "message": "Papar / Sembunyi kawalan"
+  },
+  "placeholderPressKey": {
+    "message": "tekan kekunci"
+  },
+  "placeholderValue": {
+    "message": "nilai (0.10)"
+  },
+  "placeholderSiteRule": {
+    "message": "youtube.com atau /regex/"
+  },
+  "placeholderGlobal": {
+    "message": "(global)"
+  },
+  "errInvalidRegex": {
+    "message": "Ralat: Regex peraturan laman tidak sah: \"$1\"."
+  },
+  "errSpeedRange": {
+    "message": "Ralat: Kelajuan untuk \"$1\" mestilah antara $2 dan $3."
+  },
+  "errCssSyntax": {
+    "message": "Ralat: CSS mempunyai ralat sintaks."
+  },
+  "errCssLimit": {
+    "message": "Ralat: CSS melebihi had 8KB ($1KB)."
+  },
+  "errSaveFailed": {
+    "message": "Ralat: gagal menyimpan tetapan"
+  },
+  "errSaveException": {
+    "message": "Ralat menyimpan: $1"
+  },
+  "errLoadOptions": {
+    "message": "Ralat memuatkan tetapan: $1"
+  },
+  "statusRestoringDefaults": {
+    "message": "Memulihkan lalai..."
+  },
+  "statusDefaultsRestored": {
+    "message": "Tetapan lalai dipulihkan"
+  },
+  "errRestoreDefaults": {
+    "message": "Ralat memulihkan lalai: $1"
+  },
+  "statusExported": {
+    "message": "Tetapan dieksport"
+  },
+  "errExport": {
+    "message": "Ralat eksport: $1"
+  },
+  "statusImported": {
+    "message": "Tetapan berjaya diimport"
+  },
+  "errImport": {
+    "message": "Import gagal: $1"
+  },
+  "errInvalidJson": {
+    "message": "Fail bukan JSON yang sah"
+  },
+  "errInvalidSettingsFile": {
+    "message": "Fail bukan tetapan BoBo Speed"
+  },
+  "errImportWrite": {
+    "message": "Gagal menulis tetapan yang diimport"
+  },
+  "actionTemporarySpeed": {
+    "message": "Tahan untuk kelajuan sementara"
+  },
+  "actionPip": {
+    "message": "Gambar-dalam-Gambar (PiP)"
+  },
+  "actionCinema": {
+    "message": "Mod Pawagam"
+  },
+  "actionLoop": {
+    "message": "Gelung A-B"
+  },
+  "btnPipText": {
+    "message": "PiP"
+  },
+  "btnPipTitle": {
+    "message": "Tukar PiP"
+  },
+  "btnCinemaText": {
+    "message": "Pawagam"
+  },
+  "btnCinemaTitle": {
+    "message": "Tukar pemalapan Pawagam"
+  },
+  "btnLoopATitle": {
+    "message": "Mula Gelung (A)"
+  },
+  "btnLoopBTitle": {
+    "message": "Tamat Gelung (B)"
+  },
+  "btnLoopClearTitle": {
+    "message": "Kosongkan Gelung A-B"
+  },
+  "audioBoostTitle": {
+    "message": "Penguat Audio"
+  },
+  "audioCompressorText": {
+    "message": "Malam"
+  },
+  "audioCompressorTitle": {
+    "message": "Mod malam: seimbangkan bunyi kuat & perlahan"
+  },
+  "audioMonoText": {
+    "message": "Mono"
+  },
+  "audioMonoTitle": {
+    "message": "Gabungkan stereo ke mono"
+  },
+  "audioResetTitle": {
+    "message": "Tetap semula audio"
+  },
+  "toastPip": {
+    "message": "PiP ditukar"
+  },
+  "toastCinema": {
+    "message": "Mod Pawagam ditukar"
+  },
+  "toastLoopA": {
+    "message": "Titik A ditetapkan"
+  },
+  "toastLoopB": {
+    "message": "Titik B ditetapkan — bergelung"
+  },
+  "toastLoopClear": {
+    "message": "Gelung A-B dikosongkan"
+  },
+  "toastAudioReset": {
+    "message": "Audio ditetapkan semula"
+  },
+  "openSidePanelTitle": {
+    "message": "Buka di Panel Sisi"
+  },
+  "matrixTitle": {
+    "message": "Lagi Alat Percuma oleh BoBo"
+  },
+  "matrixDesc": {
+    "message": "Sambungan sumber terbuka tanpa iklan oleh pembangun sama."
+  },
+  "matrixXinsName": {
+    "message": "XinsSaver"
+  },
+  "matrixXinsDesc": {
+    "message": "Muat turun video & foto HD dari X, Instagram & Threads dengan 1 klik."
+  },
+  "matrixDlName": {
+    "message": "BoBo Downloader"
+  },
+  "matrixDlDesc": {
+    "message": "Muat turun pukal media asal dari Patreon, Fanbox & Fantia."
+  },
+  "matrixGetBtn": {
+    "message": "Dapatkan ↗"
+  }
+}

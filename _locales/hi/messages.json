@@ -1,0 +1,413 @@
+{
+  "extName": {
+    "message": "वीडियो स्पीड कंट्रोलर 16x/ऑडियो 300%/AB लूप - BoBo",
+    "description": "Extension display name"
+  },
+  "shortName": {
+    "message": "BoBo Speed",
+    "description": "Extension short name"
+  },
+  "extDesc": {
+    "message": "0.1x से 16x तक HTML5 वीडियो स्पीड नियंत्रित करें: शॉर्टकट, 300% ऑडियो बूस्ट, नाइट मोड, A-B लूप और PiP।",
+    "description": "Extension description"
+  },
+  "popupTitle": {
+    "message": "BoBo Speed"
+  },
+  "statusReady": {
+    "message": "तैयार"
+  },
+  "statusUnconnected": {
+    "message": "कनेक्ट नहीं है"
+  },
+  "statusSystemPage": {
+    "message": "सिस्टम पेज"
+  },
+  "statusPlaying": {
+    "message": "चल रहा है"
+  },
+  "statusPageReady": {
+    "message": "पेज तैयार है"
+  },
+  "toggleExtTitle": {
+    "message": "एक्सटेंशन चालू / बंद करें"
+  },
+  "extEnabledTitle": {
+    "message": "चालू है (बंद करने के लिए क्लिक करें)"
+  },
+  "extDisabledTitle": {
+    "message": "बंद है (चालू करने के लिए क्लिक करें)"
+  },
+  "openOptionsTitle": {
+    "message": "सेटिंग्स"
+  },
+  "speedLabel": {
+    "message": "प्लेबैक स्पीड"
+  },
+  "decreaseSpeedTitle": {
+    "message": "स्पीड 0.1× कम करें"
+  },
+  "increaseSpeedTitle": {
+    "message": "स्पीड 0.1× बढ़ाएं"
+  },
+  "resetSpeedTitle": {
+    "message": "1.0× सामान्य स्पीड पर रीसेट करें"
+  },
+  "resetSpeedText": {
+    "message": "1.00× सामान्य"
+  },
+  "quickPresetsTitle": {
+    "message": "त्वरित प्रीसेट"
+  },
+  "rewind10sTitle": {
+    "message": "10 सेकंड पीछे जाएं"
+  },
+  "forward10sTitle": {
+    "message": "10 सेकंड आगे जाएं"
+  },
+  "toggleHudTitle": {
+    "message": "फ़्लोटिंग कंट्रोलर दिखाएं / छिपाएं"
+  },
+  "toggleHudText": {
+    "message": "ओवरले"
+  },
+  "toastSpeed": {
+    "message": "स्पीड: $1×"
+  },
+  "toastReset": {
+    "message": "1.00× पर रीसेट किया गया"
+  },
+  "toastSwitched": {
+    "message": "$1× पर बदला गया"
+  },
+  "toastRewind10": {
+    "message": "10s पीछे ⏪"
+  },
+  "toastForward10": {
+    "message": "10s आगे ⏩"
+  },
+  "toastToggleHud": {
+    "message": "फ़्लोटिंग कंट्रोलर बदला गया"
+  },
+  "toastExtActivated": {
+    "message": "एक्सटेंशन चालू हो गया"
+  },
+  "toastExtDisabled": {
+    "message": "एक्सटेंशन बंद हो गया (पेज रिफ्रेश करें)"
+  },
+  "reviewTitle": {
+    "message": "⚡ क्या आपको BoBo Speed पसंद आया?"
+  },
+  "reviewDesc": {
+    "message": "विज्ञापन-मुक्त और ओपन सोर्स। 5-स्टार रिव्यू सबसे बड़ा समर्थन है!"
+  },
+  "reviewDescSaved": {
+    "message": "अब तक आपके $MIN$ मिनट बचे हैं। मुफ़्त और विज्ञापन-मुक्त। कृपया 5 स्टार दें!",
+    "placeholders": {
+      "min": {
+        "content": "$1"
+      }
+    }
+  },
+  "reviewDescSavedHours": {
+    "message": "अब तक आपके $HOURS$ घंटे बचे हैं। मुफ़्त और विज्ञापन-मुक्त। कृपया 5 स्टार दें!",
+    "placeholders": {
+      "hours": {
+        "content": "$1"
+      }
+    }
+  },
+  "reviewDescSavedDays": {
+    "message": "अब तक आपके $DAYS$ दिन बचे हैं। मुफ़्त और विज्ञापन-मुक्त। कृपया 5 स्टार दें!",
+    "placeholders": {
+      "days": {
+        "content": "$1"
+      }
+    }
+  },
+  "reviewDismissTitle": {
+    "message": "फिर न दिखाएं"
+  },
+  "reviewRateBtn": {
+    "message": "⭐ 5 स्टार दें"
+  },
+  "reviewRateBtnTwoStep": {
+    "message": "👍 बहुत अच्छा चलता है!"
+  },
+  "reviewIssueBtn": {
+    "message": "💬 समस्या"
+  },
+  "reviewLaterBtn": {
+    "message": "बाद में"
+  },
+  "reviewOptionsBtn": {
+    "message": "सेटिंग्स / फ़ीडबैक"
+  },
+  "reviewCloseBtn": {
+    "message": "बंद करें"
+  },
+  "reviewIssueDesc": {
+    "message": "असुविधा के लिए खेद है। support@tihub.com पर ईमेल करें या सेटिंग्स से डायग्नोस्टिक लॉग कॉपी करें।"
+  },
+  "optionsPageTitle": {
+    "message": "BoBo Speed - सेटिंग्स"
+  },
+  "brandTag": {
+    "message": "वीडियो स्पीड कंट्रोलर"
+  },
+  "saveBtnTitle": {
+    "message": "सभी बदलाव सहेजें"
+  },
+  "saveBtnText": {
+    "message": "सेटिंग्स सहेजें"
+  },
+  "prefSectionTitle": {
+    "message": "प्राथमिकताएं"
+  },
+  "prefSectionDesc": {
+    "message": "मीडिया प्लेबैक, स्पीड मेमोरी और शॉर्टकट कॉन्फ़िगर करें"
+  },
+  "rememberSpeedTitle": {
+    "message": "प्लेबैक स्पीड याद रखें"
+  },
+  "rememberSpeedDesc": {
+    "message": "नए वीडियो पर अंतिम स्पीड अपने आप लागू करें।"
+  },
+  "audioBooleanTitle": {
+    "message": "ऑडियो पर सक्षम करें"
+  },
+  "audioBooleanDesc": {
+    "message": "HTML5 <audio> के लिए स्पीड कंट्रोलर चालू करें।"
+  },
+  "startHiddenTitle": {
+    "message": "कंट्रोलर डिफ़ॉल्ट रूप से छिपाएं"
+  },
+  "startHiddenDesc": {
+    "message": "पेज लोड होने पर छिपाएं; केवल शॉर्टकट दबाने पर दिखाएं।"
+  },
+  "exclusiveKeysTitle": {
+    "message": "एक्सक्लूसिव शॉर्टकट मोड"
+  },
+  "exclusiveKeysDesc": {
+    "message": "वेबसाइट के अपने शॉर्टकट से टकराव रोकें।"
+  },
+  "shortcutsSectionTitle": {
+    "message": "कीबोर्ड शॉर्टकट"
+  },
+  "shortcutsSectionDesc": {
+    "message": "बॉक्स पर क्लिक करें और कोई कुंजी दबाएं; हटाने के लिए Backspace या Esc दबाएं।"
+  },
+  "addShortcutTitle": {
+    "message": "कस्टम शॉर्टकट जोड़ें"
+  },
+  "addShortcutText": {
+    "message": "शॉर्टकट जोड़ें"
+  },
+  "colAction": {
+    "message": "क्रिया"
+  },
+  "colKey": {
+    "message": "शॉर्टकट"
+  },
+  "colVal": {
+    "message": "कदम / मान"
+  },
+  "colDel": {
+    "message": "हटाएं"
+  },
+  "actionSlower": {
+    "message": "धीमा करें"
+  },
+  "actionFaster": {
+    "message": "तेज़ करें"
+  },
+  "actionRewind": {
+    "message": "पीछे"
+  },
+  "actionAdvance": {
+    "message": "आगे"
+  },
+  "actionReset": {
+    "message": "रीसेट (1.0x)"
+  },
+  "actionFast": {
+    "message": "पसंदीदा स्पीड"
+  },
+  "actionMuted": {
+    "message": "म्यूट"
+  },
+  "actionSofter": {
+    "message": "आवाज़ कम करें"
+  },
+  "actionLouder": {
+    "message": "आवाज़ बढ़ाएं"
+  },
+  "actionPause": {
+    "message": "पॉज़ / प्ले"
+  },
+  "actionMark": {
+    "message": "मार्कर सेट करें"
+  },
+  "actionJump": {
+    "message": "मार्कर पर जाएं"
+  },
+  "actionDisplay": {
+    "message": "कंट्रोलर दिखाएं / छिपाएं"
+  },
+  "placeholderPressKey": {
+    "message": "कुंजी दबाएं"
+  },
+  "placeholderValue": {
+    "message": "मान (0.10)"
+  },
+  "placeholderSiteRule": {
+    "message": "youtube.com या /regex/"
+  },
+  "placeholderGlobal": {
+    "message": "(वैश्विक)"
+  },
+  "errInvalidRegex": {
+    "message": "त्रुटि: अमान्य साइट नियम regex: \"$1\"। सहेजा नहीं जा सका।"
+  },
+  "errSpeedRange": {
+    "message": "त्रुटि: \"$1\" के लिए स्पीड $2 और $3 के बीच होनी चाहिए।"
+  },
+  "errCssSyntax": {
+    "message": "त्रुटि: CSS में सिंटैक्स त्रुटि है।"
+  },
+  "errCssLimit": {
+    "message": "त्रुटि: CSS 8KB सीमा से अधिक है ($1KB)।"
+  },
+  "errSaveFailed": {
+    "message": "त्रुटि: सेटिंग्स सहेजने में विफल"
+  },
+  "errSaveException": {
+    "message": "सहेजने में त्रुटि: $1"
+  },
+  "errLoadOptions": {
+    "message": "लोड करने में त्रुटि: $1"
+  },
+  "statusRestoringDefaults": {
+    "message": "डिफ़ॉल्ट पुनर्स्थापित हो रहा है..."
+  },
+  "statusDefaultsRestored": {
+    "message": "डिफ़ॉल्ट सेटिंग्स पुनर्स्थापित की गईं"
+  },
+  "errRestoreDefaults": {
+    "message": "पुनर्स्थापना त्रुटि: $1"
+  },
+  "statusExported": {
+    "message": "सेटिंग्स निर्यात की गईं"
+  },
+  "errExport": {
+    "message": "निर्यात त्रुटि: $1"
+  },
+  "statusImported": {
+    "message": "सेटिंग्स सफलतापूर्वक आयात की गईं"
+  },
+  "errImport": {
+    "message": "आयात विफल: $1"
+  },
+  "errInvalidJson": {
+    "message": "फ़ाइल मान्य JSON नहीं है"
+  },
+  "errInvalidSettingsFile": {
+    "message": "फ़ाइल BoBo Speed सेटिंग्स फ़ाइल नहीं है"
+  },
+  "errImportWrite": {
+    "message": "आयातित सेटिंग्स लिखने में विफल"
+  },
+  "actionTemporarySpeed": {
+    "message": "अस्थायी स्पीड के लिए दबाए रखें"
+  },
+  "actionPip": {
+    "message": "पिक्चर-इन-पिक्चर (PiP)"
+  },
+  "actionCinema": {
+    "message": "सिनेमा मोड"
+  },
+  "actionLoop": {
+    "message": "A-B लूप"
+  },
+  "btnPipText": {
+    "message": "PiP"
+  },
+  "btnPipTitle": {
+    "message": "PiP टॉगल करें"
+  },
+  "btnCinemaText": {
+    "message": "सिनेमा"
+  },
+  "btnCinemaTitle": {
+    "message": "सिनेमा डिम मोड टॉगल करें"
+  },
+  "btnLoopATitle": {
+    "message": "लूप प्रारंभ (A) सेट करें"
+  },
+  "btnLoopBTitle": {
+    "message": "लूप अंत (B) सेट करें"
+  },
+  "btnLoopClearTitle": {
+    "message": "A-B लूप साफ़ करें"
+  },
+  "audioBoostTitle": {
+    "message": "ऑडियो बूस्टर"
+  },
+  "audioCompressorText": {
+    "message": "नाइट"
+  },
+  "audioCompressorTitle": {
+    "message": "नाइट मोड: तेज़ और धीमी आवाज़ को संतुलित करें"
+  },
+  "audioMonoText": {
+    "message": "मोनो"
+  },
+  "audioMonoTitle": {
+    "message": "स्टीरियो को मोनो में मिलाएं"
+  },
+  "audioResetTitle": {
+    "message": "ऑडियो रीसेट करें"
+  },
+  "toastPip": {
+    "message": "PiP बदला गया"
+  },
+  "toastCinema": {
+    "message": "सिनेमा मोड बदला गया"
+  },
+  "toastLoopA": {
+    "message": "बिंदु A सेट किया गया"
+  },
+  "toastLoopB": {
+    "message": "बिंदु B सेट — लूप चालू"
+  },
+  "toastLoopClear": {
+    "message": "A-B लूप साफ़ किया गया"
+  },
+  "toastAudioReset": {
+    "message": "ऑडियो रीसेट किया गया"
+  },
+  "openSidePanelTitle": {
+    "message": "साइड पैनल में खोलें"
+  },
+  "matrixTitle": {
+    "message": "BoBo के और मुफ़्त टूल"
+  },
+  "matrixDesc": {
+    "message": "एक ही डेवलपर के विज्ञापन-मुक्त और ओपन-सोर्स एक्सटेंशन।"
+  },
+  "matrixXinsName": {
+    "message": "XinsSaver"
+  },
+  "matrixXinsDesc": {
+    "message": "X, Instagram और Threads से 1 क्लिक में HD वीडियो और फ़ोटो डाउनलोड करें।"
+  },
+  "matrixDlName": {
+    "message": "BoBo Downloader"
+  },
+  "matrixDlDesc": {
+    "message": "Patreon, Fanbox और Fantia से बैच में मूल मीडिया डाउनलोड करें।"
+  },
+  "matrixGetBtn": {
+    "message": "प्राप्त करें ↗"
+  }
+}

@@ -65,8 +65,8 @@
    - **Audio Enhancer**: Built-in **100%–300% Volume Boost**, **Night Mode Compressor** (balances loud peaks & quiet voices), and **Mono Channel Merge**.
    - **Side Panel Support**: Pin BoBo Speed to your browser Side Panel alongside lectures or videos for uninterrupted control.
 
-3. **Streamlined Settings Center & 10 Languages**
-   - **10 Built-in Languages**: English (default), Simplified Chinese, Traditional Chinese, Japanese, Korean, German, French, Spanish, Portuguese (Brazil), and Russian.
+3. **Streamlined Settings Center & 36 Languages**
+   - **36 Built-in Languages**: English (default), Simplified & Traditional Chinese, Japanese, Korean, German, French, Spanish (ES & LatAm), Portuguese (BR & PT), Russian, Italian, Dutch, Polish, Turkish, Vietnamese, Indonesian, Thai, Malay, Filipino, Hindi, Arabic, Hebrew, Ukrainian, Czech, Slovak, Hungarian, Romanian, Swedish, Danish, Norwegian, Finnish, Greek, Bulgarian, and Croatian.
    - **Clean Bento Architecture**: Modern iOS/macOS toggle switches for speed memory, audio controller support, floating layer visibility, and exclusive keyboard capture modes.
    - **Cyber Keycap Shortcut Center**: Pre-configured with 10 intuitive default hotkeys (including `[H]` Hold for Temporary Speed), easily remapped with a single click.
 

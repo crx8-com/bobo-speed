@@ -1,0 +1,413 @@
+{
+  "extName": {
+    "message": "Controlador de Velocidade de Vídeo 16x/Áudio/Loop AB - BoBo",
+    "description": "Extension display name"
+  },
+  "shortName": {
+    "message": "BoBo Speed",
+    "description": "Extension short name"
+  },
+  "extDesc": {
+    "message": "Controla vídeos HTML5 de 0.1x a 16x com atalhos, amplificador de som 300%, modo noturno, loop A-B e Picture-in-Picture.",
+    "description": "Extension description"
+  },
+  "popupTitle": {
+    "message": "BoBo Speed"
+  },
+  "statusReady": {
+    "message": "Pronto"
+  },
+  "statusUnconnected": {
+    "message": "Desligado"
+  },
+  "statusSystemPage": {
+    "message": "Página de sistema"
+  },
+  "statusPlaying": {
+    "message": "A reproduzir"
+  },
+  "statusPageReady": {
+    "message": "Página pronta"
+  },
+  "toggleExtTitle": {
+    "message": "Ativar / Desativar extensão"
+  },
+  "extEnabledTitle": {
+    "message": "Extensão ativada (clique para desativar)"
+  },
+  "extDisabledTitle": {
+    "message": "Extensão desativada (clique para ativar)"
+  },
+  "openOptionsTitle": {
+    "message": "Definições"
+  },
+  "speedLabel": {
+    "message": "VELOCIDADE"
+  },
+  "decreaseSpeedTitle": {
+    "message": "Reduzir velocidade em 0.1×"
+  },
+  "increaseSpeedTitle": {
+    "message": "Aumentar velocidade em 0.1×"
+  },
+  "resetSpeedTitle": {
+    "message": "Repor velocidade normal 1.0×"
+  },
+  "resetSpeedText": {
+    "message": "1.00× Normal"
+  },
+  "quickPresetsTitle": {
+    "message": "Predefinições rápidas"
+  },
+  "rewind10sTitle": {
+    "message": "Recuar 10 segundos"
+  },
+  "forward10sTitle": {
+    "message": "Avançar 10 segundos"
+  },
+  "toggleHudTitle": {
+    "message": "Mostrar / Ocultar controlador flutuante"
+  },
+  "toggleHudText": {
+    "message": "Sobreposição"
+  },
+  "toastSpeed": {
+    "message": "Velocidade: $1×"
+  },
+  "toastReset": {
+    "message": "Reposto para 1.00× normal"
+  },
+  "toastSwitched": {
+    "message": "Alterado para $1×"
+  },
+  "toastRewind10": {
+    "message": "Recuar 10s ⏪"
+  },
+  "toastForward10": {
+    "message": "Avançar 10s ⏩"
+  },
+  "toastToggleHud": {
+    "message": "Controlador flutuante alternado"
+  },
+  "toastExtActivated": {
+    "message": "Extensão ativada"
+  },
+  "toastExtDisabled": {
+    "message": "Extensão desativada (atualize a página)"
+  },
+  "reviewTitle": {
+    "message": "⚡ Está a gostar do BoBo Speed?"
+  },
+  "reviewDesc": {
+    "message": "Sem anúncios e open source. Uma avaliação de 5 estrelas é o melhor apoio!"
+  },
+  "reviewDescSaved": {
+    "message": "Já poupou $MIN$ minutos. Sem anúncios e open source. Avalie com 5 estrelas!",
+    "placeholders": {
+      "min": {
+        "content": "$1"
+      }
+    }
+  },
+  "reviewDescSavedHours": {
+    "message": "Já poupou $HOURS$ horas. Sem anúncios e open source. Avalie com 5 estrelas!",
+    "placeholders": {
+      "hours": {
+        "content": "$1"
+      }
+    }
+  },
+  "reviewDescSavedDays": {
+    "message": "Já poupou $DAYS$ dias. Sem anúncios e open source. Avalie com 5 estrelas!",
+    "placeholders": {
+      "days": {
+        "content": "$1"
+      }
+    }
+  },
+  "reviewDismissTitle": {
+    "message": "Não voltar a mostrar"
+  },
+  "reviewRateBtn": {
+    "message": "⭐ Avaliar 5 estrelas"
+  },
+  "reviewRateBtnTwoStep": {
+    "message": "👍 Funciona muito bem!"
+  },
+  "reviewIssueBtn": {
+    "message": "💬 Problema"
+  },
+  "reviewLaterBtn": {
+    "message": "Mais tarde"
+  },
+  "reviewOptionsBtn": {
+    "message": "Definições / Feedback"
+  },
+  "reviewCloseBtn": {
+    "message": "Fechar"
+  },
+  "reviewIssueDesc": {
+    "message": "Pedimos desculpa pelo incómodo. Envie e-mail para support@tihub.com ou copie o registo de diagnóstico nas Definições."
+  },
+  "optionsPageTitle": {
+    "message": "BoBo Speed - Definições"
+  },
+  "brandTag": {
+    "message": "Controlador de Velocidade"
+  },
+  "saveBtnTitle": {
+    "message": "Guardar todas as alterações"
+  },
+  "saveBtnText": {
+    "message": "Guardar definições"
+  },
+  "prefSectionTitle": {
+    "message": "Preferências"
+  },
+  "prefSectionDesc": {
+    "message": "Configurar reprodução de média, memória de velocidade e atalhos exclusivos"
+  },
+  "rememberSpeedTitle": {
+    "message": "Memorizar velocidade"
+  },
+  "rememberSpeedDesc": {
+    "message": "Aplicar automaticamente a última velocidade usada a novos vídeos."
+  },
+  "audioBooleanTitle": {
+    "message": "Ativar em áudio"
+  },
+  "audioBooleanDesc": {
+    "message": "Ativar controlador de velocidade para elementos HTML5 <audio>."
+  },
+  "startHiddenTitle": {
+    "message": "Ocultar controlador por defeito"
+  },
+  "startHiddenDesc": {
+    "message": "Ocultar sobreposição ao carregar; mostrar apenas com atalho."
+  },
+  "exclusiveKeysTitle": {
+    "message": "Modo de atalhos exclusivos"
+  },
+  "exclusiveKeysDesc": {
+    "message": "Bloquear propagação de teclas para evitar conflitos com o site."
+  },
+  "shortcutsSectionTitle": {
+    "message": "Atalhos de teclado"
+  },
+  "shortcutsSectionDesc": {
+    "message": "Clique numa caixa e prima qualquer tecla; prima Backspace ou Esc para limpar."
+  },
+  "addShortcutTitle": {
+    "message": "Adicionar atalho personalizado"
+  },
+  "addShortcutText": {
+    "message": "Adicionar atalho"
+  },
+  "colAction": {
+    "message": "Ação"
+  },
+  "colKey": {
+    "message": "Atalho"
+  },
+  "colVal": {
+    "message": "Passo / Valor"
+  },
+  "colDel": {
+    "message": "Remover"
+  },
+  "actionSlower": {
+    "message": "Mais lento"
+  },
+  "actionFaster": {
+    "message": "Mais rápido"
+  },
+  "actionRewind": {
+    "message": "Recuar"
+  },
+  "actionAdvance": {
+    "message": "Avançar"
+  },
+  "actionReset": {
+    "message": "Repor velocidade (1.0x)"
+  },
+  "actionFast": {
+    "message": "Velocidade preferida"
+  },
+  "actionMuted": {
+    "message": "Silenciar"
+  },
+  "actionSofter": {
+    "message": "Diminuir volume"
+  },
+  "actionLouder": {
+    "message": "Aumentar volume"
+  },
+  "actionPause": {
+    "message": "Pausar / Reproduzir"
+  },
+  "actionMark": {
+    "message": "Definir marcador"
+  },
+  "actionJump": {
+    "message": "Ir para marcador"
+  },
+  "actionDisplay": {
+    "message": "Mostrar / Ocultar controlador"
+  },
+  "placeholderPressKey": {
+    "message": "prima uma tecla"
+  },
+  "placeholderValue": {
+    "message": "valor (0.10)"
+  },
+  "placeholderSiteRule": {
+    "message": "youtube.com ou /regex/"
+  },
+  "placeholderGlobal": {
+    "message": "(global)"
+  },
+  "errInvalidRegex": {
+    "message": "Erro: Regex de regra de site inválido: \"$1\". Não foi possível guardar."
+  },
+  "errSpeedRange": {
+    "message": "Erro: A velocidade para \"$1\" deve estar entre $2 e $3."
+  },
+  "errCssSyntax": {
+    "message": "Erro: O CSS do controlador tem erros de sintaxe. Corrija antes de guardar."
+  },
+  "errCssLimit": {
+    "message": "Erro: O CSS excede o limite de 8KB ($1KB). Reduza o tamanho."
+  },
+  "errSaveFailed": {
+    "message": "Erro: falha ao guardar definições"
+  },
+  "errSaveException": {
+    "message": "Erro ao guardar definições: $1"
+  },
+  "errLoadOptions": {
+    "message": "Erro ao carregar definições: $1"
+  },
+  "statusRestoringDefaults": {
+    "message": "A repor predefinições..."
+  },
+  "statusDefaultsRestored": {
+    "message": "Predefinições repostas"
+  },
+  "errRestoreDefaults": {
+    "message": "Erro ao repor predefinições: $1"
+  },
+  "statusExported": {
+    "message": "Definições exportadas"
+  },
+  "errExport": {
+    "message": "Erro ao exportar definições: $1"
+  },
+  "statusImported": {
+    "message": "Definições importadas com sucesso"
+  },
+  "errImport": {
+    "message": "Falha na importação: $1"
+  },
+  "errInvalidJson": {
+    "message": "O ficheiro não é um JSON válido"
+  },
+  "errInvalidSettingsFile": {
+    "message": "O ficheiro não parece ser de definições do BoBo Speed"
+  },
+  "errImportWrite": {
+    "message": "Falha ao gravar definições importadas"
+  },
+  "actionTemporarySpeed": {
+    "message": "Manter premido p/ vel. temporária"
+  },
+  "actionPip": {
+    "message": "Picture-in-Picture"
+  },
+  "actionCinema": {
+    "message": "Modo Cinema"
+  },
+  "actionLoop": {
+    "message": "Loop A-B"
+  },
+  "btnPipText": {
+    "message": "PiP"
+  },
+  "btnPipTitle": {
+    "message": "Alternar Picture-in-Picture"
+  },
+  "btnCinemaText": {
+    "message": "Cinema"
+  },
+  "btnCinemaTitle": {
+    "message": "Alternar escurecimento Modo Cinema"
+  },
+  "btnLoopATitle": {
+    "message": "Definir início do Loop (A)"
+  },
+  "btnLoopBTitle": {
+    "message": "Definir fim do Loop (B)"
+  },
+  "btnLoopClearTitle": {
+    "message": "Limpar Loop A-B"
+  },
+  "audioBoostTitle": {
+    "message": "Amplificador de Áudio"
+  },
+  "audioCompressorText": {
+    "message": "Noturno"
+  },
+  "audioCompressorTitle": {
+    "message": "Modo noturno: equilibra sons altos e baixos"
+  },
+  "audioMonoText": {
+    "message": "Mono"
+  },
+  "audioMonoTitle": {
+    "message": "Misturar canais estéreo em mono"
+  },
+  "audioResetTitle": {
+    "message": "Repor definições de áudio"
+  },
+  "toastPip": {
+    "message": "Picture-in-Picture alternado"
+  },
+  "toastCinema": {
+    "message": "Modo Cinema alternado"
+  },
+  "toastLoopA": {
+    "message": "Ponto A definido"
+  },
+  "toastLoopB": {
+    "message": "Ponto B definido — em loop"
+  },
+  "toastLoopClear": {
+    "message": "Loop A-B limpo"
+  },
+  "toastAudioReset": {
+    "message": "Áudio reposto"
+  },
+  "openSidePanelTitle": {
+    "message": "Abrir no Painel Lateral"
+  },
+  "matrixTitle": {
+    "message": "Mais ferramentas gratuitas BoBo"
+  },
+  "matrixDesc": {
+    "message": "Extensões open source e sem anúncios do mesmo programador."
+  },
+  "matrixXinsName": {
+    "message": "XinsSaver"
+  },
+  "matrixXinsDesc": {
+    "message": "Descarregue vídeos e fotos HD do X, Instagram e Threads em 1 clique."
+  },
+  "matrixDlName": {
+    "message": "BoBo Downloader"
+  },
+  "matrixDlDesc": {
+    "message": "Descarregue em lote média original do Patreon, Fanbox e Fantia."
+  },
+  "matrixGetBtn": {
+    "message": "Obter ↗"
+  }
+}

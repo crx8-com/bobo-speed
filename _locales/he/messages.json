@@ -1,0 +1,413 @@
+{
+  "extName": {
+    "message": "בקר מהירות וידאו 16x/הגברת שמע 300%/לולאת AB - BoBo",
+    "description": "Extension display name"
+  },
+  "shortName": {
+    "message": "BoBo Speed",
+    "description": "Extension short name"
+  },
+  "extDesc": {
+    "message": "שלוט במהירות וידאו HTML5 מ-0.1x עד 16x עם קיצורים, הגברת שמע 300%, מצב לילה, לולאת A-B ו-PiP.",
+    "description": "Extension description"
+  },
+  "popupTitle": {
+    "message": "BoBo Speed"
+  },
+  "statusReady": {
+    "message": "מוכן"
+  },
+  "statusUnconnected": {
+    "message": "לא מחובר"
+  },
+  "statusSystemPage": {
+    "message": "דף מערכת"
+  },
+  "statusPlaying": {
+    "message": "מנגן כעת"
+  },
+  "statusPageReady": {
+    "message": "הדף מוכן"
+  },
+  "toggleExtTitle": {
+    "message": "הפעל / השבת תוסף"
+  },
+  "extEnabledTitle": {
+    "message": "מופעל (לחץ להשבתה)"
+  },
+  "extDisabledTitle": {
+    "message": "מושבת (לחץ להפעלה)"
+  },
+  "openOptionsTitle": {
+    "message": "הגדרות"
+  },
+  "speedLabel": {
+    "message": "מהירות ניגון"
+  },
+  "decreaseSpeedTitle": {
+    "message": "האט ב-0.1×"
+  },
+  "increaseSpeedTitle": {
+    "message": "האץ ב-0.1×"
+  },
+  "resetSpeedTitle": {
+    "message": "אפס למהירות רגילה 1.0×"
+  },
+  "resetSpeedText": {
+    "message": "1.00× רגיל"
+  },
+  "quickPresetsTitle": {
+    "message": "מהירויות מהירות"
+  },
+  "rewind10sTitle": {
+    "message": "אחורה 10 שניות"
+  },
+  "forward10sTitle": {
+    "message": "קדימה 10 שניות"
+  },
+  "toggleHudTitle": {
+    "message": "הצג / הסתר בקר צף"
+  },
+  "toggleHudText": {
+    "message": "שכבה צפה"
+  },
+  "toastSpeed": {
+    "message": "מהירות: $1×"
+  },
+  "toastReset": {
+    "message": "אופס ל-1.00×"
+  },
+  "toastSwitched": {
+    "message": "הוחלף ל-$1×"
+  },
+  "toastRewind10": {
+    "message": "אחורה 10ש ⏪"
+  },
+  "toastForward10": {
+    "message": "קדימה 10ש ⏩"
+  },
+  "toastToggleHud": {
+    "message": "בקר צף הוחלף"
+  },
+  "toastExtActivated": {
+    "message": "התוסף הופעל"
+  },
+  "toastExtDisabled": {
+    "message": "התוסף הושבת (רענן את הדף)"
+  },
+  "reviewTitle": {
+    "message": "⚡ נהנה מ-BoBo Speed?"
+  },
+  "reviewDesc": {
+    "message": "ללא פרסומות ובקוד פתוח. דירוג 5 כוכבים הוא התמיכה הכי טובה!"
+  },
+  "reviewDescSaved": {
+    "message": "חסכת כבר $MIN$ דקות. חינם וללא פרסומות. דרג אותנו ב-5 כוכבים!",
+    "placeholders": {
+      "min": {
+        "content": "$1"
+      }
+    }
+  },
+  "reviewDescSavedHours": {
+    "message": "חסכת כבר $HOURS$ שעות. חינם וללא פרסומות. דרג אותנו ב-5 כוכבים!",
+    "placeholders": {
+      "hours": {
+        "content": "$1"
+      }
+    }
+  },
+  "reviewDescSavedDays": {
+    "message": "חסכת כבר $DAYS$ ימים. חינם וללא פרסומות. דרג אותנו ב-5 כוכבים!",
+    "placeholders": {
+      "days": {
+        "content": "$1"
+      }
+    }
+  },
+  "reviewDismissTitle": {
+    "message": "אל תציג שוב"
+  },
+  "reviewRateBtn": {
+    "message": "⭐ דרג 5 כוכבים"
+  },
+  "reviewRateBtnTwoStep": {
+    "message": "👍 עובד מעולה!"
+  },
+  "reviewIssueBtn": {
+    "message": "💬 בעיה"
+  },
+  "reviewLaterBtn": {
+    "message": "מאוחר יותר"
+  },
+  "reviewOptionsBtn": {
+    "message": "הגדרות / משוב"
+  },
+  "reviewCloseBtn": {
+    "message": "סגור"
+  },
+  "reviewIssueDesc": {
+    "message": "מתנצלים על אי הנוחות. שלח מייל ל-support@tihub.com או העתק יומן אבחון בהגדרות."
+  },
+  "optionsPageTitle": {
+    "message": "BoBo Speed - הגדרות"
+  },
+  "brandTag": {
+    "message": "בקר מהירות וידאו"
+  },
+  "saveBtnTitle": {
+    "message": "שמור את כל השינויים"
+  },
+  "saveBtnText": {
+    "message": "שמור הגדרות"
+  },
+  "prefSectionTitle": {
+    "message": "העדפות"
+  },
+  "prefSectionDesc": {
+    "message": "הגדר ניגון, זיכרון מהירות וקיצורי מקלדת בלעדיים"
+  },
+  "rememberSpeedTitle": {
+    "message": "זכור מהירות ניגון"
+  },
+  "rememberSpeedDesc": {
+    "message": "החל אוטומטית את המהירות האחרונה על סרטונים חדשים."
+  },
+  "audioBooleanTitle": {
+    "message": "הפעל על שמע"
+  },
+  "audioBooleanDesc": {
+    "message": "הפעל בקרת מהירות לרכיבי HTML5 <audio>."
+  },
+  "startHiddenTitle": {
+    "message": "הסתר בקר כברירת מחדל"
+  },
+  "startHiddenDesc": {
+    "message": "הסתר בטעינת הדף; הצג רק בלחיצת קיצור."
+  },
+  "exclusiveKeysTitle": {
+    "message": "מצב קיצורים בלעדי"
+  },
+  "exclusiveKeysDesc": {
+    "message": "מונע התנגשות עם קיצורי המקלדת של האתר."
+  },
+  "shortcutsSectionTitle": {
+    "message": "קיצורי מקלדת"
+  },
+  "shortcutsSectionDesc": {
+    "message": "לחץ על שדה והקש מקש; Backspace או Esc לניקוי."
+  },
+  "addShortcutTitle": {
+    "message": "הוסף קיצור מותאם"
+  },
+  "addShortcutText": {
+    "message": "הוסף קיצור"
+  },
+  "colAction": {
+    "message": "פעולה"
+  },
+  "colKey": {
+    "message": "קיצור"
+  },
+  "colVal": {
+    "message": "צעד / ערך"
+  },
+  "colDel": {
+    "message": "הסר"
+  },
+  "actionSlower": {
+    "message": "לאט יותר"
+  },
+  "actionFaster": {
+    "message": "מהר יותר"
+  },
+  "actionRewind": {
+    "message": "אחורה"
+  },
+  "actionAdvance": {
+    "message": "קדימה"
+  },
+  "actionReset": {
+    "message": "איפוס (1.0x)"
+  },
+  "actionFast": {
+    "message": "מהירות מועדפת"
+  },
+  "actionMuted": {
+    "message": "השתק"
+  },
+  "actionSofter": {
+    "message": "הנמך עוצמה"
+  },
+  "actionLouder": {
+    "message": "הגבר עוצמה"
+  },
+  "actionPause": {
+    "message": "השהה / נגן"
+  },
+  "actionMark": {
+    "message": "קבע סימנייה"
+  },
+  "actionJump": {
+    "message": "קפוץ לסימנייה"
+  },
+  "actionDisplay": {
+    "message": "הצג / הסתר בקר"
+  },
+  "placeholderPressKey": {
+    "message": "לחץ על מקש"
+  },
+  "placeholderValue": {
+    "message": "ערך (0.10)"
+  },
+  "placeholderSiteRule": {
+    "message": "youtube.com או /regex/"
+  },
+  "placeholderGlobal": {
+    "message": "(גלובלי)"
+  },
+  "errInvalidRegex": {
+    "message": "שגיאה: ביטוי רגולרי לא תקין: \"$1\". לא נשמר."
+  },
+  "errSpeedRange": {
+    "message": "שגיאה: המהירות עבור \"$1\" חייבת להיות בין $2 ל-$3."
+  },
+  "errCssSyntax": {
+    "message": "שגיאה: יש שגיאות תחביר ב-CSS."
+  },
+  "errCssLimit": {
+    "message": "שגיאה: ה-CSS חורג ממגבלת 8KB ($1KB)."
+  },
+  "errSaveFailed": {
+    "message": "שגיאה: שמירת ההגדרות נכשלה"
+  },
+  "errSaveException": {
+    "message": "שגיאה בשמירה: $1"
+  },
+  "errLoadOptions": {
+    "message": "שגיאה בטעינת הגדרות: $1"
+  },
+  "statusRestoringDefaults": {
+    "message": "משחזר ברירות מחדל..."
+  },
+  "statusDefaultsRestored": {
+    "message": "ברירות המחדל שוחזרו"
+  },
+  "errRestoreDefaults": {
+    "message": "שגיאה בשחזור: $1"
+  },
+  "statusExported": {
+    "message": "ההגדרות יוצאו"
+  },
+  "errExport": {
+    "message": "שגיאה בייצוא: $1"
+  },
+  "statusImported": {
+    "message": "ההגדרות יובאו בהצלחה"
+  },
+  "errImport": {
+    "message": "הייבוא נכשל: $1"
+  },
+  "errInvalidJson": {
+    "message": "הקובץ אינו JSON תקין"
+  },
+  "errInvalidSettingsFile": {
+    "message": "הקובץ אינו קובץ הגדרות של BoBo Speed"
+  },
+  "errImportWrite": {
+    "message": "כתיבת ההגדרות המיובאות נכשלה"
+  },
+  "actionTemporarySpeed": {
+    "message": "החזק למהירות זמנית"
+  },
+  "actionPip": {
+    "message": "תמונה בתוך תמונה (PiP)"
+  },
+  "actionCinema": {
+    "message": "מצב קולנוע"
+  },
+  "actionLoop": {
+    "message": "לולאת A-B"
+  },
+  "btnPipText": {
+    "message": "PiP"
+  },
+  "btnPipTitle": {
+    "message": "הפעל/כבה PiP"
+  },
+  "btnCinemaText": {
+    "message": "קולנוע"
+  },
+  "btnCinemaTitle": {
+    "message": "הפעל/כבה עמעום קולנוע"
+  },
+  "btnLoopATitle": {
+    "message": "תחילת לולאה (A)"
+  },
+  "btnLoopBTitle": {
+    "message": "סוף לולאה (B)"
+  },
+  "btnLoopClearTitle": {
+    "message": "נקה לולאת A-B"
+  },
+  "audioBoostTitle": {
+    "message": "מגבר שמע"
+  },
+  "audioCompressorText": {
+    "message": "לילה"
+  },
+  "audioCompressorTitle": {
+    "message": "מצב לילה: מאזן צלילים חזקים וחלשים"
+  },
+  "audioMonoText": {
+    "message": "מונו"
+  },
+  "audioMonoTitle": {
+    "message": "אחד ערוצי סטריאו למונו"
+  },
+  "audioResetTitle": {
+    "message": "אפס שמע"
+  },
+  "toastPip": {
+    "message": "PiP הוחלף"
+  },
+  "toastCinema": {
+    "message": "מצב קולנוע הוחלף"
+  },
+  "toastLoopA": {
+    "message": "נקודה A נקבעה"
+  },
+  "toastLoopB": {
+    "message": "נקודה B נקבעה — בלולאה"
+  },
+  "toastLoopClear": {
+    "message": "לולאת A-B נוקתה"
+  },
+  "toastAudioReset": {
+    "message": "השמע אופס"
+  },
+  "openSidePanelTitle": {
+    "message": "פתח בלוח הצדדי"
+  },
+  "matrixTitle": {
+    "message": "עוד כלים חינמיים מ-BoBo"
+  },
+  "matrixDesc": {
+    "message": "תוספים בקוד פתוח וללא פרסומות מאותו מפתח."
+  },
+  "matrixXinsName": {
+    "message": "XinsSaver"
+  },
+  "matrixXinsDesc": {
+    "message": "הורדת וידאו ותמונות HD מ-X, אינסטגרם ו-Threads בלחיצה אחת."
+  },
+  "matrixDlName": {
+    "message": "BoBo Downloader"
+  },
+  "matrixDlDesc": {
+    "message": "הורדה מרוכזת של מדיה מקורית מ-Patreon, Fanbox ו-Fantia."
+  },
+  "matrixGetBtn": {
+    "message": "השג ↗"
+  }
+}

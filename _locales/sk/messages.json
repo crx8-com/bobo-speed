@@ -1,0 +1,413 @@
+{
+  "extName": {
+    "message": "Zrýchlenie Videa 16x/Zvuk 300%/Slučka AB - BoBo",
+    "description": "Extension display name"
+  },
+  "shortName": {
+    "message": "BoBo Speed",
+    "description": "Extension short name"
+  },
+  "extDesc": {
+    "message": "Ovládajte rýchlosť HTML5 videa od 0.1x do 16x skratkami, zosilnením zvuku 300%, nočným režimom, A-B slučkou a PiP.",
+    "description": "Extension description"
+  },
+  "popupTitle": {
+    "message": "BoBo Speed"
+  },
+  "statusReady": {
+    "message": "Pripravené"
+  },
+  "statusUnconnected": {
+    "message": "Nepripojené"
+  },
+  "statusSystemPage": {
+    "message": "Systémová stránka"
+  },
+  "statusPlaying": {
+    "message": "Prehráva sa"
+  },
+  "statusPageReady": {
+    "message": "Stránka pripravená"
+  },
+  "toggleExtTitle": {
+    "message": "Zapnúť / Vypnúť rozšírenie"
+  },
+  "extEnabledTitle": {
+    "message": "Rozšírenie zapnuté (kliknutím vypnete)"
+  },
+  "extDisabledTitle": {
+    "message": "Rozšírenie vypnuté (kliknutím zapnete)"
+  },
+  "openOptionsTitle": {
+    "message": "Nastavenia"
+  },
+  "speedLabel": {
+    "message": "RÝCHLOSŤ"
+  },
+  "decreaseSpeedTitle": {
+    "message": "Spomaliť o 0.1×"
+  },
+  "increaseSpeedTitle": {
+    "message": "Zrýchliť o 0.1×"
+  },
+  "resetSpeedTitle": {
+    "message": "Obnoviť 1.0× normálnu rýchlosť"
+  },
+  "resetSpeedText": {
+    "message": "1.00× Normálna"
+  },
+  "quickPresetsTitle": {
+    "message": "Rýchle predvoľby"
+  },
+  "rewind10sTitle": {
+    "message": "Späť o 10 sekúnd"
+  },
+  "forward10sTitle": {
+    "message": "Vpred o 10 sekúnd"
+  },
+  "toggleHudTitle": {
+    "message": "Zobraziť / Skryť plávajúci panel"
+  },
+  "toggleHudText": {
+    "message": "Prekrytie"
+  },
+  "toastSpeed": {
+    "message": "Rýchlosť: $1×"
+  },
+  "toastReset": {
+    "message": "Obnovené na 1.00×"
+  },
+  "toastSwitched": {
+    "message": "Prepnuté na $1×"
+  },
+  "toastRewind10": {
+    "message": "Späť 10s ⏪"
+  },
+  "toastForward10": {
+    "message": "Vpred 10s ⏩"
+  },
+  "toastToggleHud": {
+    "message": "Plávajúci panel prepnutý"
+  },
+  "toastExtActivated": {
+    "message": "Rozšírenie zapnuté"
+  },
+  "toastExtDisabled": {
+    "message": "Rozšírenie vypnuté (obnovte stránku)"
+  },
+  "reviewTitle": {
+    "message": "⚡ Páči sa vám BoBo Speed?"
+  },
+  "reviewDesc": {
+    "message": "Bez reklám a open source. 5-hviezdičkové hodnotenie je najlepšia podpora!"
+  },
+  "reviewDescSaved": {
+    "message": "Ušetrených už $MIN$ minút. Bez reklám a zadarmo. Ohodnoťte nás 5 hviezdičkami!",
+    "placeholders": {
+      "min": {
+        "content": "$1"
+      }
+    }
+  },
+  "reviewDescSavedHours": {
+    "message": "Ušetrených už $HOURS$ hodín. Bez reklám a zadarmo. Ohodnoťte nás 5 hviezdičkami!",
+    "placeholders": {
+      "hours": {
+        "content": "$1"
+      }
+    }
+  },
+  "reviewDescSavedDays": {
+    "message": "Ušetrených už $DAYS$ dní. Bez reklám a zadarmo. Ohodnoťte nás 5 hviezdičkami!",
+    "placeholders": {
+      "days": {
+        "content": "$1"
+      }
+    }
+  },
+  "reviewDismissTitle": {
+    "message": "Znova nezobrazovať"
+  },
+  "reviewRateBtn": {
+    "message": "⭐ Ohodnotiť 5 hviezdami"
+  },
+  "reviewRateBtnTwoStep": {
+    "message": "👍 Funguje skvele!"
+  },
+  "reviewIssueBtn": {
+    "message": "💬 Problém"
+  },
+  "reviewLaterBtn": {
+    "message": "Neskôr"
+  },
+  "reviewOptionsBtn": {
+    "message": "Nastavenia / Spätná väzba"
+  },
+  "reviewCloseBtn": {
+    "message": "Zavrieť"
+  },
+  "reviewIssueDesc": {
+    "message": "Ospravedlňujeme sa za ťažkosti. Napíšte na support@tihub.com alebo skopírujte diagnostický log v Nastaveniach."
+  },
+  "optionsPageTitle": {
+    "message": "BoBo Speed - Nastavenia"
+  },
+  "brandTag": {
+    "message": "Ovládač rýchlosti videa"
+  },
+  "saveBtnTitle": {
+    "message": "Uložiť všetky zmeny"
+  },
+  "saveBtnText": {
+    "message": "Uložiť nastavenia"
+  },
+  "prefSectionTitle": {
+    "message": "Predvoľby"
+  },
+  "prefSectionDesc": {
+    "message": "Nastavenie prehrávania, pamäte rýchlosti a exkluzívnych skratiek"
+  },
+  "rememberSpeedTitle": {
+    "message": "Pamätať si rýchlosť"
+  },
+  "rememberSpeedDesc": {
+    "message": "Automaticky použiť poslednú rýchlosť pre nové videá."
+  },
+  "audioBooleanTitle": {
+    "message": "Povoliť pre audio"
+  },
+  "audioBooleanDesc": {
+    "message": "Zapnúť ovládanie rýchlosti pre HTML5 <audio> prvky."
+  },
+  "startHiddenTitle": {
+    "message": "Skryť ovládač predvolene"
+  },
+  "startHiddenDesc": {
+    "message": "Skryť panel pri načítaní; zobraziť iba skratkou."
+  },
+  "exclusiveKeysTitle": {
+    "message": "Exkluzívny režim skratiek"
+  },
+  "exclusiveKeysDesc": {
+    "message": "Zabraňuje konfliktom so skratkami webovej stránky."
+  },
+  "shortcutsSectionTitle": {
+    "message": "Klávesové skratky"
+  },
+  "shortcutsSectionDesc": {
+    "message": "Kliknite na pole a stlačte kláves; Backspace alebo Esc vymaže."
+  },
+  "addShortcutTitle": {
+    "message": "Pridať vlastnú skratku"
+  },
+  "addShortcutText": {
+    "message": "Pridať skratku"
+  },
+  "colAction": {
+    "message": "Akcia"
+  },
+  "colKey": {
+    "message": "Skratka"
+  },
+  "colVal": {
+    "message": "Krok / Hodnota"
+  },
+  "colDel": {
+    "message": "Odstrániť"
+  },
+  "actionSlower": {
+    "message": "Pomalšie"
+  },
+  "actionFaster": {
+    "message": "Rýchlejšie"
+  },
+  "actionRewind": {
+    "message": "Späť"
+  },
+  "actionAdvance": {
+    "message": "Vpred"
+  },
+  "actionReset": {
+    "message": "Obnoviť (1.0x)"
+  },
+  "actionFast": {
+    "message": "Obľúbená rýchlosť"
+  },
+  "actionMuted": {
+    "message": "Stlmiť"
+  },
+  "actionSofter": {
+    "message": "Znížiť hlasitosť"
+  },
+  "actionLouder": {
+    "message": "Zvýšiť hlasitosť"
+  },
+  "actionPause": {
+    "message": "Pozastaviť / Prehrať"
+  },
+  "actionMark": {
+    "message": "Nastaviť značku"
+  },
+  "actionJump": {
+    "message": "Skočiť na značku"
+  },
+  "actionDisplay": {
+    "message": "Zobraziť / Skryť ovládač"
+  },
+  "placeholderPressKey": {
+    "message": "stlačte kláves"
+  },
+  "placeholderValue": {
+    "message": "hodnota (0.10)"
+  },
+  "placeholderSiteRule": {
+    "message": "youtube.com alebo /regex/"
+  },
+  "placeholderGlobal": {
+    "message": "(globálne)"
+  },
+  "errInvalidRegex": {
+    "message": "Chyba: Neplatný regex pravidla stránky: \"$1\". Nedá sa uložiť."
+  },
+  "errSpeedRange": {
+    "message": "Chyba: Rýchlosť pre \"$1\" musí byť medzi $2 a $3."
+  },
+  "errCssSyntax": {
+    "message": "Chyba: CSS má chyby syntaxe. Opravte ich pred uložením."
+  },
+  "errCssLimit": {
+    "message": "Chyba: CSS prekračuje limit 8KB ($1KB). Skráťte ho."
+  },
+  "errSaveFailed": {
+    "message": "Chyba: nastavenia sa nepodarilo uložiť"
+  },
+  "errSaveException": {
+    "message": "Chyba pri ukladaní: $1"
+  },
+  "errLoadOptions": {
+    "message": "Chyba pri načítaní nastavení: $1"
+  },
+  "statusRestoringDefaults": {
+    "message": "Obnovovanie predvolených..."
+  },
+  "statusDefaultsRestored": {
+    "message": "Predvolené nastavenia obnovené"
+  },
+  "errRestoreDefaults": {
+    "message": "Chyba obnovenia: $1"
+  },
+  "statusExported": {
+    "message": "Nastavenia exportované"
+  },
+  "errExport": {
+    "message": "Chyba exportu: $1"
+  },
+  "statusImported": {
+    "message": "Nastavenia úspešne importované"
+  },
+  "errImport": {
+    "message": "Import zlyhal: $1"
+  },
+  "errInvalidJson": {
+    "message": "Súbor nie je platný JSON"
+  },
+  "errInvalidSettingsFile": {
+    "message": "Súbor nie je platnou konfiguráciou BoBo Speed"
+  },
+  "errImportWrite": {
+    "message": "Nepodarilo sa uložiť importované nastavenia"
+  },
+  "actionTemporarySpeed": {
+    "message": "Podržať pre dočasnú rýchlosť"
+  },
+  "actionPip": {
+    "message": "Obraz v obraze (PiP)"
+  },
+  "actionCinema": {
+    "message": "Režim kina"
+  },
+  "actionLoop": {
+    "message": "A-B slučka"
+  },
+  "btnPipText": {
+    "message": "PiP"
+  },
+  "btnPipTitle": {
+    "message": "Prepnúť Obraz v obraze"
+  },
+  "btnCinemaText": {
+    "message": "Kino"
+  },
+  "btnCinemaTitle": {
+    "message": "Prepnúť stmavenie režimu kina"
+  },
+  "btnLoopATitle": {
+    "message": "Nastaviť začiatok slučky (A)"
+  },
+  "btnLoopBTitle": {
+    "message": "Nastaviť koniec slučky (B)"
+  },
+  "btnLoopClearTitle": {
+    "message": "Vymazať A-B slučku"
+  },
+  "audioBoostTitle": {
+    "message": "Zosilňovač zvuku"
+  },
+  "audioCompressorText": {
+    "message": "Nočný"
+  },
+  "audioCompressorTitle": {
+    "message": "Nočný režim: vyrovnáva hlasné a tiché zvuky"
+  },
+  "audioMonoText": {
+    "message": "Mono"
+  },
+  "audioMonoTitle": {
+    "message": "Zlúčiť stereo do mono"
+  },
+  "audioResetTitle": {
+    "message": "Obnoviť zvuk"
+  },
+  "toastPip": {
+    "message": "PiP prepnuté"
+  },
+  "toastCinema": {
+    "message": "Režim kina prepnutý"
+  },
+  "toastLoopA": {
+    "message": "Bod A nastavený"
+  },
+  "toastLoopB": {
+    "message": "Bod B nastavený — slučka aktívna"
+  },
+  "toastLoopClear": {
+    "message": "A-B slučka vymazaná"
+  },
+  "toastAudioReset": {
+    "message": "Zvuk obnovený"
+  },
+  "openSidePanelTitle": {
+    "message": "Otvoriť v bočnom paneli"
+  },
+  "matrixTitle": {
+    "message": "Ďalšie bezplatné nástroje BoBo"
+  },
+  "matrixDesc": {
+    "message": "Open-source rozšírenia bez reklám od rovnakého vývojára."
+  },
+  "matrixXinsName": {
+    "message": "XinsSaver"
+  },
+  "matrixXinsDesc": {
+    "message": "Sťahujte HD videá a fotky z X, Instagramu a Threads na 1 klik."
+  },
+  "matrixDlName": {
+    "message": "BoBo Downloader"
+  },
+  "matrixDlDesc": {
+    "message": "Hromadné sťahovanie originálnych médií z Patreon, Fanbox a Fantia."
+  },
+  "matrixGetBtn": {
+    "message": "Získať ↗"
+  }
+}

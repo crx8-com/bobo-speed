@@ -1,0 +1,413 @@
+{
+  "extName": {
+    "message": "Videó Sebesség 16x/Hangerő 300%/A-B Loop - BoBo",
+    "description": "Extension display name"
+  },
+  "shortName": {
+    "message": "BoBo Speed",
+    "description": "Extension short name"
+  },
+  "extDesc": {
+    "message": "Szabályozd a HTML5 videók sebességét 0.1x–16x között gyorsbillentyűkkel, 300% hangerővel, éjszakai móddal és A-B loop-pal.",
+    "description": "Extension description"
+  },
+  "popupTitle": {
+    "message": "BoBo Speed"
+  },
+  "statusReady": {
+    "message": "Kész"
+  },
+  "statusUnconnected": {
+    "message": "Nincs kapcsolat"
+  },
+  "statusSystemPage": {
+    "message": "Rendszeroldal"
+  },
+  "statusPlaying": {
+    "message": "Lejátszás"
+  },
+  "statusPageReady": {
+    "message": "Oldal kész"
+  },
+  "toggleExtTitle": {
+    "message": "Bővítmény be-/kikapcsolása"
+  },
+  "extEnabledTitle": {
+    "message": "Bővítmény aktív (kattints a kikapcsoláshoz)"
+  },
+  "extDisabledTitle": {
+    "message": "Bővítmény kikapcsolva (kattints a bekapcsoláshoz)"
+  },
+  "openOptionsTitle": {
+    "message": "Beállítások"
+  },
+  "speedLabel": {
+    "message": "SEBESSÉG"
+  },
+  "decreaseSpeedTitle": {
+    "message": "Lassítás 0.1×-szel"
+  },
+  "increaseSpeedTitle": {
+    "message": "Gyorsítás 0.1×-szel"
+  },
+  "resetSpeedTitle": {
+    "message": "Visszaállítás 1.0× normálra"
+  },
+  "resetSpeedText": {
+    "message": "1.00× Normál"
+  },
+  "quickPresetsTitle": {
+    "message": "Gyors előbeállítások"
+  },
+  "rewind10sTitle": {
+    "message": "Vissza 10 másodpercet"
+  },
+  "forward10sTitle": {
+    "message": "Előre 10 másodpercet"
+  },
+  "toggleHudTitle": {
+    "message": "Lebegő vezérlő mutatása/elrejtése"
+  },
+  "toggleHudText": {
+    "message": "Átfedés"
+  },
+  "toastSpeed": {
+    "message": "Sebesség: $1×"
+  },
+  "toastReset": {
+    "message": "Visszaállítva 1.00×-ra"
+  },
+  "toastSwitched": {
+    "message": "Átváltva: $1×"
+  },
+  "toastRewind10": {
+    "message": "Vissza 10 mp ⏪"
+  },
+  "toastForward10": {
+    "message": "Előre 10 mp ⏩"
+  },
+  "toastToggleHud": {
+    "message": "Lebegő vezérlő átkapcsolva"
+  },
+  "toastExtActivated": {
+    "message": "Bővítmény bekapcsolva"
+  },
+  "toastExtDisabled": {
+    "message": "Bővítmény kikapcsolva (frissítsd az oldalt)"
+  },
+  "reviewTitle": {
+    "message": "⚡ Tetszik a BoBo Speed?"
+  },
+  "reviewDesc": {
+    "message": "Reklámmentes és nyílt forráskódú. Egy 5 csillagos értékelés a legnagyobb támogatás!"
+  },
+  "reviewDescSaved": {
+    "message": "Már $MIN$ percet spóroltál. Reklámmentes és ingyenes. Értékelj 5 csillaggal!",
+    "placeholders": {
+      "min": {
+        "content": "$1"
+      }
+    }
+  },
+  "reviewDescSavedHours": {
+    "message": "Már $HOURS$ órát spóroltál. Reklámmentes és ingyenes. Értékelj 5 csillaggal!",
+    "placeholders": {
+      "hours": {
+        "content": "$1"
+      }
+    }
+  },
+  "reviewDescSavedDays": {
+    "message": "Már $DAYS$ napot spóroltál. Reklámmentes és ingyenes. Értékelj 5 csillaggal!",
+    "placeholders": {
+      "days": {
+        "content": "$1"
+      }
+    }
+  },
+  "reviewDismissTitle": {
+    "message": "Ne mutassa többé"
+  },
+  "reviewRateBtn": {
+    "message": "⭐ 5 csillag adása"
+  },
+  "reviewRateBtnTwoStep": {
+    "message": "👍 Remekül működik!"
+  },
+  "reviewIssueBtn": {
+    "message": "💬 Probléma"
+  },
+  "reviewLaterBtn": {
+    "message": "Később"
+  },
+  "reviewOptionsBtn": {
+    "message": "Beállítások / Visszajelzés"
+  },
+  "reviewCloseBtn": {
+    "message": "Bezárás"
+  },
+  "reviewIssueDesc": {
+    "message": "Elnézést a kellemetlenségért. Írj a support@tihub.com címre vagy másold ki a diagnosztikai naplót a Beállításokban."
+  },
+  "optionsPageTitle": {
+    "message": "BoBo Speed - Beállítások"
+  },
+  "brandTag": {
+    "message": "Videó Sebességszabályozó"
+  },
+  "saveBtnTitle": {
+    "message": "Minden módosítás mentése"
+  },
+  "saveBtnText": {
+    "message": "Beállítások mentése"
+  },
+  "prefSectionTitle": {
+    "message": "Beállítások"
+  },
+  "prefSectionDesc": {
+    "message": "Lejátszás, sebességmemória és kizárólagos gyorsbillentyűk"
+  },
+  "rememberSpeedTitle": {
+    "message": "Sebesség megjegyzése"
+  },
+  "rememberSpeedDesc": {
+    "message": "Az utoljára használt sebesség automatikus alkalmazása új videókra."
+  },
+  "audioBooleanTitle": {
+    "message": "Engedélyezés hangra"
+  },
+  "audioBooleanDesc": {
+    "message": "Sebességszabályozás engedélyezése HTML5 <audio> elemekhez."
+  },
+  "startHiddenTitle": {
+    "message": "Vezérlő elrejtése alapból"
+  },
+  "startHiddenDesc": {
+    "message": "Átfedés elrejtése betöltéskor; megjelenítés csak gyorsbillentyűvel."
+  },
+  "exclusiveKeysTitle": {
+    "message": "Kizárólagos gyorsbillentyű mód"
+  },
+  "exclusiveKeysDesc": {
+    "message": "Megakadályozza az ütközést az oldal saját gyorsbillentyűivel."
+  },
+  "shortcutsSectionTitle": {
+    "message": "Gyorsbillentyűk"
+  },
+  "shortcutsSectionDesc": {
+    "message": "Kattints a mezőre és nyomj meg egy billentyűt; törlés: Backspace vagy Esc."
+  },
+  "addShortcutTitle": {
+    "message": "Egyéni gyorsbillentyű hozzáadása"
+  },
+  "addShortcutText": {
+    "message": "Gyorsbillentyű hozzáadása"
+  },
+  "colAction": {
+    "message": "Művelet"
+  },
+  "colKey": {
+    "message": "Billentyű"
+  },
+  "colVal": {
+    "message": "Lépés / Érték"
+  },
+  "colDel": {
+    "message": "Törlés"
+  },
+  "actionSlower": {
+    "message": "Lassabb"
+  },
+  "actionFaster": {
+    "message": "Gyorsabb"
+  },
+  "actionRewind": {
+    "message": "Visszatekerés"
+  },
+  "actionAdvance": {
+    "message": "Előretekerés"
+  },
+  "actionReset": {
+    "message": "Alaphelyzet (1.0x)"
+  },
+  "actionFast": {
+    "message": "Kedvenc sebesség"
+  },
+  "actionMuted": {
+    "message": "Némítás"
+  },
+  "actionSofter": {
+    "message": "Halkítás"
+  },
+  "actionLouder": {
+    "message": "Hangosítás"
+  },
+  "actionPause": {
+    "message": "Szünet / Lejátszás"
+  },
+  "actionMark": {
+    "message": "Jelölő beállítása"
+  },
+  "actionJump": {
+    "message": "Ugrás a jelölőhöz"
+  },
+  "actionDisplay": {
+    "message": "Vezérlő mutatása/elrejtése"
+  },
+  "placeholderPressKey": {
+    "message": "nyomj billentyűt"
+  },
+  "placeholderValue": {
+    "message": "érték (0.10)"
+  },
+  "placeholderSiteRule": {
+    "message": "youtube.com vagy /regex/"
+  },
+  "placeholderGlobal": {
+    "message": "(globális)"
+  },
+  "errInvalidRegex": {
+    "message": "Hiba: Érvénytelen regex szabály: \"$1\". Nem menthető."
+  },
+  "errSpeedRange": {
+    "message": "Hiba: A(z) \"$1\" sebességének $2 és $3 között kell lennie."
+  },
+  "errCssSyntax": {
+    "message": "Hiba: A CSS szintaktikai hibát tartalmaz. Javítsd mentés előtt."
+  },
+  "errCssLimit": {
+    "message": "Hiba: A CSS meghaladja a 8KB limitet ($1KB). Csökkentsd a méretét."
+  },
+  "errSaveFailed": {
+    "message": "Hiba: a beállítások mentése sikertelen"
+  },
+  "errSaveException": {
+    "message": "Mentési hiba: $1"
+  },
+  "errLoadOptions": {
+    "message": "Betöltési hiba: $1"
+  },
+  "statusRestoringDefaults": {
+    "message": "Alapértelmezések visszaállítása..."
+  },
+  "statusDefaultsRestored": {
+    "message": "Alapértelmezések visszaállítva"
+  },
+  "errRestoreDefaults": {
+    "message": "Visszaállítási hiba: $1"
+  },
+  "statusExported": {
+    "message": "Beállítások exportálva"
+  },
+  "errExport": {
+    "message": "Exportálási hiba: $1"
+  },
+  "statusImported": {
+    "message": "Beállítások sikeresen importálva"
+  },
+  "errImport": {
+    "message": "Importálás sikertelen: $1"
+  },
+  "errInvalidJson": {
+    "message": "A fájl nem érvényes JSON"
+  },
+  "errInvalidSettingsFile": {
+    "message": "A fájl nem érvényes BoBo Speed konfiguráció"
+  },
+  "errImportWrite": {
+    "message": "Nem sikerült menteni az importált beállításokat"
+  },
+  "actionTemporarySpeed": {
+    "message": "Nyomva tartás ideigl. sebességhez"
+  },
+  "actionPip": {
+    "message": "Kép a képben (PiP)"
+  },
+  "actionCinema": {
+    "message": "Mozi mód"
+  },
+  "actionLoop": {
+    "message": "A-B Loop"
+  },
+  "btnPipText": {
+    "message": "PiP"
+  },
+  "btnPipTitle": {
+    "message": "Kép a képben váltása"
+  },
+  "btnCinemaText": {
+    "message": "Mozi"
+  },
+  "btnCinemaTitle": {
+    "message": "Mozi sötétítés váltása"
+  },
+  "btnLoopATitle": {
+    "message": "Loop kezdete (A)"
+  },
+  "btnLoopBTitle": {
+    "message": "Loop vége (B)"
+  },
+  "btnLoopClearTitle": {
+    "message": "A-B Loop törlése"
+  },
+  "audioBoostTitle": {
+    "message": "Hangerősítő"
+  },
+  "audioCompressorText": {
+    "message": "Éjszakai"
+  },
+  "audioCompressorTitle": {
+    "message": "Éjszakai mód: kiegyenlíti a hangos és halk részeket"
+  },
+  "audioMonoText": {
+    "message": "Mono"
+  },
+  "audioMonoTitle": {
+    "message": "Sztereó csatornák egyesítése monóra"
+  },
+  "audioResetTitle": {
+    "message": "Hang visszaállítása"
+  },
+  "toastPip": {
+    "message": "PiP átkapcsolva"
+  },
+  "toastCinema": {
+    "message": "Mozi mód átkapcsolva"
+  },
+  "toastLoopA": {
+    "message": "A pont beállítva"
+  },
+  "toastLoopB": {
+    "message": "B pont beállítva — ismétlés aktív"
+  },
+  "toastLoopClear": {
+    "message": "A-B Loop törölve"
+  },
+  "toastAudioReset": {
+    "message": "Hangerősítő visszaállítva"
+  },
+  "openSidePanelTitle": {
+    "message": "Megnyitás oldalsávban"
+  },
+  "matrixTitle": {
+    "message": "További ingyenes BoBo eszközök"
+  },
+  "matrixDesc": {
+    "message": "Reklámmentes, nyílt forráskódú bővítmények ugyanattól a fejlesztőtől."
+  },
+  "matrixXinsName": {
+    "message": "XinsSaver"
+  },
+  "matrixXinsDesc": {
+    "message": "HD videók és fotók letöltése X-ről, Instagramról és Threadsről 1 kattintással."
+  },
+  "matrixDlName": {
+    "message": "BoBo Downloader"
+  },
+  "matrixDlDesc": {
+    "message": "Eredeti média tömeges letöltése Patreon, Fanbox és Fantia oldalakról."
+  },
+  "matrixGetBtn": {
+    "message": "Megszerzés ↗"
+  }
+}

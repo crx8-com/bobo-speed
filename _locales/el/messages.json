@@ -1,0 +1,413 @@
+{
+  "extName": {
+    "message": "Ταχύτητα Βίντεο 16x/Ήχος 300%/Βρόχος AB - BoBo",
+    "description": "Extension display name"
+  },
+  "shortName": {
+    "message": "BoBo Speed",
+    "description": "Extension short name"
+  },
+  "extDesc": {
+    "message": "Ελέγξτε την ταχύτητα βίντεο HTML5 από 0.1x έως 16x με συντομεύσεις, ενίσχυση ήχου 300%, νυχτερινή λειτουργία και A-B loop.",
+    "description": "Extension description"
+  },
+  "popupTitle": {
+    "message": "BoBo Speed"
+  },
+  "statusReady": {
+    "message": "Έτοιμο"
+  },
+  "statusUnconnected": {
+    "message": "Μη συνδεδεμένο"
+  },
+  "statusSystemPage": {
+    "message": "Σελίδα συστήματος"
+  },
+  "statusPlaying": {
+    "message": "Αναπαραγωγή"
+  },
+  "statusPageReady": {
+    "message": "Σελίδα έτοιμη"
+  },
+  "toggleExtTitle": {
+    "message": "Ενεργοποίηση / Απενεργοποίηση"
+  },
+  "extEnabledTitle": {
+    "message": "Ενεργό (κλικ για απενεργοποίηση)"
+  },
+  "extDisabledTitle": {
+    "message": "Ανενεργό (κλικ για ενεργοποίηση)"
+  },
+  "openOptionsTitle": {
+    "message": "Ρυθμίσεις"
+  },
+  "speedLabel": {
+    "message": "ΤΑΧΥΤΗΤΑ"
+  },
+  "decreaseSpeedTitle": {
+    "message": "Μείωση ταχύτητας κατά 0.1×"
+  },
+  "increaseSpeedTitle": {
+    "message": "Αύξηση ταχύτητας κατά 0.1×"
+  },
+  "resetSpeedTitle": {
+    "message": "Επαναφορά σε 1.0× κανονική"
+  },
+  "resetSpeedText": {
+    "message": "1.00× Κανονική"
+  },
+  "quickPresetsTitle": {
+    "message": "Γρήγορες επιλογές"
+  },
+  "rewind10sTitle": {
+    "message": "Πίσω 10 δευτερόλεπτα"
+  },
+  "forward10sTitle": {
+    "message": "Μπροστά 10 δευτερόλεπτα"
+  },
+  "toggleHudTitle": {
+    "message": "Εμφάνιση / Απόκρυψη πλωτού ελέγχου"
+  },
+  "toggleHudText": {
+    "message": "Επικάλυψη"
+  },
+  "toastSpeed": {
+    "message": "Ταχύτητα: $1×"
+  },
+  "toastReset": {
+    "message": "Επαναφορά σε 1.00×"
+  },
+  "toastSwitched": {
+    "message": "Αλλαγή σε $1×"
+  },
+  "toastRewind10": {
+    "message": "Πίσω 10δ ⏪"
+  },
+  "toastForward10": {
+    "message": "Μπροστά 10δ ⏩"
+  },
+  "toastToggleHud": {
+    "message": "Εναλλαγή πλωτού ελέγχου"
+  },
+  "toastExtActivated": {
+    "message": "Η επέκταση ενεργοποιήθηκε"
+  },
+  "toastExtDisabled": {
+    "message": "Η επέκταση απενεργοποιήθηκε (ανανεώστε)"
+  },
+  "reviewTitle": {
+    "message": "⚡ Σας αρέσει το BoBo Speed;"
+  },
+  "reviewDesc": {
+    "message": "Χωρίς διαφημίσεις & open source. Μια κριτική 5 αστέρων είναι η καλύτερη υποστήριξη!"
+  },
+  "reviewDescSaved": {
+    "message": "Εξοικονομήσατε $MIN$ λεπτά. Δωρεάν & χωρίς διαφημίσεις. Βαθμολογήστε μας με 5 αστέρια!",
+    "placeholders": {
+      "min": {
+        "content": "$1"
+      }
+    }
+  },
+  "reviewDescSavedHours": {
+    "message": "Εξοικονομήσατε $HOURS$ ώρες. Δωρεάν & χωρίς διαφημίσεις. Βαθμολογήστε μας με 5 αστέρια!",
+    "placeholders": {
+      "hours": {
+        "content": "$1"
+      }
+    }
+  },
+  "reviewDescSavedDays": {
+    "message": "Εξοικονομήσατε $DAYS$ ημέρες. Δωρεάν & χωρίς διαφημίσεις. Βαθμολογήστε μας με 5 αστέρια!",
+    "placeholders": {
+      "days": {
+        "content": "$1"
+      }
+    }
+  },
+  "reviewDismissTitle": {
+    "message": "Να μην εμφανιστεί ξανά"
+  },
+  "reviewRateBtn": {
+    "message": "⭐ Βαθμολογία 5 αστέρων"
+  },
+  "reviewRateBtnTwoStep": {
+    "message": "👍 Λειτουργεί τέλεια!"
+  },
+  "reviewIssueBtn": {
+    "message": "💬 Πρόβλημα"
+  },
+  "reviewLaterBtn": {
+    "message": "Αργότερα"
+  },
+  "reviewOptionsBtn": {
+    "message": "Ρυθμίσεις / Σχόλια"
+  },
+  "reviewCloseBtn": {
+    "message": "Κλείσιμο"
+  },
+  "reviewIssueDesc": {
+    "message": "Ζητούμε συγγνώμη. Στείλτε email στο support@tihub.com ή αντιγράψτε το αρχείο καταγραφής στις Ρυθμίσεις."
+  },
+  "optionsPageTitle": {
+    "message": "BoBo Speed - Ρυθμίσεις"
+  },
+  "brandTag": {
+    "message": "Ελεγκτής Ταχύτητας Βίντεο"
+  },
+  "saveBtnTitle": {
+    "message": "Αποθήκευση όλων των αλλαγών"
+  },
+  "saveBtnText": {
+    "message": "Αποθήκευση"
+  },
+  "prefSectionTitle": {
+    "message": "Προτιμήσεις"
+  },
+  "prefSectionDesc": {
+    "message": "Ρύθμιση αναπαραγωγής, μνήμης ταχύτητας και συντομεύσεων"
+  },
+  "rememberSpeedTitle": {
+    "message": "Απομνημόνευση ταχύτητας"
+  },
+  "rememberSpeedDesc": {
+    "message": "Αυτόματη εφαρμογή της τελευταίας ταχύτητας σε νέα βίντεο."
+  },
+  "audioBooleanTitle": {
+    "message": "Ενεργοποίηση σε ήχο"
+  },
+  "audioBooleanDesc": {
+    "message": "Ενεργοποίηση ελέγχου ταχύτητας για στοιχεία HTML5 <audio>."
+  },
+  "startHiddenTitle": {
+    "message": "Απόκρυψη ελεγκτή από προεπιλογή"
+  },
+  "startHiddenDesc": {
+    "message": "Απόκρυψη κατά τη φόρτωση· εμφάνιση μόνο με συντόμευση."
+  },
+  "exclusiveKeysTitle": {
+    "message": "Αποκλειστική λειτουργία συντομεύσεων"
+  },
+  "exclusiveKeysDesc": {
+    "message": "Αποτρέπει συγκρούσεις με τις συντομεύσεις της ιστοσελίδας."
+  },
+  "shortcutsSectionTitle": {
+    "message": "Συντομεύσεις πληκτρολογίου"
+  },
+  "shortcutsSectionDesc": {
+    "message": "Κάντε κλικ και πατήστε ένα πλήκτρο· Backspace ή Esc για καθαρισμό."
+  },
+  "addShortcutTitle": {
+    "message": "Προσθήκη συντόμευσης"
+  },
+  "addShortcutText": {
+    "message": "Προσθήκη συντόμευσης"
+  },
+  "colAction": {
+    "message": "Ενέργεια"
+  },
+  "colKey": {
+    "message": "Πλήκτρο"
+  },
+  "colVal": {
+    "message": "Βήμα / Τιμή"
+  },
+  "colDel": {
+    "message": "Αφαίρεση"
+  },
+  "actionSlower": {
+    "message": "Πιο αργά"
+  },
+  "actionFaster": {
+    "message": "Πιο γρήγορα"
+  },
+  "actionRewind": {
+    "message": "Πίσω"
+  },
+  "actionAdvance": {
+    "message": "Μπροστά"
+  },
+  "actionReset": {
+    "message": "Επαναφορά (1.0x)"
+  },
+  "actionFast": {
+    "message": "Αγαπημένη ταχύτητα"
+  },
+  "actionMuted": {
+    "message": "Σίγαση"
+  },
+  "actionSofter": {
+    "message": "Μείωση έντασης"
+  },
+  "actionLouder": {
+    "message": "Αύξηση έντασης"
+  },
+  "actionPause": {
+    "message": "Παύση / Αναπαραγωγή"
+  },
+  "actionMark": {
+    "message": "Ορισμός δείκτη"
+  },
+  "actionJump": {
+    "message": "Μετάβαση σε δείκτη"
+  },
+  "actionDisplay": {
+    "message": "Εμφάνιση / Απόκρυψη"
+  },
+  "placeholderPressKey": {
+    "message": "πατήστε πλήκτρο"
+  },
+  "placeholderValue": {
+    "message": "τιμή (0.10)"
+  },
+  "placeholderSiteRule": {
+    "message": "youtube.com ή /regex/"
+  },
+  "placeholderGlobal": {
+    "message": "(καθολικό)"
+  },
+  "errInvalidRegex": {
+    "message": "Σφάλμα: Μη έγκυρο regex κανόνα: \"$1\". Αδύνατη η αποθήκευση."
+  },
+  "errSpeedRange": {
+    "message": "Σφάλμα: Η ταχύτητα για \"$1\" πρέπει να είναι μεταξύ $2 και $3."
+  },
+  "errCssSyntax": {
+    "message": "Σφάλμα: Το CSS περιέχει συντακτικά σφάλματα."
+  },
+  "errCssLimit": {
+    "message": "Σφάλμα: Το CSS υπερβαίνει το όριο των 8KB ($1KB)."
+  },
+  "errSaveFailed": {
+    "message": "Σφάλμα: αποτυχία αποθήκευσης ρυθμίσεων"
+  },
+  "errSaveException": {
+    "message": "Σφάλμα αποθήκευσης: $1"
+  },
+  "errLoadOptions": {
+    "message": "Σφάλμα φόρτωσης ρυθμίσεων: $1"
+  },
+  "statusRestoringDefaults": {
+    "message": "Επαναφορά προεπιλογών..."
+  },
+  "statusDefaultsRestored": {
+    "message": "Οι προεπιλογές επαναφέρθηκαν"
+  },
+  "errRestoreDefaults": {
+    "message": "Σφάλμα επαναφοράς: $1"
+  },
+  "statusExported": {
+    "message": "Οι ρυθμίσεις εξήχθησαν"
+  },
+  "errExport": {
+    "message": "Σφάλμα εξαγωγής: $1"
+  },
+  "statusImported": {
+    "message": "Οι ρυθμίσεις εισήχθησαν επιτυχώς"
+  },
+  "errImport": {
+    "message": "Αποτυχία εισαγωγής: $1"
+  },
+  "errInvalidJson": {
+    "message": "Το αρχείο δεν είναι έγκυρο JSON"
+  },
+  "errInvalidSettingsFile": {
+    "message": "Το αρχείο δεν είναι ρυθμίσεις BoBo Speed"
+  },
+  "errImportWrite": {
+    "message": "Αποτυχία εγγραφής ρυθμίσεων"
+  },
+  "actionTemporarySpeed": {
+    "message": "Κράτημα για προσωρ. ταχύτητα"
+  },
+  "actionPip": {
+    "message": "Εικόνα σε εικόνα (PiP)"
+  },
+  "actionCinema": {
+    "message": "Λειτουργία Σινεμά"
+  },
+  "actionLoop": {
+    "message": "Βρόχος A-B"
+  },
+  "btnPipText": {
+    "message": "PiP"
+  },
+  "btnPipTitle": {
+    "message": "Εναλλαγή PiP"
+  },
+  "btnCinemaText": {
+    "message": "Σινεμά"
+  },
+  "btnCinemaTitle": {
+    "message": "Εναλλαγή σκοτεινής λειτουργίας Σινεμά"
+  },
+  "btnLoopATitle": {
+    "message": "Αρχή βρόχου (A)"
+  },
+  "btnLoopBTitle": {
+    "message": "Τέλος βρόχου (B)"
+  },
+  "btnLoopClearTitle": {
+    "message": "Καθαρισμός βρόχου A-B"
+  },
+  "audioBoostTitle": {
+    "message": "Ενισχυτής Ήχου"
+  },
+  "audioCompressorText": {
+    "message": "Νύχτα"
+  },
+  "audioCompressorTitle": {
+    "message": "Νυχτερινή λειτουργία: εξισορροπεί ήχους"
+  },
+  "audioMonoText": {
+    "message": "Μονο"
+  },
+  "audioMonoTitle": {
+    "message": "Συγχώνευση στερεοφωνικού σε μονοφωνικό"
+  },
+  "audioResetTitle": {
+    "message": "Επαναφορά ήχου"
+  },
+  "toastPip": {
+    "message": "Εναλλαγή PiP"
+  },
+  "toastCinema": {
+    "message": "Εναλλαγή Σινεμά"
+  },
+  "toastLoopA": {
+    "message": "Ορίστηκε το σημείο A"
+  },
+  "toastLoopB": {
+    "message": "Ορίστηκε το σημείο B — βρόχος ενεργός"
+  },
+  "toastLoopClear": {
+    "message": "Ο βρόχος A-B καθαρίστηκε"
+  },
+  "toastAudioReset": {
+    "message": "Ο ήχος επαναφέρθηκε"
+  },
+  "openSidePanelTitle": {
+    "message": "Άνοιγμα στον πλαϊνό πίνακα"
+  },
+  "matrixTitle": {
+    "message": "Περισσότερα δωρεάν εργαλεία BoBo"
+  },
+  "matrixDesc": {
+    "message": "Επεκτάσεις open source χωρίς διαφημίσεις από τον ίδιο δημιουργό."
+  },
+  "matrixXinsName": {
+    "message": "XinsSaver"
+  },
+  "matrixXinsDesc": {
+    "message": "Λήψη βίντεο & φωτό HD από X, Instagram & Threads με 1 κλικ."
+  },
+  "matrixDlName": {
+    "message": "BoBo Downloader"
+  },
+  "matrixDlDesc": {
+    "message": "Μαζική λήψη αρχείων από Patreon, Fanbox & Fantia."
+  },
+  "matrixGetBtn": {
+    "message": "Λήψη ↗"
+  }
+}

@@ -1,0 +1,413 @@
+{
+  "extName": {
+    "message": "Videohastighet 16x/Ljudboost 300%/AB-loop - BoBo",
+    "description": "Extension display name"
+  },
+  "shortName": {
+    "message": "BoBo Speed",
+    "description": "Extension short name"
+  },
+  "extDesc": {
+    "message": "Styr HTML5-videohastighet från 0.1x till 16x med snabbkommandon, 300% ljudboost, nattläge, A-B-loop och PiP.",
+    "description": "Extension description"
+  },
+  "popupTitle": {
+    "message": "BoBo Speed"
+  },
+  "statusReady": {
+    "message": "Redo"
+  },
+  "statusUnconnected": {
+    "message": "Ej ansluten"
+  },
+  "statusSystemPage": {
+    "message": "Systemsida"
+  },
+  "statusPlaying": {
+    "message": "Spelar upp"
+  },
+  "statusPageReady": {
+    "message": "Sida redo"
+  },
+  "toggleExtTitle": {
+    "message": "Aktivera / Inaktivera tillägg"
+  },
+  "extEnabledTitle": {
+    "message": "Tillägg aktiverat (klicka för att inaktivera)"
+  },
+  "extDisabledTitle": {
+    "message": "Tillägg inaktiverat (klicka för att aktivera)"
+  },
+  "openOptionsTitle": {
+    "message": "Inställningar"
+  },
+  "speedLabel": {
+    "message": "HASTIGHET"
+  },
+  "decreaseSpeedTitle": {
+    "message": "Sänk hastighet med 0.1×"
+  },
+  "increaseSpeedTitle": {
+    "message": "Öka hastighet med 0.1×"
+  },
+  "resetSpeedTitle": {
+    "message": "Återställ till 1.0× normal"
+  },
+  "resetSpeedText": {
+    "message": "1.00× Normal"
+  },
+  "quickPresetsTitle": {
+    "message": "Snabbval"
+  },
+  "rewind10sTitle": {
+    "message": "Spola tillbaka 10 sekunder"
+  },
+  "forward10sTitle": {
+    "message": "Spola framåt 10 sekunder"
+  },
+  "toggleHudTitle": {
+    "message": "Visa / Dölj flytande kontroll"
+  },
+  "toggleHudText": {
+    "message": "Överlägg"
+  },
+  "toastSpeed": {
+    "message": "Hastighet: $1×"
+  },
+  "toastReset": {
+    "message": "Återställt till 1.00×"
+  },
+  "toastSwitched": {
+    "message": "Ändrat till $1×"
+  },
+  "toastRewind10": {
+    "message": "Bakåt 10s ⏪"
+  },
+  "toastForward10": {
+    "message": "Framåt 10s ⏩"
+  },
+  "toastToggleHud": {
+    "message": "Flytande kontroll växlad"
+  },
+  "toastExtActivated": {
+    "message": "Tillägg aktiverat"
+  },
+  "toastExtDisabled": {
+    "message": "Tillägg inaktiverat (ladda om sidan)"
+  },
+  "reviewTitle": {
+    "message": "⚡ Gillar du BoBo Speed?"
+  },
+  "reviewDesc": {
+    "message": "Reklamfritt och öppen källkod. Ett 5-stjärnigt betyg är det bästa stödet!"
+  },
+  "reviewDescSaved": {
+    "message": "Du har sparat $MIN$ minuter hittills. Reklamfritt & open source. Ge oss 5 stjärnor!",
+    "placeholders": {
+      "min": {
+        "content": "$1"
+      }
+    }
+  },
+  "reviewDescSavedHours": {
+    "message": "Du har sparat $HOURS$ timmar hittills. Reklamfritt & open source. Ge oss 5 stjärnor!",
+    "placeholders": {
+      "hours": {
+        "content": "$1"
+      }
+    }
+  },
+  "reviewDescSavedDays": {
+    "message": "Du har sparat $DAYS$ dagar hittills. Reklamfritt & open source. Ge oss 5 stjärnor!",
+    "placeholders": {
+      "days": {
+        "content": "$1"
+      }
+    }
+  },
+  "reviewDismissTitle": {
+    "message": "Visa inte igen"
+  },
+  "reviewRateBtn": {
+    "message": "⭐ Ge 5 stjärnor"
+  },
+  "reviewRateBtnTwoStep": {
+    "message": "👍 Fungerar toppen!"
+  },
+  "reviewIssueBtn": {
+    "message": "💬 Problem"
+  },
+  "reviewLaterBtn": {
+    "message": "Senare"
+  },
+  "reviewOptionsBtn": {
+    "message": "Inställningar / Feedback"
+  },
+  "reviewCloseBtn": {
+    "message": "Stäng"
+  },
+  "reviewIssueDesc": {
+    "message": "Ledsen för besväret. Mejla support@tihub.com eller kopiera diagnostiklogg i Inställningar."
+  },
+  "optionsPageTitle": {
+    "message": "BoBo Speed - Inställningar"
+  },
+  "brandTag": {
+    "message": "Videohastighetskontroll"
+  },
+  "saveBtnTitle": {
+    "message": "Spara alla ändringar"
+  },
+  "saveBtnText": {
+    "message": "Spara inställningar"
+  },
+  "prefSectionTitle": {
+    "message": "Inställningar"
+  },
+  "prefSectionDesc": {
+    "message": "Konfigurera uppspelning, hastighetsminne och exklusiva kortkommandon"
+  },
+  "rememberSpeedTitle": {
+    "message": "Kom ihåg hastighet"
+  },
+  "rememberSpeedDesc": {
+    "message": "Använd automatiskt senaste hastigheten för nya videor."
+  },
+  "audioBooleanTitle": {
+    "message": "Aktivera för ljud"
+  },
+  "audioBooleanDesc": {
+    "message": "Aktivera hastighetskontroll för HTML5 <audio>-element."
+  },
+  "startHiddenTitle": {
+    "message": "Dölj kontroll som standard"
+  },
+  "startHiddenDesc": {
+    "message": "Dölj överlägg vid sidladdning; visa endast via kortkommando."
+  },
+  "exclusiveKeysTitle": {
+    "message": "Exklusivt kortkommandoläge"
+  },
+  "exclusiveKeysDesc": {
+    "message": "Förhindra konflikter med webbplatsens egna kortkommandon."
+  },
+  "shortcutsSectionTitle": {
+    "message": "Kortkommandon"
+  },
+  "shortcutsSectionDesc": {
+    "message": "Klicka i ett fält och tryck på en tangent; Backspace eller Esc rensar."
+  },
+  "addShortcutTitle": {
+    "message": "Lägg till anpassat kortkommando"
+  },
+  "addShortcutText": {
+    "message": "Lägg till kortkommando"
+  },
+  "colAction": {
+    "message": "Åtgärd"
+  },
+  "colKey": {
+    "message": "Tangent"
+  },
+  "colVal": {
+    "message": "Steg / Värde"
+  },
+  "colDel": {
+    "message": "Ta bort"
+  },
+  "actionSlower": {
+    "message": "Långsammare"
+  },
+  "actionFaster": {
+    "message": "Snabbare"
+  },
+  "actionRewind": {
+    "message": "Bakåt"
+  },
+  "actionAdvance": {
+    "message": "Framåt"
+  },
+  "actionReset": {
+    "message": "Återställ (1.0x)"
+  },
+  "actionFast": {
+    "message": "Favorithastighet"
+  },
+  "actionMuted": {
+    "message": "Ljud av"
+  },
+  "actionSofter": {
+    "message": "Sänk volym"
+  },
+  "actionLouder": {
+    "message": "Höj volym"
+  },
+  "actionPause": {
+    "message": "Pausa / Spela"
+  },
+  "actionMark": {
+    "message": "Sätt markör"
+  },
+  "actionJump": {
+    "message": "Hoppa till markör"
+  },
+  "actionDisplay": {
+    "message": "Visa / Dölj kontroll"
+  },
+  "placeholderPressKey": {
+    "message": "tryck en tangent"
+  },
+  "placeholderValue": {
+    "message": "värde (0.10)"
+  },
+  "placeholderSiteRule": {
+    "message": "youtube.com eller /regex/"
+  },
+  "placeholderGlobal": {
+    "message": "(global)"
+  },
+  "errInvalidRegex": {
+    "message": "Fel: Ogiltigt regex för webbplatsregel: \"$1\". Kunde inte spara."
+  },
+  "errSpeedRange": {
+    "message": "Fel: Hastigheten för \"$1\" måste vara mellan $2 och $3."
+  },
+  "errCssSyntax": {
+    "message": "Fel: CSS innehåller syntaxfel. Åtgärda innan du sparar."
+  },
+  "errCssLimit": {
+    "message": "Fel: CSS överskrider gränsen på 8KB ($1KB). Minska storleken."
+  },
+  "errSaveFailed": {
+    "message": "Fel: kunde inte spara inställningar"
+  },
+  "errSaveException": {
+    "message": "Fel vid sparande: $1"
+  },
+  "errLoadOptions": {
+    "message": "Fel vid inläsning: $1"
+  },
+  "statusRestoringDefaults": {
+    "message": "Återställer standard..."
+  },
+  "statusDefaultsRestored": {
+    "message": "Standardinställningar återställda"
+  },
+  "errRestoreDefaults": {
+    "message": "Fel vid återställning: $1"
+  },
+  "statusExported": {
+    "message": "Inställningar exporterade"
+  },
+  "errExport": {
+    "message": "Exportfel: $1"
+  },
+  "statusImported": {
+    "message": "Inställningar importerade"
+  },
+  "errImport": {
+    "message": "Import misslyckades: $1"
+  },
+  "errInvalidJson": {
+    "message": "Filen är inte giltig JSON"
+  },
+  "errInvalidSettingsFile": {
+    "message": "Filen ser inte ut som en BoBo Speed-konfiguration"
+  },
+  "errImportWrite": {
+    "message": "Kunde inte spara importerade inställningar"
+  },
+  "actionTemporarySpeed": {
+    "message": "Håll in för tillf. hastighet"
+  },
+  "actionPip": {
+    "message": "Bild-i-bild (PiP)"
+  },
+  "actionCinema": {
+    "message": "Bioläge"
+  },
+  "actionLoop": {
+    "message": "A-B-loop"
+  },
+  "btnPipText": {
+    "message": "PiP"
+  },
+  "btnPipTitle": {
+    "message": "Växla Bild-i-bild"
+  },
+  "btnCinemaText": {
+    "message": "Bio"
+  },
+  "btnCinemaTitle": {
+    "message": "Växla biolägesdimning"
+  },
+  "btnLoopATitle": {
+    "message": "Sätt loopstart (A)"
+  },
+  "btnLoopBTitle": {
+    "message": "Sätt loopslut (B)"
+  },
+  "btnLoopClearTitle": {
+    "message": "Rensa A-B-loop"
+  },
+  "audioBoostTitle": {
+    "message": "Ljudförstärkare"
+  },
+  "audioCompressorText": {
+    "message": "Natt"
+  },
+  "audioCompressorTitle": {
+    "message": "Nattläge: balanserar höga och låga ljud"
+  },
+  "audioMonoText": {
+    "message": "Mono"
+  },
+  "audioMonoTitle": {
+    "message": "Slå ihop stereo till mono"
+  },
+  "audioResetTitle": {
+    "message": "Återställ ljud"
+  },
+  "toastPip": {
+    "message": "Bild-i-bild växlad"
+  },
+  "toastCinema": {
+    "message": "Bioläge växlat"
+  },
+  "toastLoopA": {
+    "message": "Punkt A satt"
+  },
+  "toastLoopB": {
+    "message": "Punkt B satt — loopar"
+  },
+  "toastLoopClear": {
+    "message": "A-B-loop rensad"
+  },
+  "toastAudioReset": {
+    "message": "Ljud återställt"
+  },
+  "openSidePanelTitle": {
+    "message": "Öppna i sidopanel"
+  },
+  "matrixTitle": {
+    "message": "Fler gratisverktyg från BoBo"
+  },
+  "matrixDesc": {
+    "message": "Reklamfria tillägg med öppen källkod från samma utvecklare."
+  },
+  "matrixXinsName": {
+    "message": "XinsSaver"
+  },
+  "matrixXinsDesc": {
+    "message": "Ladda ner HD-videor och foton från X, Instagram & Threads med 1 klick."
+  },
+  "matrixDlName": {
+    "message": "BoBo Downloader"
+  },
+  "matrixDlDesc": {
+    "message": "Massladda ner originalmedia från Patreon, Fanbox & Fantia."
+  },
+  "matrixGetBtn": {
+    "message": "Hämta ↗"
+  }
+}

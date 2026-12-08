@@ -1,0 +1,413 @@
+{
+  "extName": {
+    "message": "Brzina Videa 16x/Zvuk 300%/A-B Petlja - BoBo",
+    "description": "Extension display name"
+  },
+  "shortName": {
+    "message": "BoBo Speed",
+    "description": "Extension short name"
+  },
+  "extDesc": {
+    "message": "Upravljajte brzinom HTML5 videa od 0.1x do 16x prečacima, pojačanjem zvuka 300%, noćnim načinom, A-B petljom i PiP-om.",
+    "description": "Extension description"
+  },
+  "popupTitle": {
+    "message": "BoBo Speed"
+  },
+  "statusReady": {
+    "message": "Spremno"
+  },
+  "statusUnconnected": {
+    "message": "Nije povezano"
+  },
+  "statusSystemPage": {
+    "message": "Stranica sustava"
+  },
+  "statusPlaying": {
+    "message": "Reproducira se"
+  },
+  "statusPageReady": {
+    "message": "Stranica spremna"
+  },
+  "toggleExtTitle": {
+    "message": "Omogući / Onemogući proširenje"
+  },
+  "extEnabledTitle": {
+    "message": "Omogućeno (klikni za onemogućavanje)"
+  },
+  "extDisabledTitle": {
+    "message": "Onemogućeno (klikni za omogućavanje)"
+  },
+  "openOptionsTitle": {
+    "message": "Postavke"
+  },
+  "speedLabel": {
+    "message": "BRZINA"
+  },
+  "decreaseSpeedTitle": {
+    "message": "Uspori za 0.1×"
+  },
+  "increaseSpeedTitle": {
+    "message": "Ubrzaj za 0.1×"
+  },
+  "resetSpeedTitle": {
+    "message": "Vrati na 1.0× normalno"
+  },
+  "resetSpeedText": {
+    "message": "1.00× Normalno"
+  },
+  "quickPresetsTitle": {
+    "message": "Brze postavke"
+  },
+  "rewind10sTitle": {
+    "message": "Natrag 10 sekundi"
+  },
+  "forward10sTitle": {
+    "message": "Naprijed 10 sekundi"
+  },
+  "toggleHudTitle": {
+    "message": "Prikaži / Sakrij plutajuću kontrolu"
+  },
+  "toggleHudText": {
+    "message": "Preklapanje"
+  },
+  "toastSpeed": {
+    "message": "Brzina: $1×"
+  },
+  "toastReset": {
+    "message": "Vraćeno na 1.00×"
+  },
+  "toastSwitched": {
+    "message": "Prebačeno na $1×"
+  },
+  "toastRewind10": {
+    "message": "Natrag 10s ⏪"
+  },
+  "toastForward10": {
+    "message": "Naprijed 10s ⏩"
+  },
+  "toastToggleHud": {
+    "message": "Plutajuća kontrola prebačena"
+  },
+  "toastExtActivated": {
+    "message": "Proširenje omogućeno"
+  },
+  "toastExtDisabled": {
+    "message": "Proširenje onemogućeno (osvježite stranicu)"
+  },
+  "reviewTitle": {
+    "message": "⚡ Sviđa vam se BoBo Speed?"
+  },
+  "reviewDesc": {
+    "message": "Bez oglasa i open source. Ocjena od 5 zvjezdica najveća je podrška!"
+  },
+  "reviewDescSaved": {
+    "message": "Uštedjeli ste već $MIN$ minuta. Besplatno i bez oglasa. Ocijenite nas s 5 zvjezdica!",
+    "placeholders": {
+      "min": {
+        "content": "$1"
+      }
+    }
+  },
+  "reviewDescSavedHours": {
+    "message": "Uštedjeli ste već $HOURS$ sati. Besplatno i bez oglasa. Ocijenite nas s 5 zvjezdica!",
+    "placeholders": {
+      "hours": {
+        "content": "$1"
+      }
+    }
+  },
+  "reviewDescSavedDays": {
+    "message": "Uštedjeli ste već $DAYS$ dana. Besplatno i bez oglasa. Ocijenite nas s 5 zvjezdica!",
+    "placeholders": {
+      "days": {
+        "content": "$1"
+      }
+    }
+  },
+  "reviewDismissTitle": {
+    "message": "Ne prikazuj ponovo"
+  },
+  "reviewRateBtn": {
+    "message": "⭐ Ocijeni s 5 zvjezdica"
+  },
+  "reviewRateBtnTwoStep": {
+    "message": "👍 Radi izvrsno!"
+  },
+  "reviewIssueBtn": {
+    "message": "💬 Problem"
+  },
+  "reviewLaterBtn": {
+    "message": "Kasnije"
+  },
+  "reviewOptionsBtn": {
+    "message": "Postavke / Povratne informacije"
+  },
+  "reviewCloseBtn": {
+    "message": "Zatvori"
+  },
+  "reviewIssueDesc": {
+    "message": "Žao nam je zbog poteškoća. Pišite na support@tihub.com ili kopirajte dijagnostiku u Postavkama."
+  },
+  "optionsPageTitle": {
+    "message": "BoBo Speed - Postavke"
+  },
+  "brandTag": {
+    "message": "Kontrola brzine videa"
+  },
+  "saveBtnTitle": {
+    "message": "Spremi sve promjene"
+  },
+  "saveBtnText": {
+    "message": "Spremi postavke"
+  },
+  "prefSectionTitle": {
+    "message": "Postavke"
+  },
+  "prefSectionDesc": {
+    "message": "Postavite reprodukciju, pamćenje brzine i ekskluzivne prečace"
+  },
+  "rememberSpeedTitle": {
+    "message": "Zapamti brzinu"
+  },
+  "rememberSpeedDesc": {
+    "message": "Automatski primijeni zadnju brzinu na nove videozapise."
+  },
+  "audioBooleanTitle": {
+    "message": "Omogući za zvuk"
+  },
+  "audioBooleanDesc": {
+    "message": "Omogući kontrolu brzine za HTML5 <audio> elemente."
+  },
+  "startHiddenTitle": {
+    "message": "Sakrij kontrolu zadano"
+  },
+  "startHiddenDesc": {
+    "message": "Sakrij preklapanje pri učitavanju; prikaži samo prečacem."
+  },
+  "exclusiveKeysTitle": {
+    "message": "Ekskluzivni način prečaca"
+  },
+  "exclusiveKeysDesc": {
+    "message": "Sprječava sukobe s prečacima same web stranice."
+  },
+  "shortcutsSectionTitle": {
+    "message": "Tipkovnički prečaci"
+  },
+  "shortcutsSectionDesc": {
+    "message": "Kliknite polje i pritisnite tipku; Backspace ili Esc briše."
+  },
+  "addShortcutTitle": {
+    "message": "Dodaj prilagođeni prečac"
+  },
+  "addShortcutText": {
+    "message": "Dodaj prečac"
+  },
+  "colAction": {
+    "message": "Radnja"
+  },
+  "colKey": {
+    "message": "Tipka"
+  },
+  "colVal": {
+    "message": "Korak / Vrijednost"
+  },
+  "colDel": {
+    "message": "Ukloni"
+  },
+  "actionSlower": {
+    "message": "Sporije"
+  },
+  "actionFaster": {
+    "message": "Brže"
+  },
+  "actionRewind": {
+    "message": "Natrag"
+  },
+  "actionAdvance": {
+    "message": "Naprijed"
+  },
+  "actionReset": {
+    "message": "Vrati (1.0x)"
+  },
+  "actionFast": {
+    "message": "Omiljena brzina"
+  },
+  "actionMuted": {
+    "message": "Utišaj"
+  },
+  "actionSofter": {
+    "message": "Stišaj zvuk"
+  },
+  "actionLouder": {
+    "message": "Pojačaj zvuk"
+  },
+  "actionPause": {
+    "message": "Pauza / Reproduciraj"
+  },
+  "actionMark": {
+    "message": "Postavi oznaku"
+  },
+  "actionJump": {
+    "message": "Skoči na oznaku"
+  },
+  "actionDisplay": {
+    "message": "Prikaži / Sakrij kontrolu"
+  },
+  "placeholderPressKey": {
+    "message": "pritisnite tipku"
+  },
+  "placeholderValue": {
+    "message": "vrijednost (0.10)"
+  },
+  "placeholderSiteRule": {
+    "message": "youtube.com ili /regex/"
+  },
+  "placeholderGlobal": {
+    "message": "(globalno)"
+  },
+  "errInvalidRegex": {
+    "message": "Greška: Neispravan regex pravila: \"$1\". Spremanje neuspjelo."
+  },
+  "errSpeedRange": {
+    "message": "Greška: Brzina za \"$1\" mora biti između $2 i $3."
+  },
+  "errCssSyntax": {
+    "message": "Greška: CSS sadrži sintaktičke greške."
+  },
+  "errCssLimit": {
+    "message": "Greška: CSS prelazi ograničenje od 8KB ($1KB)."
+  },
+  "errSaveFailed": {
+    "message": "Greška: spremanje postavki nije uspjelo"
+  },
+  "errSaveException": {
+    "message": "Greška pri spremanju: $1"
+  },
+  "errLoadOptions": {
+    "message": "Greška pri učitavanju: $1"
+  },
+  "statusRestoringDefaults": {
+    "message": "Vraćanje zadanog..."
+  },
+  "statusDefaultsRestored": {
+    "message": "Zadane postavke vraćene"
+  },
+  "errRestoreDefaults": {
+    "message": "Greška pri vraćanju: $1"
+  },
+  "statusExported": {
+    "message": "Postavke izvezene"
+  },
+  "errExport": {
+    "message": "Greška izvoza: $1"
+  },
+  "statusImported": {
+    "message": "Postavke uspješno uvezene"
+  },
+  "errImport": {
+    "message": "Uvoz nije uspio: $1"
+  },
+  "errInvalidJson": {
+    "message": "Datoteka nije valjani JSON"
+  },
+  "errInvalidSettingsFile": {
+    "message": "Datoteka nije BoBo Speed konfiguracija"
+  },
+  "errImportWrite": {
+    "message": "Neuspjelo spremanje uvezenih postavki"
+  },
+  "actionTemporarySpeed": {
+    "message": "Drži za privremenu brzinu"
+  },
+  "actionPip": {
+    "message": "Slika u slici (PiP)"
+  },
+  "actionCinema": {
+    "message": "Kino način"
+  },
+  "actionLoop": {
+    "message": "A-B petlja"
+  },
+  "btnPipText": {
+    "message": "PiP"
+  },
+  "btnPipTitle": {
+    "message": "Prebaci PiP"
+  },
+  "btnCinemaText": {
+    "message": "Kino"
+  },
+  "btnCinemaTitle": {
+    "message": "Prebaci kino zatamnjenje"
+  },
+  "btnLoopATitle": {
+    "message": "Početak petlje (A)"
+  },
+  "btnLoopBTitle": {
+    "message": "Kraj petlje (B)"
+  },
+  "btnLoopClearTitle": {
+    "message": "Očisti A-B petlju"
+  },
+  "audioBoostTitle": {
+    "message": "Pojačivač zvuka"
+  },
+  "audioCompressorText": {
+    "message": "Noćni"
+  },
+  "audioCompressorTitle": {
+    "message": "Noćni način: uravnotežuje glasne i tihe zvukove"
+  },
+  "audioMonoText": {
+    "message": "Mono"
+  },
+  "audioMonoTitle": {
+    "message": "Spoji stereo u mono"
+  },
+  "audioResetTitle": {
+    "message": "Resetiraj zvuk"
+  },
+  "toastPip": {
+    "message": "PiP prebačen"
+  },
+  "toastCinema": {
+    "message": "Kino način prebačen"
+  },
+  "toastLoopA": {
+    "message": "Točka A postavljena"
+  },
+  "toastLoopB": {
+    "message": "Točka B postavljena — petlja aktivna"
+  },
+  "toastLoopClear": {
+    "message": "A-B petlja očišćena"
+  },
+  "toastAudioReset": {
+    "message": "Zvuk resetiran"
+  },
+  "openSidePanelTitle": {
+    "message": "Otvori u bočnoj ploči"
+  },
+  "matrixTitle": {
+    "message": "Više besplatnih BoBo alata"
+  },
+  "matrixDesc": {
+    "message": "Open-source proširenja bez oglasa istog autora."
+  },
+  "matrixXinsName": {
+    "message": "XinsSaver"
+  },
+  "matrixXinsDesc": {
+    "message": "Preuzmite HD videozapise i slike s X-a, Instagrama i Threadsa u 1 kliku."
+  },
+  "matrixDlName": {
+    "message": "BoBo Downloader"
+  },
+  "matrixDlDesc": {
+    "message": "Skupno preuzimanje originala s Patreona, Fanboxa i Fantie."
+  },
+  "matrixGetBtn": {
+    "message": "Preuzmi ↗"
+  }
+}

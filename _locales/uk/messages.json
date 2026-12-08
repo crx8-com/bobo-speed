@@ -1,0 +1,413 @@
+{
+  "extName": {
+    "message": "Прискорювач Відео 16x/Звук 300%/Петля AB - BoBo",
+    "description": "Extension display name"
+  },
+  "shortName": {
+    "message": "BoBo Speed",
+    "description": "Extension short name"
+  },
+  "extDesc": {
+    "message": "Керуйте швидкістю HTML5 відео від 0.1x до 16x: гарячі клавіші, підсилення звуку 300%, нічний режим, A-B петля та PiP.",
+    "description": "Extension description"
+  },
+  "popupTitle": {
+    "message": "BoBo Speed"
+  },
+  "statusReady": {
+    "message": "Готово"
+  },
+  "statusUnconnected": {
+    "message": "Не підключено"
+  },
+  "statusSystemPage": {
+    "message": "Системна сторінка"
+  },
+  "statusPlaying": {
+    "message": "Відтворення"
+  },
+  "statusPageReady": {
+    "message": "Сторінка готова"
+  },
+  "toggleExtTitle": {
+    "message": "Увімкнути / Вимкнути розширення"
+  },
+  "extEnabledTitle": {
+    "message": "Увімкнено (натисніть, щоб вимкнути)"
+  },
+  "extDisabledTitle": {
+    "message": "Вимкнено (натисніть, щоб увімкнути)"
+  },
+  "openOptionsTitle": {
+    "message": "Налаштування"
+  },
+  "speedLabel": {
+    "message": "ШВИДКІСТЬ"
+  },
+  "decreaseSpeedTitle": {
+    "message": "Сповільнити на 0.1×"
+  },
+  "increaseSpeedTitle": {
+    "message": "Прискорити на 0.1×"
+  },
+  "resetSpeedTitle": {
+    "message": "Скинути до 1.0×"
+  },
+  "resetSpeedText": {
+    "message": "1.00× Звичайна"
+  },
+  "quickPresetsTitle": {
+    "message": "Швидкі пресети"
+  },
+  "rewind10sTitle": {
+    "message": "Назад на 10 секунд"
+  },
+  "forward10sTitle": {
+    "message": "Вперед на 10 секунд"
+  },
+  "toggleHudTitle": {
+    "message": "Показати / Сховати плаваючу панель"
+  },
+  "toggleHudText": {
+    "message": "Панель"
+  },
+  "toastSpeed": {
+    "message": "Швидкість: $1×"
+  },
+  "toastReset": {
+    "message": "Скинуто до 1.00×"
+  },
+  "toastSwitched": {
+    "message": "Змінено на $1×"
+  },
+  "toastRewind10": {
+    "message": "Назад 10с ⏪"
+  },
+  "toastForward10": {
+    "message": "Вперед 10с ⏩"
+  },
+  "toastToggleHud": {
+    "message": "Плаваючу панель перемкнено"
+  },
+  "toastExtActivated": {
+    "message": "Розширення увімкнено"
+  },
+  "toastExtDisabled": {
+    "message": "Розширення вимкнено (оновіть сторінку)"
+  },
+  "reviewTitle": {
+    "message": "⚡ Подобається BoBo Speed?"
+  },
+  "reviewDesc": {
+    "message": "Без реклами та open source. Оцінка 5 зірок — найкраща підтримка!"
+  },
+  "reviewDescSaved": {
+    "message": "Заощаджено вже $MIN$ хв. Без реклами та безкоштовно. Поставте 5 зірок!",
+    "placeholders": {
+      "min": {
+        "content": "$1"
+      }
+    }
+  },
+  "reviewDescSavedHours": {
+    "message": "Заощаджено вже $HOURS$ год. Без реклами та безкоштовно. Поставте 5 зірок!",
+    "placeholders": {
+      "hours": {
+        "content": "$1"
+      }
+    }
+  },
+  "reviewDescSavedDays": {
+    "message": "Заощаджено вже $DAYS$ днів. Без реклами та безкоштовно. Поставте 5 зірок!",
+    "placeholders": {
+      "days": {
+        "content": "$1"
+      }
+    }
+  },
+  "reviewDismissTitle": {
+    "message": "Більше не показувати"
+  },
+  "reviewRateBtn": {
+    "message": "⭐ Оцінити на 5 зірок"
+  },
+  "reviewRateBtnTwoStep": {
+    "message": "👍 Працює чудово!"
+  },
+  "reviewIssueBtn": {
+    "message": "💬 Проблема"
+  },
+  "reviewLaterBtn": {
+    "message": "Пізніше"
+  },
+  "reviewOptionsBtn": {
+    "message": "Налаштування / Відгук"
+  },
+  "reviewCloseBtn": {
+    "message": "Закрити"
+  },
+  "reviewIssueDesc": {
+    "message": "Вибачте за незручності. Напишіть на support@tihub.com або скопіюйте діагностику в Налаштуваннях."
+  },
+  "optionsPageTitle": {
+    "message": "BoBo Speed - Налаштування"
+  },
+  "brandTag": {
+    "message": "Контролер швидкості відео"
+  },
+  "saveBtnTitle": {
+    "message": "Зберегти всі зміни"
+  },
+  "saveBtnText": {
+    "message": "Зберегти"
+  },
+  "prefSectionTitle": {
+    "message": "Параметри"
+  },
+  "prefSectionDesc": {
+    "message": "Налаштування відтворення, пам'яті швидкості та гарячих клавіш"
+  },
+  "rememberSpeedTitle": {
+    "message": "Запам'ятовувати швидкість"
+  },
+  "rememberSpeedDesc": {
+    "message": "Автоматично застосовувати останню швидкість до нових відео."
+  },
+  "audioBooleanTitle": {
+    "message": "Увімкнути для аудіо"
+  },
+  "audioBooleanDesc": {
+    "message": "Керування швидкістю для елементів HTML5 <audio>."
+  },
+  "startHiddenTitle": {
+    "message": "Приховувати панель за замовчуванням"
+  },
+  "startHiddenDesc": {
+    "message": "Приховувати контролер при завантаженні; показувати клавішею."
+  },
+  "exclusiveKeysTitle": {
+    "message": "Ексклюзивний режим клавіш"
+  },
+  "exclusiveKeysDesc": {
+    "message": "Запобігає конфліктам із клавішами самого сайту."
+  },
+  "shortcutsSectionTitle": {
+    "message": "Гарячі клавіші"
+  },
+  "shortcutsSectionDesc": {
+    "message": "Натисніть на поле та клавішу; Backspace або Esc — очистити."
+  },
+  "addShortcutTitle": {
+    "message": "Додати свою клавішу"
+  },
+  "addShortcutText": {
+    "message": "Додати клавішу"
+  },
+  "colAction": {
+    "message": "Дія"
+  },
+  "colKey": {
+    "message": "Клавіша"
+  },
+  "colVal": {
+    "message": "Крок / Значення"
+  },
+  "colDel": {
+    "message": "Видалити"
+  },
+  "actionSlower": {
+    "message": "Повільніше"
+  },
+  "actionFaster": {
+    "message": "Швидше"
+  },
+  "actionRewind": {
+    "message": "Назад"
+  },
+  "actionAdvance": {
+    "message": "Вперед"
+  },
+  "actionReset": {
+    "message": "Скинути (1.0x)"
+  },
+  "actionFast": {
+    "message": "Улюблена швидкість"
+  },
+  "actionMuted": {
+    "message": "Вимкнути звук"
+  },
+  "actionSofter": {
+    "message": "Тихіше"
+  },
+  "actionLouder": {
+    "message": "Гучніше"
+  },
+  "actionPause": {
+    "message": "Пауза / Відтворення"
+  },
+  "actionMark": {
+    "message": "Поставити мітку"
+  },
+  "actionJump": {
+    "message": "Перейти до мітки"
+  },
+  "actionDisplay": {
+    "message": "Показати / Сховати панель"
+  },
+  "placeholderPressKey": {
+    "message": "натисніть клавішу"
+  },
+  "placeholderValue": {
+    "message": "значення (0.10)"
+  },
+  "placeholderSiteRule": {
+    "message": "youtube.com або /regex/"
+  },
+  "placeholderGlobal": {
+    "message": "(глобально)"
+  },
+  "errInvalidRegex": {
+    "message": "Помилка: Некоректний regex правила: \"$1\". Не збережено."
+  },
+  "errSpeedRange": {
+    "message": "Помилка: Швидкість для \"$1\" має бути між $2 та $3."
+  },
+  "errCssSyntax": {
+    "message": "Помилка: Синтаксична помилка у CSS. Виправте перед збереженням."
+  },
+  "errCssLimit": {
+    "message": "Помилка: CSS перевищує ліміт 8KB ($1KB). Зменшіть обсяг."
+  },
+  "errSaveFailed": {
+    "message": "Помилка: не вдалося зберегти налаштування"
+  },
+  "errSaveException": {
+    "message": "Помилка збереження: $1"
+  },
+  "errLoadOptions": {
+    "message": "Помилка завантаження: $1"
+  },
+  "statusRestoringDefaults": {
+    "message": "Скидання до стандартних..."
+  },
+  "statusDefaultsRestored": {
+    "message": "Стандартні налаштування відновлено"
+  },
+  "errRestoreDefaults": {
+    "message": "Помилка відновлення: $1"
+  },
+  "statusExported": {
+    "message": "Налаштування експортовано"
+  },
+  "errExport": {
+    "message": "Помилка експорту: $1"
+  },
+  "statusImported": {
+    "message": "Налаштування успішно імпортовано"
+  },
+  "errImport": {
+    "message": "Помилка імпорту: $1"
+  },
+  "errInvalidJson": {
+    "message": "Файл не є коректним JSON"
+  },
+  "errInvalidSettingsFile": {
+    "message": "Файл не є конфігурацією BoBo Speed"
+  },
+  "errImportWrite": {
+    "message": "Не вдалося записати імпортовані налаштування"
+  },
+  "actionTemporarySpeed": {
+    "message": "Утримувати для тимч. швидкості"
+  },
+  "actionPip": {
+    "message": "Картинка в картинці (PiP)"
+  },
+  "actionCinema": {
+    "message": "Режим кінотеатру"
+  },
+  "actionLoop": {
+    "message": "A-B петля"
+  },
+  "btnPipText": {
+    "message": "PiP"
+  },
+  "btnPipTitle": {
+    "message": "Перемкнути PiP"
+  },
+  "btnCinemaText": {
+    "message": "Кіно"
+  },
+  "btnCinemaTitle": {
+    "message": "Перемкнути затемнення кінотеатру"
+  },
+  "btnLoopATitle": {
+    "message": "Початок петлі (A)"
+  },
+  "btnLoopBTitle": {
+    "message": "Кінець петлі (B)"
+  },
+  "btnLoopClearTitle": {
+    "message": "Очистити A-B петлю"
+  },
+  "audioBoostTitle": {
+    "message": "Підсилювач звуку"
+  },
+  "audioCompressorText": {
+    "message": "Нічний"
+  },
+  "audioCompressorTitle": {
+    "message": "Нічний режим: вирівнює гучні та тихі звуки"
+  },
+  "audioMonoText": {
+    "message": "Моно"
+  },
+  "audioMonoTitle": {
+    "message": "Об'єднати стерео в моно"
+  },
+  "audioResetTitle": {
+    "message": "Скинути звук"
+  },
+  "toastPip": {
+    "message": "PiP перемкнено"
+  },
+  "toastCinema": {
+    "message": "Режим кіно перемкнено"
+  },
+  "toastLoopA": {
+    "message": "Точку A встановлено"
+  },
+  "toastLoopB": {
+    "message": "Точку B встановлено — цикл активний"
+  },
+  "toastLoopClear": {
+    "message": "A-B петлю очищено"
+  },
+  "toastAudioReset": {
+    "message": "Звук скинуто"
+  },
+  "openSidePanelTitle": {
+    "message": "Відкрити на бічній панелі"
+  },
+  "matrixTitle": {
+    "message": "Більше безкоштовних інструментів BoBo"
+  },
+  "matrixDesc": {
+    "message": "Розширення з відкритим кодом без реклами від того ж автора."
+  },
+  "matrixXinsName": {
+    "message": "XinsSaver"
+  },
+  "matrixXinsDesc": {
+    "message": "Завантажуйте HD відео та фото з X, Instagram та Threads в 1 клік."
+  },
+  "matrixDlName": {
+    "message": "BoBo Downloader"
+  },
+  "matrixDlDesc": {
+    "message": "Пакетне завантаження оригіналів з Patreon, Fanbox та Fantia."
+  },
+  "matrixGetBtn": {
+    "message": "Отримати ↗"
+  }
+}

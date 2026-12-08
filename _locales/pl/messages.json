@@ -1,0 +1,413 @@
+{
+  "extName": {
+    "message": "Przyspieszacz Wideo 16x/Głośność 300%/Pętla AB - BoBo",
+    "description": "Extension display name"
+  },
+  "shortName": {
+    "message": "BoBo Speed",
+    "description": "Extension short name"
+  },
+  "extDesc": {
+    "message": "Steruj prędkością wideo HTML5 od 0.1x do 16x ze skrótami, podbiciem dźwięku 300%, trybem nocnym, pętlą A-B i PiP.",
+    "description": "Extension description"
+  },
+  "popupTitle": {
+    "message": "BoBo Speed"
+  },
+  "statusReady": {
+    "message": "Gotowy"
+  },
+  "statusUnconnected": {
+    "message": "Niepołączono"
+  },
+  "statusSystemPage": {
+    "message": "Strona systemowa"
+  },
+  "statusPlaying": {
+    "message": "Odtwarzanie"
+  },
+  "statusPageReady": {
+    "message": "Strona gotowa"
+  },
+  "toggleExtTitle": {
+    "message": "Włącz / Wyłącz rozszerzenie"
+  },
+  "extEnabledTitle": {
+    "message": "Rozszerzenie włączone (kliknij, aby wyłączyć)"
+  },
+  "extDisabledTitle": {
+    "message": "Rozszerzenie wyłączone (kliknij, aby włączyć)"
+  },
+  "openOptionsTitle": {
+    "message": "Ustawienia"
+  },
+  "speedLabel": {
+    "message": "PRĘDKOŚĆ"
+  },
+  "decreaseSpeedTitle": {
+    "message": "Zwolnij o 0.1×"
+  },
+  "increaseSpeedTitle": {
+    "message": "Przyspiesz o 0.1×"
+  },
+  "resetSpeedTitle": {
+    "message": "Przywróć normalną prędkość 1.0×"
+  },
+  "resetSpeedText": {
+    "message": "1.00× Normalna"
+  },
+  "quickPresetsTitle": {
+    "message": "Szybkie presety"
+  },
+  "rewind10sTitle": {
+    "message": "Cofnij o 10 sekund"
+  },
+  "forward10sTitle": {
+    "message": "Przewiń o 10 sekund"
+  },
+  "toggleHudTitle": {
+    "message": "Pokaż / Ukryj pływający panel"
+  },
+  "toggleHudText": {
+    "message": "Nakładka"
+  },
+  "toastSpeed": {
+    "message": "Prędkość: $1×"
+  },
+  "toastReset": {
+    "message": "Przywrócono 1.00×"
+  },
+  "toastSwitched": {
+    "message": "Zmieniono na $1×"
+  },
+  "toastRewind10": {
+    "message": "Cofnięto 10s ⏪"
+  },
+  "toastForward10": {
+    "message": "Przewinięto 10s ⏩"
+  },
+  "toastToggleHud": {
+    "message": "Przełączono panel pływający"
+  },
+  "toastExtActivated": {
+    "message": "Rozszerzenie włączone"
+  },
+  "toastExtDisabled": {
+    "message": "Rozszerzenie wyłączone (odśwież stronę)"
+  },
+  "reviewTitle": {
+    "message": "⚡ Podoba Ci się BoBo Speed?"
+  },
+  "reviewDesc": {
+    "message": "Bez reklam i open source. Ocena 5 gwiazdek to najlepsze wsparcie!"
+  },
+  "reviewDescSaved": {
+    "message": "Zaoszczędzono już $MIN$ min. Bez reklam i open source. Oceń nas na 5 gwiazdek!",
+    "placeholders": {
+      "min": {
+        "content": "$1"
+      }
+    }
+  },
+  "reviewDescSavedHours": {
+    "message": "Zaoszczędzono już $HOURS$ godz. Bez reklam i open source. Oceń nas na 5 gwiazdek!",
+    "placeholders": {
+      "hours": {
+        "content": "$1"
+      }
+    }
+  },
+  "reviewDescSavedDays": {
+    "message": "Zaoszczędzono już $DAYS$ dni. Bez reklam i open source. Oceń nas na 5 gwiazdek!",
+    "placeholders": {
+      "days": {
+        "content": "$1"
+      }
+    }
+  },
+  "reviewDismissTitle": {
+    "message": "Nie pokazuj ponownie"
+  },
+  "reviewRateBtn": {
+    "message": "⭐ Oceń na 5 gwiazdek"
+  },
+  "reviewRateBtnTwoStep": {
+    "message": "👍 Działa świetnie!"
+  },
+  "reviewIssueBtn": {
+    "message": "💬 Problem"
+  },
+  "reviewLaterBtn": {
+    "message": "Później"
+  },
+  "reviewOptionsBtn": {
+    "message": "Ustawienia / Opinia"
+  },
+  "reviewCloseBtn": {
+    "message": "Zamknij"
+  },
+  "reviewIssueDesc": {
+    "message": "Przepraszamy za problem. Napisz na support@tihub.com lub skopiuj logi diagnostyczne w Ustawieniach."
+  },
+  "optionsPageTitle": {
+    "message": "BoBo Speed - Ustawienia"
+  },
+  "brandTag": {
+    "message": "Kontroler Prędkości Wideo"
+  },
+  "saveBtnTitle": {
+    "message": "Zapisz wszystkie zmiany"
+  },
+  "saveBtnText": {
+    "message": "Zapisz ustawienia"
+  },
+  "prefSectionTitle": {
+    "message": "Preferencje"
+  },
+  "prefSectionDesc": {
+    "message": "Konfiguracja odtwarzania, zapamiętywania prędkości i skrótów"
+  },
+  "rememberSpeedTitle": {
+    "message": "Zapamiętaj prędkość"
+  },
+  "rememberSpeedDesc": {
+    "message": "Automatycznie stosuj ostatnią prędkość do nowych filmów."
+  },
+  "audioBooleanTitle": {
+    "message": "Włącz dla audio"
+  },
+  "audioBooleanDesc": {
+    "message": "Włącz kontrolę prędkości dla elementów HTML5 <audio>."
+  },
+  "startHiddenTitle": {
+    "message": "Ukryj kontroler domyślnie"
+  },
+  "startHiddenDesc": {
+    "message": "Ukryj nakładkę przy ładowaniu; pokaż po użyciu skrótu."
+  },
+  "exclusiveKeysTitle": {
+    "message": "Tryb wyłącznych skrótów"
+  },
+  "exclusiveKeysDesc": {
+    "message": "Blokuje konflikty ze skrótami klawiszowymi strony."
+  },
+  "shortcutsSectionTitle": {
+    "message": "Skróty klawiszowe"
+  },
+  "shortcutsSectionDesc": {
+    "message": "Kliknij pole i naciśnij klawisz; Backspace lub Esc czyści przypisanie."
+  },
+  "addShortcutTitle": {
+    "message": "Dodaj własny skrót"
+  },
+  "addShortcutText": {
+    "message": "Dodaj skrót"
+  },
+  "colAction": {
+    "message": "Akcja"
+  },
+  "colKey": {
+    "message": "Skrót"
+  },
+  "colVal": {
+    "message": "Krok / Wartość"
+  },
+  "colDel": {
+    "message": "Usuń"
+  },
+  "actionSlower": {
+    "message": "Wolniej"
+  },
+  "actionFaster": {
+    "message": "Szybciej"
+  },
+  "actionRewind": {
+    "message": "Cofnij"
+  },
+  "actionAdvance": {
+    "message": "Przewiń"
+  },
+  "actionReset": {
+    "message": "Resetuj (1.0x)"
+  },
+  "actionFast": {
+    "message": "Ulubiona prędkość"
+  },
+  "actionMuted": {
+    "message": "Wycisz"
+  },
+  "actionSofter": {
+    "message": "Ciszej"
+  },
+  "actionLouder": {
+    "message": "Głośniej"
+  },
+  "actionPause": {
+    "message": "Pauza / Odtwórz"
+  },
+  "actionMark": {
+    "message": "Ustaw znacznik"
+  },
+  "actionJump": {
+    "message": "Skocz do znacznika"
+  },
+  "actionDisplay": {
+    "message": "Pokaż / Ukryj kontroler"
+  },
+  "placeholderPressKey": {
+    "message": "naciśnij klawisz"
+  },
+  "placeholderValue": {
+    "message": "wartość (0.10)"
+  },
+  "placeholderSiteRule": {
+    "message": "youtube.com lub /regex/"
+  },
+  "placeholderGlobal": {
+    "message": "(globalnie)"
+  },
+  "errInvalidRegex": {
+    "message": "Błąd: Nieprawidłowy regex reguły strony: \"$1\". Nie zapisano."
+  },
+  "errSpeedRange": {
+    "message": "Błąd: Prędkość dla \"$1\" musi mieścić się między $2 a $3."
+  },
+  "errCssSyntax": {
+    "message": "Błąd: CSS zawiera błędy składni. Popraw je przed zapisaniem."
+  },
+  "errCssLimit": {
+    "message": "Błąd: CSS przekracza limit 8KB ($1KB). Zmniejsz rozmiar."
+  },
+  "errSaveFailed": {
+    "message": "Błąd: nie udało się zapisać ustawień"
+  },
+  "errSaveException": {
+    "message": "Błąd zapisu ustawień: $1"
+  },
+  "errLoadOptions": {
+    "message": "Błąd wczytywania ustawień: $1"
+  },
+  "statusRestoringDefaults": {
+    "message": "Przywracanie domyślnych..."
+  },
+  "statusDefaultsRestored": {
+    "message": "Przywrócono ustawienia domyślne"
+  },
+  "errRestoreDefaults": {
+    "message": "Błąd przywracania domyślnych: $1"
+  },
+  "statusExported": {
+    "message": "Wyeksportowano ustawienia"
+  },
+  "errExport": {
+    "message": "Błąd eksportu: $1"
+  },
+  "statusImported": {
+    "message": "Pomyślnie zaimportowano ustawienia"
+  },
+  "errImport": {
+    "message": "Import nie powiódł się: $1"
+  },
+  "errInvalidJson": {
+    "message": "Plik nie jest poprawnym JSON-em"
+  },
+  "errInvalidSettingsFile": {
+    "message": "Plik nie jest poprawną konfiguracją BoBo Speed"
+  },
+  "errImportWrite": {
+    "message": "Nie udało się zapisać zaimportowanych ustawień"
+  },
+  "actionTemporarySpeed": {
+    "message": "Przytrzymaj dla tymcz. prędkości"
+  },
+  "actionPip": {
+    "message": "Obraz w obrazie (PiP)"
+  },
+  "actionCinema": {
+    "message": "Tryb kinowy"
+  },
+  "actionLoop": {
+    "message": "Pętla A-B"
+  },
+  "btnPipText": {
+    "message": "PiP"
+  },
+  "btnPipTitle": {
+    "message": "Przełącz Obraz w obrazie"
+  },
+  "btnCinemaText": {
+    "message": "Kino"
+  },
+  "btnCinemaTitle": {
+    "message": "Przełącz przyciemnienie kinowe"
+  },
+  "btnLoopATitle": {
+    "message": "Ustaw początek pętli (A)"
+  },
+  "btnLoopBTitle": {
+    "message": "Ustaw koniec pętli (B)"
+  },
+  "btnLoopClearTitle": {
+    "message": "Wyczyść pętlę A-B"
+  },
+  "audioBoostTitle": {
+    "message": "Wzmacniacz dźwięku"
+  },
+  "audioCompressorText": {
+    "message": "Nocny"
+  },
+  "audioCompressorTitle": {
+    "message": "Tryb nocny: wyrównuje głośne i ciche dźwięki"
+  },
+  "audioMonoText": {
+    "message": "Mono"
+  },
+  "audioMonoTitle": {
+    "message": "Połącz kanały stereo w mono"
+  },
+  "audioResetTitle": {
+    "message": "Resetuj ustawienia audio"
+  },
+  "toastPip": {
+    "message": "Przełączono PiP"
+  },
+  "toastCinema": {
+    "message": "Przełączono tryb kinowy"
+  },
+  "toastLoopA": {
+    "message": "Ustawiono punkt A"
+  },
+  "toastLoopB": {
+    "message": "Ustawiono punkt B — zapętlono"
+  },
+  "toastLoopClear": {
+    "message": "Wyczyszczono pętlę A-B"
+  },
+  "toastAudioReset": {
+    "message": "Zresetowano audio"
+  },
+  "openSidePanelTitle": {
+    "message": "Otwórz w panelu bocznym"
+  },
+  "matrixTitle": {
+    "message": "Więcej darmowych narzędzi BoBo"
+  },
+  "matrixDesc": {
+    "message": "Darmowe rozszerzenia open source bez reklam od tego samego autora."
+  },
+  "matrixXinsName": {
+    "message": "XinsSaver"
+  },
+  "matrixXinsDesc": {
+    "message": "Pobieraj wideo i zdjęcia HD z X, Instagrama i Threads 1 kliknięciem."
+  },
+  "matrixDlName": {
+    "message": "BoBo Downloader"
+  },
+  "matrixDlDesc": {
+    "message": "Pobieraj zbiorczo oryginalne media z Patreon, Fanbox i Fantia."
+  },
+  "matrixGetBtn": {
+    "message": "Pobierz ↗"
+  }
+}

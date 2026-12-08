@@ -1,0 +1,413 @@
+{
+  "extName": {
+    "message": "Videohastighet 16x/Lydboost 300%/AB-loop - BoBo",
+    "description": "Extension display name"
+  },
+  "shortName": {
+    "message": "BoBo Speed",
+    "description": "Extension short name"
+  },
+  "extDesc": {
+    "message": "Styr HTML5-videohastighet fra 0.1x til 16x med hurtigtaster, 300% lydboost, nattmodus, A-B-loop og PiP.",
+    "description": "Extension description"
+  },
+  "popupTitle": {
+    "message": "BoBo Speed"
+  },
+  "statusReady": {
+    "message": "Klar"
+  },
+  "statusUnconnected": {
+    "message": "Ikke tilkoblet"
+  },
+  "statusSystemPage": {
+    "message": "Systemside"
+  },
+  "statusPlaying": {
+    "message": "Spiller av"
+  },
+  "statusPageReady": {
+    "message": "Side klar"
+  },
+  "toggleExtTitle": {
+    "message": "Aktiver / Deaktiver utvidelse"
+  },
+  "extEnabledTitle": {
+    "message": "Utvidelse aktivert (klikk for å deaktivere)"
+  },
+  "extDisabledTitle": {
+    "message": "Utvidelse deaktivert (klikk for å aktivere)"
+  },
+  "openOptionsTitle": {
+    "message": "Innstillinger"
+  },
+  "speedLabel": {
+    "message": "HASTIGHET"
+  },
+  "decreaseSpeedTitle": {
+    "message": "Reduser hastighet med 0.1×"
+  },
+  "increaseSpeedTitle": {
+    "message": "Øk hastighet med 0.1×"
+  },
+  "resetSpeedTitle": {
+    "message": "Tilbakestill til 1.0× normal"
+  },
+  "resetSpeedText": {
+    "message": "1.00× Normal"
+  },
+  "quickPresetsTitle": {
+    "message": "Hurtigvalg"
+  },
+  "rewind10sTitle": {
+    "message": "Spol 10 sekunder tilbake"
+  },
+  "forward10sTitle": {
+    "message": "Spol 10 sekunder frem"
+  },
+  "toggleHudTitle": {
+    "message": "Vis / Skjul flytende kontroll"
+  },
+  "toggleHudText": {
+    "message": "Overlegg"
+  },
+  "toastSpeed": {
+    "message": "Hastighet: $1×"
+  },
+  "toastReset": {
+    "message": "Tilbakestilt til 1.00×"
+  },
+  "toastSwitched": {
+    "message": "Byttet til $1×"
+  },
+  "toastRewind10": {
+    "message": "Tilbake 10s ⏪"
+  },
+  "toastForward10": {
+    "message": "Frem 10s ⏩"
+  },
+  "toastToggleHud": {
+    "message": "Flytende kontroll vekslet"
+  },
+  "toastExtActivated": {
+    "message": "Utvidelse aktivert"
+  },
+  "toastExtDisabled": {
+    "message": "Utvidelse deaktivert (last inn siden på nytt)"
+  },
+  "reviewTitle": {
+    "message": "⚡ Liker du BoBo Speed?"
+  },
+  "reviewDesc": {
+    "message": "Reklamefri og åpen kildekode. En 5-stjerners anmeldelse er den beste støtten!"
+  },
+  "reviewDescSaved": {
+    "message": "Du har spart $MIN$ minutter hittil. Gratis & reklamefri. Gi oss 5 stjerner!",
+    "placeholders": {
+      "min": {
+        "content": "$1"
+      }
+    }
+  },
+  "reviewDescSavedHours": {
+    "message": "Du har spart $HOURS$ timer hittil. Gratis & reklamefri. Gi oss 5 stjerner!",
+    "placeholders": {
+      "hours": {
+        "content": "$1"
+      }
+    }
+  },
+  "reviewDescSavedDays": {
+    "message": "Du har spart $DAYS$ dager hittil. Gratis & reklamefri. Gi oss 5 stjerner!",
+    "placeholders": {
+      "days": {
+        "content": "$1"
+      }
+    }
+  },
+  "reviewDismissTitle": {
+    "message": "Ikke vis igjen"
+  },
+  "reviewRateBtn": {
+    "message": "⭐ Gi 5 stjerner"
+  },
+  "reviewRateBtnTwoStep": {
+    "message": "👍 Fungerer supert!"
+  },
+  "reviewIssueBtn": {
+    "message": "💬 Problem"
+  },
+  "reviewLaterBtn": {
+    "message": "Senere"
+  },
+  "reviewOptionsBtn": {
+    "message": "Innstillinger / Tilbakemelding"
+  },
+  "reviewCloseBtn": {
+    "message": "Lukk"
+  },
+  "reviewIssueDesc": {
+    "message": "Beklager ulempen. Send e-post til support@tihub.com eller kopier diagnoselogg i Innstillinger."
+  },
+  "optionsPageTitle": {
+    "message": "BoBo Speed - Innstillinger"
+  },
+  "brandTag": {
+    "message": "Videohastighetskontroll"
+  },
+  "saveBtnTitle": {
+    "message": "Lagre alle endringer"
+  },
+  "saveBtnText": {
+    "message": "Lagre innstillinger"
+  },
+  "prefSectionTitle": {
+    "message": "Innstillinger"
+  },
+  "prefSectionDesc": {
+    "message": "Konfigurer avspilling, hastighetsminne og eksklusive hurtigtaster"
+  },
+  "rememberSpeedTitle": {
+    "message": "Husk hastighet"
+  },
+  "rememberSpeedDesc": {
+    "message": "Bruk automatisk sist brukte hastighet på nye videoer."
+  },
+  "audioBooleanTitle": {
+    "message": "Aktiver for lyd"
+  },
+  "audioBooleanDesc": {
+    "message": "Aktiver hastighetskontroll for HTML5 <audio>-elementer."
+  },
+  "startHiddenTitle": {
+    "message": "Skjul kontroll som standard"
+  },
+  "startHiddenDesc": {
+    "message": "Skjul overlegg ved lasting; vis kun med hurtigtast."
+  },
+  "exclusiveKeysTitle": {
+    "message": "Eksklusiv hurtigtastmodus"
+  },
+  "exclusiveKeysDesc": {
+    "message": "Unngå konflikter med nettstedets egne hurtigtaster."
+  },
+  "shortcutsSectionTitle": {
+    "message": "Hurtigtaster"
+  },
+  "shortcutsSectionDesc": {
+    "message": "Klikk i et felt og trykk en tast; Backspace eller Esc tømmer."
+  },
+  "addShortcutTitle": {
+    "message": "Legg til egendefinert hurtigtast"
+  },
+  "addShortcutText": {
+    "message": "Legg til hurtigtast"
+  },
+  "colAction": {
+    "message": "Handling"
+  },
+  "colKey": {
+    "message": "Tast"
+  },
+  "colVal": {
+    "message": "Steg / Verdi"
+  },
+  "colDel": {
+    "message": "Fjern"
+  },
+  "actionSlower": {
+    "message": "Saktere"
+  },
+  "actionFaster": {
+    "message": "Raskere"
+  },
+  "actionRewind": {
+    "message": "Tilbake"
+  },
+  "actionAdvance": {
+    "message": "Frem"
+  },
+  "actionReset": {
+    "message": "Tilbakestill (1.0x)"
+  },
+  "actionFast": {
+    "message": "Foretrukket hastighet"
+  },
+  "actionMuted": {
+    "message": "Demp"
+  },
+  "actionSofter": {
+    "message": "Senk volum"
+  },
+  "actionLouder": {
+    "message": "Øk volum"
+  },
+  "actionPause": {
+    "message": "Pause / Spill"
+  },
+  "actionMark": {
+    "message": "Sett markør"
+  },
+  "actionJump": {
+    "message": "Hopp til markør"
+  },
+  "actionDisplay": {
+    "message": "Vis / Skjul kontroll"
+  },
+  "placeholderPressKey": {
+    "message": "trykk en tast"
+  },
+  "placeholderValue": {
+    "message": "verdi (0.10)"
+  },
+  "placeholderSiteRule": {
+    "message": "youtube.com eller /regex/"
+  },
+  "placeholderGlobal": {
+    "message": "(global)"
+  },
+  "errInvalidRegex": {
+    "message": "Feil: Ugyldig regex for nettstedsregel: \"$1\". Kunne ikke lagre."
+  },
+  "errSpeedRange": {
+    "message": "Feil: Hastighet for \"$1\" må være mellom $2 og $3."
+  },
+  "errCssSyntax": {
+    "message": "Feil: CSS har syntaksfeil. Rett dem før lagring."
+  },
+  "errCssLimit": {
+    "message": "Feil: CSS overskrider grensen på 8KB ($1KB). Reduser størrelsen."
+  },
+  "errSaveFailed": {
+    "message": "Feil: kunne ikke lagre innstillinger"
+  },
+  "errSaveException": {
+    "message": "Feil ved lagring: $1"
+  },
+  "errLoadOptions": {
+    "message": "Feil ved lasting: $1"
+  },
+  "statusRestoringDefaults": {
+    "message": "Gjenoppretter standard..."
+  },
+  "statusDefaultsRestored": {
+    "message": "Standardinnstillinger gjenopprettet"
+  },
+  "errRestoreDefaults": {
+    "message": "Feil ved gjenoppretting: $1"
+  },
+  "statusExported": {
+    "message": "Innstillinger eksportert"
+  },
+  "errExport": {
+    "message": "Eksportfeil: $1"
+  },
+  "statusImported": {
+    "message": "Innstillinger importert"
+  },
+  "errImport": {
+    "message": "Import mislyktes: $1"
+  },
+  "errInvalidJson": {
+    "message": "Filen er ikke gyldig JSON"
+  },
+  "errInvalidSettingsFile": {
+    "message": "Filen ser ikke ut som en BoBo Speed-konfigurasjon"
+  },
+  "errImportWrite": {
+    "message": "Kunne ikke lagre importerte innstillinger"
+  },
+  "actionTemporarySpeed": {
+    "message": "Hold inne for midl. hastighet"
+  },
+  "actionPip": {
+    "message": "Bilde-i-bilde (PiP)"
+  },
+  "actionCinema": {
+    "message": "Kinomodus"
+  },
+  "actionLoop": {
+    "message": "A-B-loop"
+  },
+  "btnPipText": {
+    "message": "PiP"
+  },
+  "btnPipTitle": {
+    "message": "Veksle Bilde-i-bilde"
+  },
+  "btnCinemaText": {
+    "message": "Kino"
+  },
+  "btnCinemaTitle": {
+    "message": "Veksle kinodemping"
+  },
+  "btnLoopATitle": {
+    "message": "Sett loop-start (A)"
+  },
+  "btnLoopBTitle": {
+    "message": "Sett loop-slutt (B)"
+  },
+  "btnLoopClearTitle": {
+    "message": "Tøm A-B-loop"
+  },
+  "audioBoostTitle": {
+    "message": "Lydforsterker"
+  },
+  "audioCompressorText": {
+    "message": "Natt"
+  },
+  "audioCompressorTitle": {
+    "message": "Nattmodus: balanserer høye og lave lyder"
+  },
+  "audioMonoText": {
+    "message": "Mono"
+  },
+  "audioMonoTitle": {
+    "message": "Slå sammen stereo til mono"
+  },
+  "audioResetTitle": {
+    "message": "Tilbakestill lyd"
+  },
+  "toastPip": {
+    "message": "PiP vekslet"
+  },
+  "toastCinema": {
+    "message": "Kinomodus vekslet"
+  },
+  "toastLoopA": {
+    "message": "Punkt A satt"
+  },
+  "toastLoopB": {
+    "message": "Punkt B satt — looper"
+  },
+  "toastLoopClear": {
+    "message": "A-B-loop tømt"
+  },
+  "toastAudioReset": {
+    "message": "Lyd tilbakestilt"
+  },
+  "openSidePanelTitle": {
+    "message": "Åpne i sidepanel"
+  },
+  "matrixTitle": {
+    "message": "Flere gratisverktøy fra BoBo"
+  },
+  "matrixDesc": {
+    "message": "Reklamefrie open source-utvidelser fra samme utvikler."
+  },
+  "matrixXinsName": {
+    "message": "XinsSaver"
+  },
+  "matrixXinsDesc": {
+    "message": "Last ned HD-videoer og bilder fra X, Instagram & Threads med 1 klikk."
+  },
+  "matrixDlName": {
+    "message": "BoBo Downloader"
+  },
+  "matrixDlDesc": {
+    "message": "Masselast ned originalmedia fra Patreon, Fanbox & Fantia."
+  },
+  "matrixGetBtn": {
+    "message": "Hent ↗"
+  }
+}

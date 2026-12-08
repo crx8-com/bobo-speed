@@ -1,0 +1,413 @@
+{
+  "extName": {
+    "message": "Videon Nopeus 16x/Äänenvoimakkuus 300%/AB-silmukka - BoBo",
+    "description": "Extension display name"
+  },
+  "shortName": {
+    "message": "BoBo Speed",
+    "description": "Extension short name"
+  },
+  "extDesc": {
+    "message": "Hallitse HTML5-videoiden nopeutta 0.1x–16x pikanäppäimillä, 300% äänenvahvistuksella, yötilalla, A-B-silmukalla ja PiP:llä.",
+    "description": "Extension description"
+  },
+  "popupTitle": {
+    "message": "BoBo Speed"
+  },
+  "statusReady": {
+    "message": "Valmis"
+  },
+  "statusUnconnected": {
+    "message": "Ei yhteyttä"
+  },
+  "statusSystemPage": {
+    "message": "Järjestelmäsivu"
+  },
+  "statusPlaying": {
+    "message": "Toistetaan"
+  },
+  "statusPageReady": {
+    "message": "Sivu valmis"
+  },
+  "toggleExtTitle": {
+    "message": "Ota laajennus käyttöön / pois"
+  },
+  "extEnabledTitle": {
+    "message": "Laajennus käytössä (poista klikkaamalla)"
+  },
+  "extDisabledTitle": {
+    "message": "Laajennus pois käytöstä (aktivoi klikkaamalla)"
+  },
+  "openOptionsTitle": {
+    "message": "Asetukset"
+  },
+  "speedLabel": {
+    "message": "NOPEUS"
+  },
+  "decreaseSpeedTitle": {
+    "message": "Hidasta 0.1×"
+  },
+  "increaseSpeedTitle": {
+    "message": "Nopeuta 0.1×"
+  },
+  "resetSpeedTitle": {
+    "message": "Palauta 1.0× normaaliin"
+  },
+  "resetSpeedText": {
+    "message": "1.00× Normaali"
+  },
+  "quickPresetsTitle": {
+    "message": "Pikavalinnat"
+  },
+  "rewind10sTitle": {
+    "message": "Kelaa 10s taaksepäin"
+  },
+  "forward10sTitle": {
+    "message": "Kelaa 10s eteenpäin"
+  },
+  "toggleHudTitle": {
+    "message": "Näytä / Piilota kelluva säädin"
+  },
+  "toggleHudText": {
+    "message": "Peittokuva"
+  },
+  "toastSpeed": {
+    "message": "Nopeus: $1×"
+  },
+  "toastReset": {
+    "message": "Palautettu 1.00×"
+  },
+  "toastSwitched": {
+    "message": "Vaihdettu: $1×"
+  },
+  "toastRewind10": {
+    "message": "Taakse 10s ⏪"
+  },
+  "toastForward10": {
+    "message": "Eteen 10s ⏩"
+  },
+  "toastToggleHud": {
+    "message": "Kelluva säädin vaihdettu"
+  },
+  "toastExtActivated": {
+    "message": "Laajennus käytössä"
+  },
+  "toastExtDisabled": {
+    "message": "Laajennus pois käytöstä (päivitä sivu)"
+  },
+  "reviewTitle": {
+    "message": "⚡ Pidätkö BoBo Speedistä?"
+  },
+  "reviewDesc": {
+    "message": "Mainokseton ja avointa lähdekoodia. 5 tähden arvostelu on paras tuki!"
+  },
+  "reviewDescSaved": {
+    "message": "Olet säästänyt jo $MIN$ minuuttia. Ilmainen & mainokseton. Anna 5 tähteä!",
+    "placeholders": {
+      "min": {
+        "content": "$1"
+      }
+    }
+  },
+  "reviewDescSavedHours": {
+    "message": "Olet säästänyt jo $HOURS$ tuntia. Ilmainen & mainokseton. Anna 5 tähteä!",
+    "placeholders": {
+      "hours": {
+        "content": "$1"
+      }
+    }
+  },
+  "reviewDescSavedDays": {
+    "message": "Olet säästänyt jo $DAYS$ päivää. Ilmainen & mainokseton. Anna 5 tähteä!",
+    "placeholders": {
+      "days": {
+        "content": "$1"
+      }
+    }
+  },
+  "reviewDismissTitle": {
+    "message": "Älä näytä uudelleen"
+  },
+  "reviewRateBtn": {
+    "message": "⭐ Anna 5 tähteä"
+  },
+  "reviewRateBtnTwoStep": {
+    "message": "👍 Toimii loistavasti!"
+  },
+  "reviewIssueBtn": {
+    "message": "💬 Ongelma"
+  },
+  "reviewLaterBtn": {
+    "message": "Myöhemmin"
+  },
+  "reviewOptionsBtn": {
+    "message": "Asetukset / Palaute"
+  },
+  "reviewCloseBtn": {
+    "message": "Sulje"
+  },
+  "reviewIssueDesc": {
+    "message": "Pahoittelut häiriöstä. Lähetä sähköpostia support@tihub.com tai kopioi loki Asetuksista."
+  },
+  "optionsPageTitle": {
+    "message": "BoBo Speed - Asetukset"
+  },
+  "brandTag": {
+    "message": "Videon nopeudensäädin"
+  },
+  "saveBtnTitle": {
+    "message": "Tallenna kaikki muutokset"
+  },
+  "saveBtnText": {
+    "message": "Tallenna asetukset"
+  },
+  "prefSectionTitle": {
+    "message": "Asetukset"
+  },
+  "prefSectionDesc": {
+    "message": "Määritä toisto, nopeusmuisti ja yksinomaiset pikanäppäimet"
+  },
+  "rememberSpeedTitle": {
+    "message": "Muista toistonopeus"
+  },
+  "rememberSpeedDesc": {
+    "message": "Käytä viimeisintä nopeutta automaattisesti uusiin videoihin."
+  },
+  "audioBooleanTitle": {
+    "message": "Käytä äänessä"
+  },
+  "audioBooleanDesc": {
+    "message": "Ota nopeudensäätö käyttöön HTML5 <audio> -elementeille."
+  },
+  "startHiddenTitle": {
+    "message": "Piilota säädin oletuksena"
+  },
+  "startHiddenDesc": {
+    "message": "Piilota säädin sivun latautuessa; näytä vain pikanäppäimellä."
+  },
+  "exclusiveKeysTitle": {
+    "message": "Yksinomainen pikanäppäintila"
+  },
+  "exclusiveKeysDesc": {
+    "message": "Estä ristiriidat sivuston omien pikanäppäinten kanssa."
+  },
+  "shortcutsSectionTitle": {
+    "message": "Pikanäppäimet"
+  },
+  "shortcutsSectionDesc": {
+    "message": "Klikkaa kenttää ja paina näppäintä; Backspace tai Esc tyhjentää."
+  },
+  "addShortcutTitle": {
+    "message": "Lisää mukautettu pikanäppäin"
+  },
+  "addShortcutText": {
+    "message": "Lisää pikanäppäin"
+  },
+  "colAction": {
+    "message": "Toiminto"
+  },
+  "colKey": {
+    "message": "Näppäin"
+  },
+  "colVal": {
+    "message": "Askel / Arvo"
+  },
+  "colDel": {
+    "message": "Poista"
+  },
+  "actionSlower": {
+    "message": "Hitaammin"
+  },
+  "actionFaster": {
+    "message": "Nopeammin"
+  },
+  "actionRewind": {
+    "message": "Taaksepäin"
+  },
+  "actionAdvance": {
+    "message": "Eteenpäin"
+  },
+  "actionReset": {
+    "message": "Palauta (1.0x)"
+  },
+  "actionFast": {
+    "message": "Suosikkinopeus"
+  },
+  "actionMuted": {
+    "message": "Mykistä"
+  },
+  "actionSofter": {
+    "message": "Hiljennä"
+  },
+  "actionLouder": {
+    "message": "Voimista"
+  },
+  "actionPause": {
+    "message": "Tauko / Toisto"
+  },
+  "actionMark": {
+    "message": "Aseta merkki"
+  },
+  "actionJump": {
+    "message": "Hyppää merkkiin"
+  },
+  "actionDisplay": {
+    "message": "Näytä / Piilota säädin"
+  },
+  "placeholderPressKey": {
+    "message": "paina näppäintä"
+  },
+  "placeholderValue": {
+    "message": "arvo (0.10)"
+  },
+  "placeholderSiteRule": {
+    "message": "youtube.com tai /regex/"
+  },
+  "placeholderGlobal": {
+    "message": "(globaali)"
+  },
+  "errInvalidRegex": {
+    "message": "Virhe: Virheellinen sivustosäännön regex: \"$1\". Tallennus epäonnistui."
+  },
+  "errSpeedRange": {
+    "message": "Virhe: Nopeuden kohteelle \"$1\" on oltava välillä $2–$3."
+  },
+  "errCssSyntax": {
+    "message": "Virhe: CSS sisältää syntaksivirheitä. Korjaa ennen tallennusta."
+  },
+  "errCssLimit": {
+    "message": "Virhe: CSS ylittää 8KB rajan ($1KB). Pienennä kokoa."
+  },
+  "errSaveFailed": {
+    "message": "Virhe: asetusten tallennus epäonnistui"
+  },
+  "errSaveException": {
+    "message": "Tallennusvirhe: $1"
+  },
+  "errLoadOptions": {
+    "message": "Latausvirhe: $1"
+  },
+  "statusRestoringDefaults": {
+    "message": "Palautetaan oletuksia..."
+  },
+  "statusDefaultsRestored": {
+    "message": "Oletusasetukset palautettu"
+  },
+  "errRestoreDefaults": {
+    "message": "Palautusvirhe: $1"
+  },
+  "statusExported": {
+    "message": "Asetukset viety"
+  },
+  "errExport": {
+    "message": "Vientivirhe: $1"
+  },
+  "statusImported": {
+    "message": "Asetukset tuotu onnistuneesti"
+  },
+  "errImport": {
+    "message": "Tuonti epäonnistui: $1"
+  },
+  "errInvalidJson": {
+    "message": "Tiedosto ei ole kelvollinen JSON"
+  },
+  "errInvalidSettingsFile": {
+    "message": "Tiedosto ei ole BoBo Speed -asetustiedosto"
+  },
+  "errImportWrite": {
+    "message": "Tuotujen asetusten tallennus epäonnistui"
+  },
+  "actionTemporarySpeed": {
+    "message": "Pidä pohjassa tilap. nopeuteen"
+  },
+  "actionPip": {
+    "message": "Kuva kuvassa (PiP)"
+  },
+  "actionCinema": {
+    "message": "Elokuvatila"
+  },
+  "actionLoop": {
+    "message": "A-B-silmukka"
+  },
+  "btnPipText": {
+    "message": "PiP"
+  },
+  "btnPipTitle": {
+    "message": "Vaihda Kuva kuvassa"
+  },
+  "btnCinemaText": {
+    "message": "Elokuva"
+  },
+  "btnCinemaTitle": {
+    "message": "Vaihda elokuvatilan himmennys"
+  },
+  "btnLoopATitle": {
+    "message": "Aseta silmukan alku (A)"
+  },
+  "btnLoopBTitle": {
+    "message": "Aseta silmukan loppu (B)"
+  },
+  "btnLoopClearTitle": {
+    "message": "Tyhjennä A-B-silmukka"
+  },
+  "audioBoostTitle": {
+    "message": "Äänenvahvistin"
+  },
+  "audioCompressorText": {
+    "message": "Yö"
+  },
+  "audioCompressorTitle": {
+    "message": "Yötila: tasaa kovat ja hiljaiset äänet"
+  },
+  "audioMonoText": {
+    "message": "Mono"
+  },
+  "audioMonoTitle": {
+    "message": "Yhdistä stereo monoksi"
+  },
+  "audioResetTitle": {
+    "message": "Palauta ääniasetukset"
+  },
+  "toastPip": {
+    "message": "PiP vaihdettu"
+  },
+  "toastCinema": {
+    "message": "Elokuvatila vaihdettu"
+  },
+  "toastLoopA": {
+    "message": "Piste A asetettu"
+  },
+  "toastLoopB": {
+    "message": "Piste B asetettu — toistetaan"
+  },
+  "toastLoopClear": {
+    "message": "A-B-silmukka tyhjennetty"
+  },
+  "toastAudioReset": {
+    "message": "Ääniasetukset palautettu"
+  },
+  "openSidePanelTitle": {
+    "message": "Avaa sivupaneelissa"
+  },
+  "matrixTitle": {
+    "message": "Lisää ilmaisia BoBo-työkaluja"
+  },
+  "matrixDesc": {
+    "message": "Avoimen lähdekoodin mainoksettomat laajennukset samalta kehittäjältä."
+  },
+  "matrixXinsName": {
+    "message": "XinsSaver"
+  },
+  "matrixXinsDesc": {
+    "message": "Lataa HD-videot ja kuvat X:stä, Instagramista & Threadsista 1 klikkauksella."
+  },
+  "matrixDlName": {
+    "message": "BoBo Downloader"
+  },
+  "matrixDlDesc": {
+    "message": "Lataa alkuperäistä mediaa Patreonista, Fanboxista & Fantiasta."
+  },
+  "matrixGetBtn": {
+    "message": "Hanki ↗"
+  }
+}

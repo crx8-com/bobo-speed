@@ -1,0 +1,413 @@
+{
+  "extName": {
+    "message": "مسرّع الفيديو 16x/مضخم الصوت 300%/تكرار AB - BoBo",
+    "description": "Extension display name"
+  },
+  "shortName": {
+    "message": "BoBo Speed",
+    "description": "Extension short name"
+  },
+  "extDesc": {
+    "message": "تحكم بسرعة فيديو HTML5 من 0.1x إلى 16x بالاختصارات، تضخيم الصوت 300%، الوضع الليلي، تكرار A-B وصورة داخل صورة.",
+    "description": "Extension description"
+  },
+  "popupTitle": {
+    "message": "BoBo Speed"
+  },
+  "statusReady": {
+    "message": "جاهز"
+  },
+  "statusUnconnected": {
+    "message": "غير متصل"
+  },
+  "statusSystemPage": {
+    "message": "صفحة النظام"
+  },
+  "statusPlaying": {
+    "message": "قيد التشغيل"
+  },
+  "statusPageReady": {
+    "message": "الصفحة جاهزة"
+  },
+  "toggleExtTitle": {
+    "message": "تفعيل / تعطيل الإضافة"
+  },
+  "extEnabledTitle": {
+    "message": "مفعّلة (انقر للتعطيل)"
+  },
+  "extDisabledTitle": {
+    "message": "معطّلة (انقر للتفعيل)"
+  },
+  "openOptionsTitle": {
+    "message": "الإعدادات"
+  },
+  "speedLabel": {
+    "message": "سرعة التشغيل"
+  },
+  "decreaseSpeedTitle": {
+    "message": "تقليل السرعة 0.1×"
+  },
+  "increaseSpeedTitle": {
+    "message": "زيادة السرعة 0.1×"
+  },
+  "resetSpeedTitle": {
+    "message": "إعادة إلى 1.0× عادي"
+  },
+  "resetSpeedText": {
+    "message": "1.00× عادي"
+  },
+  "quickPresetsTitle": {
+    "message": "إعدادات سريعة"
+  },
+  "rewind10sTitle": {
+    "message": "ترجيع 10 ثوانٍ"
+  },
+  "forward10sTitle": {
+    "message": "تقديم 10 ثوانٍ"
+  },
+  "toggleHudTitle": {
+    "message": "إظهار / إخفاء شريط التحكم العائم"
+  },
+  "toggleHudText": {
+    "message": "شريط عائم"
+  },
+  "toastSpeed": {
+    "message": "السرعة: $1×"
+  },
+  "toastReset": {
+    "message": "تمت الإعادة إلى 1.00×"
+  },
+  "toastSwitched": {
+    "message": "تم التبديل إلى $1×"
+  },
+  "toastRewind10": {
+    "message": "ترجيع 10ث ⏪"
+  },
+  "toastForward10": {
+    "message": "تقديم 10ث ⏩"
+  },
+  "toastToggleHud": {
+    "message": "تم تبديل الشريط العائم"
+  },
+  "toastExtActivated": {
+    "message": "تم تفعيل الإضافة"
+  },
+  "toastExtDisabled": {
+    "message": "تم تعطيل الإضافة (أعد تحميل الصفحة)"
+  },
+  "reviewTitle": {
+    "message": "⚡ هل أعجبك BoBo Speed؟"
+  },
+  "reviewDesc": {
+    "message": "بدون إعلانات ومفتوح المصدر. تقييم 5 نجوم هو أفضل دعم لنا!"
+  },
+  "reviewDescSaved": {
+    "message": "وفّرت حتى الآن $MIN$ دقيقة. مجاني وبدون إعلانات. قيّمنا بـ 5 نجوم!",
+    "placeholders": {
+      "min": {
+        "content": "$1"
+      }
+    }
+  },
+  "reviewDescSavedHours": {
+    "message": "وفّرت حتى الآن $HOURS$ ساعة. مجاني وبدون إعلانات. قيّمنا بـ 5 نجوم!",
+    "placeholders": {
+      "hours": {
+        "content": "$1"
+      }
+    }
+  },
+  "reviewDescSavedDays": {
+    "message": "وفّرت حتى الآن $DAYS$ يوم. مجاني وبدون إعلانات. قيّمنا بـ 5 نجوم!",
+    "placeholders": {
+      "days": {
+        "content": "$1"
+      }
+    }
+  },
+  "reviewDismissTitle": {
+    "message": "عدم الإظهار مجدداً"
+  },
+  "reviewRateBtn": {
+    "message": "⭐ تقييم 5 نجوم"
+  },
+  "reviewRateBtnTwoStep": {
+    "message": "👍 يعمل بشكل رائع!"
+  },
+  "reviewIssueBtn": {
+    "message": "💬 مشكلة"
+  },
+  "reviewLaterBtn": {
+    "message": "لاحقاً"
+  },
+  "reviewOptionsBtn": {
+    "message": "الإعدادات / الملاحظات"
+  },
+  "reviewCloseBtn": {
+    "message": "إغلاق"
+  },
+  "reviewIssueDesc": {
+    "message": "نأسف للإزعاج. راسلنا على support@tihub.com أو انسخ سجل التشخيص من الإعدادات."
+  },
+  "optionsPageTitle": {
+    "message": "BoBo Speed - الإعدادات"
+  },
+  "brandTag": {
+    "message": "متحكم سرعة الفيديو"
+  },
+  "saveBtnTitle": {
+    "message": "حفظ جميع التغييرات"
+  },
+  "saveBtnText": {
+    "message": "حفظ الإعدادات"
+  },
+  "prefSectionTitle": {
+    "message": "التفضيلات"
+  },
+  "prefSectionDesc": {
+    "message": "إعداد التشغيل وذاكرة السرعة واختصارات لوحة المفاتيح"
+  },
+  "rememberSpeedTitle": {
+    "message": "تذكر سرعة التشغيل"
+  },
+  "rememberSpeedDesc": {
+    "message": "تطبيق آخر سرعة مستخدمة تلقائياً على الفيديوهات الجديدة."
+  },
+  "audioBooleanTitle": {
+    "message": "التفعيل للصوتيات"
+  },
+  "audioBooleanDesc": {
+    "message": "تفعيل التحكم بالسرعة لعناصر HTML5 <audio>."
+  },
+  "startHiddenTitle": {
+    "message": "إخفاء الشريط افتراضياً"
+  },
+  "startHiddenDesc": {
+    "message": "إخفاء الشريط عند التحميل وإظهاره فقط بالاختصار."
+  },
+  "exclusiveKeysTitle": {
+    "message": "وضع الاختصارات الحصري"
+  },
+  "exclusiveKeysDesc": {
+    "message": "منع التعارض مع اختصارات الموقع الأصلية."
+  },
+  "shortcutsSectionTitle": {
+    "message": "اختصارات لوحة المفاتيح"
+  },
+  "shortcutsSectionDesc": {
+    "message": "انقر على الحقل واضغط أي مفتاح؛ Backspace أو Esc للمسح."
+  },
+  "addShortcutTitle": {
+    "message": "إضافة اختصار مخصص"
+  },
+  "addShortcutText": {
+    "message": "إضافة اختصار"
+  },
+  "colAction": {
+    "message": "الإجراء"
+  },
+  "colKey": {
+    "message": "الاختصار"
+  },
+  "colVal": {
+    "message": "الخطوة / القيمة"
+  },
+  "colDel": {
+    "message": "حذف"
+  },
+  "actionSlower": {
+    "message": "أبطأ"
+  },
+  "actionFaster": {
+    "message": "أسرع"
+  },
+  "actionRewind": {
+    "message": "ترجيع"
+  },
+  "actionAdvance": {
+    "message": "تقديم"
+  },
+  "actionReset": {
+    "message": "إعادة (1.0x)"
+  },
+  "actionFast": {
+    "message": "السرعة المفضلة"
+  },
+  "actionMuted": {
+    "message": "كتم الصوت"
+  },
+  "actionSofter": {
+    "message": "خفض الصوت"
+  },
+  "actionLouder": {
+    "message": "رفع الصوت"
+  },
+  "actionPause": {
+    "message": "إيقاف / تشغيل"
+  },
+  "actionMark": {
+    "message": "تعيين علامة"
+  },
+  "actionJump": {
+    "message": "الانتقال للعلامة"
+  },
+  "actionDisplay": {
+    "message": "إظهار / إخفاء الشريط"
+  },
+  "placeholderPressKey": {
+    "message": "اضغط مفتاحاً"
+  },
+  "placeholderValue": {
+    "message": "القيمة (0.10)"
+  },
+  "placeholderSiteRule": {
+    "message": "youtube.com أو /regex/"
+  },
+  "placeholderGlobal": {
+    "message": "(عام)"
+  },
+  "errInvalidRegex": {
+    "message": "خطأ: تعبير نمطي غير صالح: \"$1\". تعذر الحفظ."
+  },
+  "errSpeedRange": {
+    "message": "خطأ: يجب أن تكون السرعة لـ \"$1\" بين $2 و $3."
+  },
+  "errCssSyntax": {
+    "message": "خطأ: توجد أخطاء صياغة في CSS."
+  },
+  "errCssLimit": {
+    "message": "خطأ: يتجاوز CSS حد 8KB ($1KB)."
+  },
+  "errSaveFailed": {
+    "message": "خطأ: فشل حفظ الإعدادات"
+  },
+  "errSaveException": {
+    "message": "خطأ في الحفظ: $1"
+  },
+  "errLoadOptions": {
+    "message": "خطأ في تحميل الإعدادات: $1"
+  },
+  "statusRestoringDefaults": {
+    "message": "جاري استعادة الافتراضيات..."
+  },
+  "statusDefaultsRestored": {
+    "message": "تمت استعادة الإعدادات الافتراضية"
+  },
+  "errRestoreDefaults": {
+    "message": "خطأ في الاستعادة: $1"
+  },
+  "statusExported": {
+    "message": "تم تصدير الإعدادات"
+  },
+  "errExport": {
+    "message": "خطأ في التصدير: $1"
+  },
+  "statusImported": {
+    "message": "تم استيراد الإعدادات بنجاح"
+  },
+  "errImport": {
+    "message": "فشل الاستيراد: $1"
+  },
+  "errInvalidJson": {
+    "message": "الملف ليس JSON صالحاً"
+  },
+  "errInvalidSettingsFile": {
+    "message": "الملف ليس إعدادات BoBo Speed"
+  },
+  "errImportWrite": {
+    "message": "فشل حفظ الإعدادات المستوردة"
+  },
+  "actionTemporarySpeed": {
+    "message": "اضغط مطولاً لسرعة مؤقتة"
+  },
+  "actionPip": {
+    "message": "صورة داخل صورة (PiP)"
+  },
+  "actionCinema": {
+    "message": "وضع السينما"
+  },
+  "actionLoop": {
+    "message": "تكرار A-B"
+  },
+  "btnPipText": {
+    "message": "PiP"
+  },
+  "btnPipTitle": {
+    "message": "تبديل صورة داخل صورة"
+  },
+  "btnCinemaText": {
+    "message": "سينما"
+  },
+  "btnCinemaTitle": {
+    "message": "تبديل تعتيم وضع السينما"
+  },
+  "btnLoopATitle": {
+    "message": "تعيين بداية التكرار (A)"
+  },
+  "btnLoopBTitle": {
+    "message": "تعيين نهاية التكرار (B)"
+  },
+  "btnLoopClearTitle": {
+    "message": "مسح تكرار A-B"
+  },
+  "audioBoostTitle": {
+    "message": "محسّن الصوت"
+  },
+  "audioCompressorText": {
+    "message": "ليلي"
+  },
+  "audioCompressorTitle": {
+    "message": "الوضع الليلي: يوازن الأصوات العالية والمنخفضة"
+  },
+  "audioMonoText": {
+    "message": "أحادي"
+  },
+  "audioMonoTitle": {
+    "message": "دمج الستيريو إلى صوت أحادي"
+  },
+  "audioResetTitle": {
+    "message": "إعادة ضبط الصوت"
+  },
+  "toastPip": {
+    "message": "تم تبديل PiP"
+  },
+  "toastCinema": {
+    "message": "تم تبديل وضع السينما"
+  },
+  "toastLoopA": {
+    "message": "تم تعيين النقطة A"
+  },
+  "toastLoopB": {
+    "message": "تم تعيين النقطة B — التكرار نشط"
+  },
+  "toastLoopClear": {
+    "message": "تم مسح تكرار A-B"
+  },
+  "toastAudioReset": {
+    "message": "تمت إعادة ضبط الصوت"
+  },
+  "openSidePanelTitle": {
+    "message": "فتح في اللوحة الجانبية"
+  },
+  "matrixTitle": {
+    "message": "المزيد من أدوات BoBo المجانية"
+  },
+  "matrixDesc": {
+    "message": "إضافات مفتوحة المصدر بدون إعلانات من نفس المطور."
+  },
+  "matrixXinsName": {
+    "message": "XinsSaver"
+  },
+  "matrixXinsDesc": {
+    "message": "تنزيل فيديوهات وصور HD من X و Instagram و Threads بنقرة واحدة."
+  },
+  "matrixDlName": {
+    "message": "BoBo Downloader"
+  },
+  "matrixDlDesc": {
+    "message": "تنزيل جماعي للملفات الأصلية من Patreon و Fanbox و Fantia."
+  },
+  "matrixGetBtn": {
+    "message": "احصل عليه ↗"
+  }
+}

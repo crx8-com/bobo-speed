@@ -1,0 +1,413 @@
+{
+  "extName": {
+    "message": "Ускорител за Видео 16x/Звук 300%/Цикъл AB - BoBo",
+    "description": "Extension display name"
+  },
+  "shortName": {
+    "message": "BoBo Speed",
+    "description": "Extension short name"
+  },
+  "extDesc": {
+    "message": "Управлявайте скоростта на HTML5 видео от 0.1x до 16x с клавиши, 300% усилване на звука, нощен режим, A-B цикъл и PiP.",
+    "description": "Extension description"
+  },
+  "popupTitle": {
+    "message": "BoBo Speed"
+  },
+  "statusReady": {
+    "message": "Готово"
+  },
+  "statusUnconnected": {
+    "message": "Няма връзка"
+  },
+  "statusSystemPage": {
+    "message": "Системна страница"
+  },
+  "statusPlaying": {
+    "message": "Възпроизвеждане"
+  },
+  "statusPageReady": {
+    "message": "Страницата е готова"
+  },
+  "toggleExtTitle": {
+    "message": "Включи / Изключи разширението"
+  },
+  "extEnabledTitle": {
+    "message": "Включено (кликнете за изключване)"
+  },
+  "extDisabledTitle": {
+    "message": "Изключено (кликнете за включване)"
+  },
+  "openOptionsTitle": {
+    "message": "Настройки"
+  },
+  "speedLabel": {
+    "message": "СКОРОСТ"
+  },
+  "decreaseSpeedTitle": {
+    "message": "Забави с 0.1×"
+  },
+  "increaseSpeedTitle": {
+    "message": "Ускори с 0.1×"
+  },
+  "resetSpeedTitle": {
+    "message": "Нулирай до 1.0× нормална"
+  },
+  "resetSpeedText": {
+    "message": "1.00× Нормална"
+  },
+  "quickPresetsTitle": {
+    "message": "Бързи настройки"
+  },
+  "rewind10sTitle": {
+    "message": "Назад 10 секунди"
+  },
+  "forward10sTitle": {
+    "message": "Напред 10 секунди"
+  },
+  "toggleHudTitle": {
+    "message": "Покажи / Скрий плаващия панел"
+  },
+  "toggleHudText": {
+    "message": "Панел"
+  },
+  "toastSpeed": {
+    "message": "Скорост: $1×"
+  },
+  "toastReset": {
+    "message": "Възстановено до 1.00×"
+  },
+  "toastSwitched": {
+    "message": "Сменено на $1×"
+  },
+  "toastRewind10": {
+    "message": "Назад 10с ⏪"
+  },
+  "toastForward10": {
+    "message": "Напред 10с ⏩"
+  },
+  "toastToggleHud": {
+    "message": "Плаващият панел е превключен"
+  },
+  "toastExtActivated": {
+    "message": "Разширението е включено"
+  },
+  "toastExtDisabled": {
+    "message": "Разширението е изключено (обновете)"
+  },
+  "reviewTitle": {
+    "message": "⚡ Харесва ли ви BoBo Speed?"
+  },
+  "reviewDesc": {
+    "message": "Без реклами и с отворен код. Оценка 5 звезди е най-добрата подкрепа!"
+  },
+  "reviewDescSaved": {
+    "message": "Спестихте вече $MIN$ минути. Безплатно и без реклами. Оценете ни с 5 звезди!",
+    "placeholders": {
+      "min": {
+        "content": "$1"
+      }
+    }
+  },
+  "reviewDescSavedHours": {
+    "message": "Спестихте вече $HOURS$ часа. Безплатно и без реклами. Оценете ни с 5 звезди!",
+    "placeholders": {
+      "hours": {
+        "content": "$1"
+      }
+    }
+  },
+  "reviewDescSavedDays": {
+    "message": "Спестихте вече $DAYS$ дни. Безплатно и без реклами. Оценете ни с 5 звезди!",
+    "placeholders": {
+      "days": {
+        "content": "$1"
+      }
+    }
+  },
+  "reviewDismissTitle": {
+    "message": "Не показвай отново"
+  },
+  "reviewRateBtn": {
+    "message": "⭐ Оцени с 5 звезди"
+  },
+  "reviewRateBtnTwoStep": {
+    "message": "👍 Работи чудесно!"
+  },
+  "reviewIssueBtn": {
+    "message": "💬 Проблем"
+  },
+  "reviewLaterBtn": {
+    "message": "По-късно"
+  },
+  "reviewOptionsBtn": {
+    "message": "Настройки / Обратна връзка"
+  },
+  "reviewCloseBtn": {
+    "message": "Затвори"
+  },
+  "reviewIssueDesc": {
+    "message": "Извиняваме се за неудобството. Пишете на support@tihub.com или копирайте лога в Настройки."
+  },
+  "optionsPageTitle": {
+    "message": "BoBo Speed - Настройки"
+  },
+  "brandTag": {
+    "message": "Контрол на видео скоростта"
+  },
+  "saveBtnTitle": {
+    "message": "Запази всички промени"
+  },
+  "saveBtnText": {
+    "message": "Запази"
+  },
+  "prefSectionTitle": {
+    "message": "Предпочитания"
+  },
+  "prefSectionDesc": {
+    "message": "Настройка на възпроизвеждането, паметта и клавишните комбинации"
+  },
+  "rememberSpeedTitle": {
+    "message": "Запомни скоростта"
+  },
+  "rememberSpeedDesc": {
+    "message": "Автоматично прилага последната скорост за нови видеа."
+  },
+  "audioBooleanTitle": {
+    "message": "Активирай за аудио"
+  },
+  "audioBooleanDesc": {
+    "message": "Контрол на скоростта за HTML5 <audio> елементи."
+  },
+  "startHiddenTitle": {
+    "message": "Скрий панела по подразбиране"
+  },
+  "startHiddenDesc": {
+    "message": "Скрий при зареждане; показвай само с клавишна комбинация."
+  },
+  "exclusiveKeysTitle": {
+    "message": "Изключителен режим на клавишите"
+  },
+  "exclusiveKeysDesc": {
+    "message": "Предотвратява конфликти с клавишите на сайта."
+  },
+  "shortcutsSectionTitle": {
+    "message": "Клавишни комбинации"
+  },
+  "shortcutsSectionDesc": {
+    "message": "Кликнете в полето и натиснете клавиш; Backspace или Esc изчиства."
+  },
+  "addShortcutTitle": {
+    "message": "Добави клавишна комбинация"
+  },
+  "addShortcutText": {
+    "message": "Добави комбинация"
+  },
+  "colAction": {
+    "message": "Действие"
+  },
+  "colKey": {
+    "message": "Клавиш"
+  },
+  "colVal": {
+    "message": "Стъпка / Стойност"
+  },
+  "colDel": {
+    "message": "Премахни"
+  },
+  "actionSlower": {
+    "message": "По-бавно"
+  },
+  "actionFaster": {
+    "message": "По-бързо"
+  },
+  "actionRewind": {
+    "message": "Назад"
+  },
+  "actionAdvance": {
+    "message": "Напред"
+  },
+  "actionReset": {
+    "message": "Нулирай (1.0x)"
+  },
+  "actionFast": {
+    "message": "Любима скорост"
+  },
+  "actionMuted": {
+    "message": "Без звук"
+  },
+  "actionSofter": {
+    "message": "Намали звука"
+  },
+  "actionLouder": {
+    "message": "Усили звука"
+  },
+  "actionPause": {
+    "message": "Пауза / Старт"
+  },
+  "actionMark": {
+    "message": "Постави маркер"
+  },
+  "actionJump": {
+    "message": "Отиди на маркер"
+  },
+  "actionDisplay": {
+    "message": "Покажи / Скрий панела"
+  },
+  "placeholderPressKey": {
+    "message": "натиснете клавиш"
+  },
+  "placeholderValue": {
+    "message": "стойност (0.10)"
+  },
+  "placeholderSiteRule": {
+    "message": "youtube.com или /regex/"
+  },
+  "placeholderGlobal": {
+    "message": "(глобално)"
+  },
+  "errInvalidRegex": {
+    "message": "Грешка: Невалиден regex: \"$1\". Не може да се запази."
+  },
+  "errSpeedRange": {
+    "message": "Грешка: Скоростта за \"$1\" трябва да е между $2 и $3."
+  },
+  "errCssSyntax": {
+    "message": "Грешка: CSS съдържа синтактични грешки."
+  },
+  "errCssLimit": {
+    "message": "Грешка: CSS надвишава лимита от 8KB ($1KB)."
+  },
+  "errSaveFailed": {
+    "message": "Грешка: неуспешно запазване на настройките"
+  },
+  "errSaveException": {
+    "message": "Грешка при запазване: $1"
+  },
+  "errLoadOptions": {
+    "message": "Грешка при зареждане: $1"
+  },
+  "statusRestoringDefaults": {
+    "message": "Възстановяване на стандартните..."
+  },
+  "statusDefaultsRestored": {
+    "message": "Стандартните настройки са възстановени"
+  },
+  "errRestoreDefaults": {
+    "message": "Грешка при възстановяване: $1"
+  },
+  "statusExported": {
+    "message": "Настройките са експортирани"
+  },
+  "errExport": {
+    "message": "Грешка при експорт: $1"
+  },
+  "statusImported": {
+    "message": "Настройките са импортирани успешно"
+  },
+  "errImport": {
+    "message": "Неуспешен импорт: $1"
+  },
+  "errInvalidJson": {
+    "message": "Файлът не е валиден JSON"
+  },
+  "errInvalidSettingsFile": {
+    "message": "Файлът не е конфигурация на BoBo Speed"
+  },
+  "errImportWrite": {
+    "message": "Неуспешен запис на импортираните настройки"
+  },
+  "actionTemporarySpeed": {
+    "message": "Задръж за временна скорост"
+  },
+  "actionPip": {
+    "message": "Картина в картината (PiP)"
+  },
+  "actionCinema": {
+    "message": "Кино режим"
+  },
+  "actionLoop": {
+    "message": "A-B цикъл"
+  },
+  "btnPipText": {
+    "message": "PiP"
+  },
+  "btnPipTitle": {
+    "message": "Превключи PiP"
+  },
+  "btnCinemaText": {
+    "message": "Кино"
+  },
+  "btnCinemaTitle": {
+    "message": "Превключи затъмняването Кино"
+  },
+  "btnLoopATitle": {
+    "message": "Начало на цикъла (A)"
+  },
+  "btnLoopBTitle": {
+    "message": "Край на цикъла (B)"
+  },
+  "btnLoopClearTitle": {
+    "message": "Изчисти A-B цикъла"
+  },
+  "audioBoostTitle": {
+    "message": "Усилвател на звука"
+  },
+  "audioCompressorText": {
+    "message": "Нощен"
+  },
+  "audioCompressorTitle": {
+    "message": "Нощен режим: балансира силни и тихи звуци"
+  },
+  "audioMonoText": {
+    "message": "Моно"
+  },
+  "audioMonoTitle": {
+    "message": "Слей стерео в моно"
+  },
+  "audioResetTitle": {
+    "message": "Нулирай звука"
+  },
+  "toastPip": {
+    "message": "PiP превключен"
+  },
+  "toastCinema": {
+    "message": "Кино режим превключен"
+  },
+  "toastLoopA": {
+    "message": "Точка A зададена"
+  },
+  "toastLoopB": {
+    "message": "Точка B зададена — цикълът е активен"
+  },
+  "toastLoopClear": {
+    "message": "A-B цикълът е изчистен"
+  },
+  "toastAudioReset": {
+    "message": "Звукът е нулиран"
+  },
+  "openSidePanelTitle": {
+    "message": "Отвори в страничния панел"
+  },
+  "matrixTitle": {
+    "message": "Още безплатни инструменти BoBo"
+  },
+  "matrixDesc": {
+    "message": "Разширения с отворен код без реклами от същия разработчик."
+  },
+  "matrixXinsName": {
+    "message": "XinsSaver"
+  },
+  "matrixXinsDesc": {
+    "message": "Изтегляйте HD видео и снимки от X, Instagram и Threads с 1 клик."
+  },
+  "matrixDlName": {
+    "message": "BoBo Downloader"
+  },
+  "matrixDlDesc": {
+    "message": "Групово изтегляне от Patreon, Fanbox и Fantia."
+  },
+  "matrixGetBtn": {
+    "message": "Вземи ↗"
+  }
+}

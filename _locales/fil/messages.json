@@ -1,0 +1,413 @@
+{
+  "extName": {
+    "message": "Video Speed 16x/Audio Boost 300%/A-B Loop - BoBo",
+    "description": "Extension display name"
+  },
+  "shortName": {
+    "message": "BoBo Speed",
+    "description": "Extension short name"
+  },
+  "extDesc": {
+    "message": "Kontrolin ang bilis ng HTML5 video mula 0.1x–16x gamit ang shortcuts, 300% audio boost, night mode, A-B loop at PiP.",
+    "description": "Extension description"
+  },
+  "popupTitle": {
+    "message": "BoBo Speed"
+  },
+  "statusReady": {
+    "message": "Handa na"
+  },
+  "statusUnconnected": {
+    "message": "Hindi konektado"
+  },
+  "statusSystemPage": {
+    "message": "System page"
+  },
+  "statusPlaying": {
+    "message": "Nagpe-play"
+  },
+  "statusPageReady": {
+    "message": "Handa ang page"
+  },
+  "toggleExtTitle": {
+    "message": "I-enable / I-disable ang extension"
+  },
+  "extEnabledTitle": {
+    "message": "Naka-enable (i-click para i-disable)"
+  },
+  "extDisabledTitle": {
+    "message": "Naka-disable (i-click para i-enable)"
+  },
+  "openOptionsTitle": {
+    "message": "Mga Setting"
+  },
+  "speedLabel": {
+    "message": "BILIS NG PLAYBACK"
+  },
+  "decreaseSpeedTitle": {
+    "message": "Bagalan ng 0.1×"
+  },
+  "increaseSpeedTitle": {
+    "message": "Bilisan ng 0.1×"
+  },
+  "resetSpeedTitle": {
+    "message": "I-reset sa 1.0× normal"
+  },
+  "resetSpeedText": {
+    "message": "1.00× Normal"
+  },
+  "quickPresetsTitle": {
+    "message": "Mabilisang Preset"
+  },
+  "rewind10sTitle": {
+    "message": "I-rewind ng 10 segundo"
+  },
+  "forward10sTitle": {
+    "message": "I-forward ng 10 segundo"
+  },
+  "toggleHudTitle": {
+    "message": "Ipakita / Itago ang floating controller"
+  },
+  "toggleHudText": {
+    "message": "Overlay"
+  },
+  "toastSpeed": {
+    "message": "Bilis: $1×"
+  },
+  "toastReset": {
+    "message": "Ni-reset sa 1.00×"
+  },
+  "toastSwitched": {
+    "message": "Pinalitan sa $1×"
+  },
+  "toastRewind10": {
+    "message": "Rewind 10s ⏪"
+  },
+  "toastForward10": {
+    "message": "Forward 10s ⏩"
+  },
+  "toastToggleHud": {
+    "message": "Na-toggle ang floating controller"
+  },
+  "toastExtActivated": {
+    "message": "Na-enable ang extension"
+  },
+  "toastExtDisabled": {
+    "message": "Na-disable ang extension (i-refresh)"
+  },
+  "reviewTitle": {
+    "message": "⚡ Nagustuhan mo ba ang BoBo Speed?"
+  },
+  "reviewDesc": {
+    "message": "Walang ads at open source. Ang 5-star review ang pinakamagandang suporta!"
+  },
+  "reviewDescSaved": {
+    "message": "Nakatipid ka na ng $MIN$ minuto. Libre at walang ads. Bigyan kami ng 5 stars!",
+    "placeholders": {
+      "min": {
+        "content": "$1"
+      }
+    }
+  },
+  "reviewDescSavedHours": {
+    "message": "Nakatipid ka na ng $HOURS$ oras. Libre at walang ads. Bigyan kami ng 5 stars!",
+    "placeholders": {
+      "hours": {
+        "content": "$1"
+      }
+    }
+  },
+  "reviewDescSavedDays": {
+    "message": "Nakatipid ka na ng $DAYS$ araw. Libre at walang ads. Bigyan kami ng 5 stars!",
+    "placeholders": {
+      "days": {
+        "content": "$1"
+      }
+    }
+  },
+  "reviewDismissTitle": {
+    "message": "Huwag nang ipakita"
+  },
+  "reviewRateBtn": {
+    "message": "⭐ Mag-rate ng 5 Stars"
+  },
+  "reviewRateBtnTwoStep": {
+    "message": "👍 Gumagana nang maayos!"
+  },
+  "reviewIssueBtn": {
+    "message": "💬 Problema"
+  },
+  "reviewLaterBtn": {
+    "message": "Mamaya"
+  },
+  "reviewOptionsBtn": {
+    "message": "Mga Setting / Feedback"
+  },
+  "reviewCloseBtn": {
+    "message": "Isara"
+  },
+  "reviewIssueDesc": {
+    "message": "Pasensya sa abala. Mag-email sa support@tihub.com o kopyahin ang diagnostic logs sa Mga Setting."
+  },
+  "optionsPageTitle": {
+    "message": "BoBo Speed - Mga Setting"
+  },
+  "brandTag": {
+    "message": "Video Speed Controller"
+  },
+  "saveBtnTitle": {
+    "message": "I-save lahat ng pagbabago"
+  },
+  "saveBtnText": {
+    "message": "I-save ang Setting"
+  },
+  "prefSectionTitle": {
+    "message": "Mga Kagustuhan"
+  },
+  "prefSectionDesc": {
+    "message": "I-configure ang playback, speed memory, at exclusive shortcuts"
+  },
+  "rememberSpeedTitle": {
+    "message": "Tandaan ang bilis"
+  },
+  "rememberSpeedDesc": {
+    "message": "Awtomatikong gamitin ang huling bilis sa mga bagong video."
+  },
+  "audioBooleanTitle": {
+    "message": "I-enable sa audio"
+  },
+  "audioBooleanDesc": {
+    "message": "I-enable ang speed controller para sa HTML5 <audio>."
+  },
+  "startHiddenTitle": {
+    "message": "Itago ang controller bilang default"
+  },
+  "startHiddenDesc": {
+    "message": "Itago ang overlay pagka-load; ipakita lang gamit ang shortcut."
+  },
+  "exclusiveKeysTitle": {
+    "message": "Exclusive shortcut mode"
+  },
+  "exclusiveKeysDesc": {
+    "message": "Iwasan ang conflict sa built-in shortcuts ng website."
+  },
+  "shortcutsSectionTitle": {
+    "message": "Keyboard Shortcuts"
+  },
+  "shortcutsSectionDesc": {
+    "message": "I-click ang box at pumindot ng key; Backspace o Esc para burahin."
+  },
+  "addShortcutTitle": {
+    "message": "Magdagdag ng custom shortcut"
+  },
+  "addShortcutText": {
+    "message": "Magdagdag ng Shortcut"
+  },
+  "colAction": {
+    "message": "Aksyon"
+  },
+  "colKey": {
+    "message": "Shortcut"
+  },
+  "colVal": {
+    "message": "Hakbang / Halaga"
+  },
+  "colDel": {
+    "message": "Alisin"
+  },
+  "actionSlower": {
+    "message": "Mas mabagal"
+  },
+  "actionFaster": {
+    "message": "Mas mabilis"
+  },
+  "actionRewind": {
+    "message": "Rewind"
+  },
+  "actionAdvance": {
+    "message": "Forward"
+  },
+  "actionReset": {
+    "message": "Reset (1.0x)"
+  },
+  "actionFast": {
+    "message": "Paboritong bilis"
+  },
+  "actionMuted": {
+    "message": "I-mute"
+  },
+  "actionSofter": {
+    "message": "Hinaan ang volume"
+  },
+  "actionLouder": {
+    "message": "Lakasan ang volume"
+  },
+  "actionPause": {
+    "message": "Pause / Play"
+  },
+  "actionMark": {
+    "message": "Maglagay ng marker"
+  },
+  "actionJump": {
+    "message": "Pumunta sa marker"
+  },
+  "actionDisplay": {
+    "message": "Ipakita / Itago ang controller"
+  },
+  "placeholderPressKey": {
+    "message": "pumindot ng key"
+  },
+  "placeholderValue": {
+    "message": "halaga (0.10)"
+  },
+  "placeholderSiteRule": {
+    "message": "youtube.com o /regex/"
+  },
+  "placeholderGlobal": {
+    "message": "(global)"
+  },
+  "errInvalidRegex": {
+    "message": "Error: Hindi valid ang regex ng site rule: \"$1\"."
+  },
+  "errSpeedRange": {
+    "message": "Error: Ang bilis para sa \"$1\" ay dapat nasa pagitan ng $2 at $3."
+  },
+  "errCssSyntax": {
+    "message": "Error: May syntax error ang CSS."
+  },
+  "errCssLimit": {
+    "message": "Error: Lumampas sa 8KB limit ang CSS ($1KB)."
+  },
+  "errSaveFailed": {
+    "message": "Error: nabigong i-save ang settings"
+  },
+  "errSaveException": {
+    "message": "Error sa pag-save: $1"
+  },
+  "errLoadOptions": {
+    "message": "Error sa pag-load: $1"
+  },
+  "statusRestoringDefaults": {
+    "message": "Binabalik sa default..."
+  },
+  "statusDefaultsRestored": {
+    "message": "Naibalik na ang default settings"
+  },
+  "errRestoreDefaults": {
+    "message": "Error sa pagbalik ng default: $1"
+  },
+  "statusExported": {
+    "message": "Na-export ang settings"
+  },
+  "errExport": {
+    "message": "Error sa pag-export: $1"
+  },
+  "statusImported": {
+    "message": "Matagumpay na na-import ang settings"
+  },
+  "errImport": {
+    "message": "Nabigo ang pag-import: $1"
+  },
+  "errInvalidJson": {
+    "message": "Hindi valid na JSON ang file"
+  },
+  "errInvalidSettingsFile": {
+    "message": "Hindi ito BoBo Speed settings file"
+  },
+  "errImportWrite": {
+    "message": "Nabigong isulat ang na-import na settings"
+  },
+  "actionTemporarySpeed": {
+    "message": "Pindutin nang matagal para sa temp speed"
+  },
+  "actionPip": {
+    "message": "Picture-in-Picture (PiP)"
+  },
+  "actionCinema": {
+    "message": "Cinema mode"
+  },
+  "actionLoop": {
+    "message": "A-B Loop"
+  },
+  "btnPipText": {
+    "message": "PiP"
+  },
+  "btnPipTitle": {
+    "message": "I-toggle ang PiP"
+  },
+  "btnCinemaText": {
+    "message": "Cinema"
+  },
+  "btnCinemaTitle": {
+    "message": "I-toggle ang Cinema dim"
+  },
+  "btnLoopATitle": {
+    "message": "Simula ng Loop (A)"
+  },
+  "btnLoopBTitle": {
+    "message": "Dulo ng Loop (B)"
+  },
+  "btnLoopClearTitle": {
+    "message": "Burahin ang A-B Loop"
+  },
+  "audioBoostTitle": {
+    "message": "Audio Enhancer"
+  },
+  "audioCompressorText": {
+    "message": "Gabi"
+  },
+  "audioCompressorTitle": {
+    "message": "Night mode: binabalanse ang malakas at mahinang tunog"
+  },
+  "audioMonoText": {
+    "message": "Mono"
+  },
+  "audioMonoTitle": {
+    "message": "Pagsamahin ang stereo sa mono"
+  },
+  "audioResetTitle": {
+    "message": "I-reset ang audio"
+  },
+  "toastPip": {
+    "message": "Na-toggle ang PiP"
+  },
+  "toastCinema": {
+    "message": "Na-toggle ang Cinema Mode"
+  },
+  "toastLoopA": {
+    "message": "Naitakda ang Loop A"
+  },
+  "toastLoopB": {
+    "message": "Naitakda ang Loop B — naglo-loop"
+  },
+  "toastLoopClear": {
+    "message": "Nabura ang A-B Loop"
+  },
+  "toastAudioReset": {
+    "message": "Na-reset ang audio"
+  },
+  "openSidePanelTitle": {
+    "message": "Buksan sa Side Panel"
+  },
+  "matrixTitle": {
+    "message": "Higit pang Libreng Tool mula sa BoBo"
+  },
+  "matrixDesc": {
+    "message": "Open-source at walang ads na mga extension mula sa parehong developer."
+  },
+  "matrixXinsName": {
+    "message": "XinsSaver"
+  },
+  "matrixXinsDesc": {
+    "message": "1-click HD video at photo downloader para sa X, Instagram & Threads."
+  },
+  "matrixDlName": {
+    "message": "BoBo Downloader"
+  },
+  "matrixDlDesc": {
+    "message": "Batch download ng original media mula sa Patreon, Fanbox & Fantia."
+  },
+  "matrixGetBtn": {
+    "message": "Kunin ↗"
+  }
+}

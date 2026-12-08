@@ -1,0 +1,413 @@
+{
+  "extName": {
+    "message": "Video Hızlandırıcı 16x/Ses Artırıcı 300%/AB Döngü - BoBo",
+    "description": "Extension display name"
+  },
+  "shortName": {
+    "message": "BoBo Speed",
+    "description": "Extension short name"
+  },
+  "extDesc": {
+    "message": "HTML5 video hızını 0.1x–16x arası kontrol edin: kısayollar, %300 ses artırma, gece modu, A-B döngüsü ve PiP.",
+    "description": "Extension description"
+  },
+  "popupTitle": {
+    "message": "BoBo Speed"
+  },
+  "statusReady": {
+    "message": "Hazır"
+  },
+  "statusUnconnected": {
+    "message": "Bağlı değil"
+  },
+  "statusSystemPage": {
+    "message": "Sistem sayfası"
+  },
+  "statusPlaying": {
+    "message": "Oynatılıyor"
+  },
+  "statusPageReady": {
+    "message": "Sayfa hazır"
+  },
+  "toggleExtTitle": {
+    "message": "Uzantıyı Aç / Kapat"
+  },
+  "extEnabledTitle": {
+    "message": "Uzantı açık (kapatmak için tıklayın)"
+  },
+  "extDisabledTitle": {
+    "message": "Uzantı kapalı (açmak için tıklayın)"
+  },
+  "openOptionsTitle": {
+    "message": "Ayarlar"
+  },
+  "speedLabel": {
+    "message": "OYNATMA HIZI"
+  },
+  "decreaseSpeedTitle": {
+    "message": "Hızı 0.1× azalt"
+  },
+  "increaseSpeedTitle": {
+    "message": "Hızı 0.1× artır"
+  },
+  "resetSpeedTitle": {
+    "message": "1.0× normal hıza sıfırla"
+  },
+  "resetSpeedText": {
+    "message": "1.00× Normal"
+  },
+  "quickPresetsTitle": {
+    "message": "Hızlı Önayarlar"
+  },
+  "rewind10sTitle": {
+    "message": "10 saniye geri sar"
+  },
+  "forward10sTitle": {
+    "message": "10 saniye ileri sar"
+  },
+  "toggleHudTitle": {
+    "message": "Yüzen kontrolü Göster / Gizle"
+  },
+  "toggleHudText": {
+    "message": "Kaplama"
+  },
+  "toastSpeed": {
+    "message": "Hız: $1×"
+  },
+  "toastReset": {
+    "message": "1.00× normale sıfırlandı"
+  },
+  "toastSwitched": {
+    "message": "$1× hızına geçildi"
+  },
+  "toastRewind10": {
+    "message": "10 sn geri ⏪"
+  },
+  "toastForward10": {
+    "message": "10 sn ileri ⏩"
+  },
+  "toastToggleHud": {
+    "message": "Yüzen kontrol değiştirildi"
+  },
+  "toastExtActivated": {
+    "message": "Uzantı etkinleştirildi"
+  },
+  "toastExtDisabled": {
+    "message": "Uzantı devre dışı (sayfayı yenileyin)"
+  },
+  "reviewTitle": {
+    "message": "⚡ BoBo Speed'i sevdiniz mi?"
+  },
+  "reviewDesc": {
+    "message": "Reklamsız ve açık kaynaklı. 5 yıldızlı bir yorum en büyük desteğinizdir!"
+  },
+  "reviewDescSaved": {
+    "message": "Şimdiye kadar $MIN$ dakika kazandınız. Reklamsız & ücretsiz. 5 yıldız verin!",
+    "placeholders": {
+      "min": {
+        "content": "$1"
+      }
+    }
+  },
+  "reviewDescSavedHours": {
+    "message": "Şimdiye kadar $HOURS$ saat kazandınız. Reklamsız & ücretsiz. 5 yıldız verin!",
+    "placeholders": {
+      "hours": {
+        "content": "$1"
+      }
+    }
+  },
+  "reviewDescSavedDays": {
+    "message": "Şimdiye kadar $DAYS$ gün kazandınız. Reklamsız & ücretsiz. 5 yıldız verin!",
+    "placeholders": {
+      "days": {
+        "content": "$1"
+      }
+    }
+  },
+  "reviewDismissTitle": {
+    "message": "Bir daha gösterme"
+  },
+  "reviewRateBtn": {
+    "message": "⭐ 5 Yıldız Ver"
+  },
+  "reviewRateBtnTwoStep": {
+    "message": "👍 Harika çalışıyor!"
+  },
+  "reviewIssueBtn": {
+    "message": "💬 Sorun"
+  },
+  "reviewLaterBtn": {
+    "message": "Sonra"
+  },
+  "reviewOptionsBtn": {
+    "message": "Ayarlar / Geri Bildirim"
+  },
+  "reviewCloseBtn": {
+    "message": "Kapat"
+  },
+  "reviewIssueDesc": {
+    "message": "Sorun için üzgünüz. support@tihub.com adresine yazın veya Ayarlar'dan tanılama kaydını kopyalayın."
+  },
+  "optionsPageTitle": {
+    "message": "BoBo Speed - Ayarlar"
+  },
+  "brandTag": {
+    "message": "Video Hız Kontrolcüsü"
+  },
+  "saveBtnTitle": {
+    "message": "Tüm değişiklikleri kaydet"
+  },
+  "saveBtnText": {
+    "message": "Ayarları Kaydet"
+  },
+  "prefSectionTitle": {
+    "message": "Tercihler"
+  },
+  "prefSectionDesc": {
+    "message": "Medya oynatma, hız hafızası ve özel kısayol ayarları"
+  },
+  "rememberSpeedTitle": {
+    "message": "Oynatma hızını hatırla"
+  },
+  "rememberSpeedDesc": {
+    "message": "Son kullanılan hızı yeni açılan videolara otomatik uygula."
+  },
+  "audioBooleanTitle": {
+    "message": "Ses öğelerinde etkinleştir"
+  },
+  "audioBooleanDesc": {
+    "message": "HTML5 <audio> öğeleri için hız kontrolünü aç."
+  },
+  "startHiddenTitle": {
+    "message": "Kontrolü varsayılan olarak gizle"
+  },
+  "startHiddenDesc": {
+    "message": "Sayfa yüklenince gizle; yalnızca kısayolla göster."
+  },
+  "exclusiveKeysTitle": {
+    "message": "Özel kısayol modu"
+  },
+  "exclusiveKeysDesc": {
+    "message": "Site kısayollarıyla çakışmayı önler."
+  },
+  "shortcutsSectionTitle": {
+    "message": "Klavye Kısayolları"
+  },
+  "shortcutsSectionDesc": {
+    "message": "Kutuya tıklayıp bir tuşa basın; temizlemek için Backspace veya Esc."
+  },
+  "addShortcutTitle": {
+    "message": "Özel kısayol ekle"
+  },
+  "addShortcutText": {
+    "message": "Kısayol Ekle"
+  },
+  "colAction": {
+    "message": "Eylem"
+  },
+  "colKey": {
+    "message": "Kısayol"
+  },
+  "colVal": {
+    "message": "Adım / Değer"
+  },
+  "colDel": {
+    "message": "Kaldır"
+  },
+  "actionSlower": {
+    "message": "Yavaşlat"
+  },
+  "actionFaster": {
+    "message": "Hızlandır"
+  },
+  "actionRewind": {
+    "message": "Geri Sar"
+  },
+  "actionAdvance": {
+    "message": "İleri Sar"
+  },
+  "actionReset": {
+    "message": "Sıfırla (1.0x)"
+  },
+  "actionFast": {
+    "message": "Tercih edilen hız"
+  },
+  "actionMuted": {
+    "message": "Sessize al"
+  },
+  "actionSofter": {
+    "message": "Sesi azalt"
+  },
+  "actionLouder": {
+    "message": "Sesi artır"
+  },
+  "actionPause": {
+    "message": "Duraklat / Oynat"
+  },
+  "actionMark": {
+    "message": "İşaret koy"
+  },
+  "actionJump": {
+    "message": "İşarete atla"
+  },
+  "actionDisplay": {
+    "message": "Kontrolü Göster / Gizle"
+  },
+  "placeholderPressKey": {
+    "message": "bir tuşa basın"
+  },
+  "placeholderValue": {
+    "message": "değer (0.10)"
+  },
+  "placeholderSiteRule": {
+    "message": "youtube.com veya /regex/"
+  },
+  "placeholderGlobal": {
+    "message": "(genel)"
+  },
+  "errInvalidRegex": {
+    "message": "Hata: Geçersiz site kuralı regex: \"$1\". Kaydedilemedi."
+  },
+  "errSpeedRange": {
+    "message": "Hata: \"$1\" için hız $2 ile $3 arasında olmalıdır."
+  },
+  "errCssSyntax": {
+    "message": "Hata: CSS sözdizimi hatalı. Kaydetmeden önce düzeltin."
+  },
+  "errCssLimit": {
+    "message": "Hata: CSS 8KB sınırını aşıyor ($1KB). Boyutu küçültün."
+  },
+  "errSaveFailed": {
+    "message": "Hata: ayarlar kaydedilemedi"
+  },
+  "errSaveException": {
+    "message": "Kaydetme hatası: $1"
+  },
+  "errLoadOptions": {
+    "message": "Ayarlar yüklenemedi: $1"
+  },
+  "statusRestoringDefaults": {
+    "message": "Varsayılanlar geri yükleniyor..."
+  },
+  "statusDefaultsRestored": {
+    "message": "Varsayılan ayarlar geri yüklendi"
+  },
+  "errRestoreDefaults": {
+    "message": "Geri yükleme hatası: $1"
+  },
+  "statusExported": {
+    "message": "Ayarlar dışa aktarıldı"
+  },
+  "errExport": {
+    "message": "Dışa aktarma hatası: $1"
+  },
+  "statusImported": {
+    "message": "Ayarlar başarıyla içe aktarıldı"
+  },
+  "errImport": {
+    "message": "İçe aktarma başarısız: $1"
+  },
+  "errInvalidJson": {
+    "message": "Dosya geçerli JSON değil"
+  },
+  "errInvalidSettingsFile": {
+    "message": "Dosya geçerli bir BoBo Speed ayar dosyası değil"
+  },
+  "errImportWrite": {
+    "message": "İçe aktarılan ayarlar yazılamadı"
+  },
+  "actionTemporarySpeed": {
+    "message": "Geçici hız için basılı tut"
+  },
+  "actionPip": {
+    "message": "Resim içinde Resim (PiP)"
+  },
+  "actionCinema": {
+    "message": "Sinema Modu"
+  },
+  "actionLoop": {
+    "message": "A-B Döngüsü"
+  },
+  "btnPipText": {
+    "message": "PiP"
+  },
+  "btnPipTitle": {
+    "message": "PiP Aç/Kapat"
+  },
+  "btnCinemaText": {
+    "message": "Sinema"
+  },
+  "btnCinemaTitle": {
+    "message": "Sinema karartmasını Aç/Kapat"
+  },
+  "btnLoopATitle": {
+    "message": "Döngü Başlangıcı (A)"
+  },
+  "btnLoopBTitle": {
+    "message": "Döngü Bitişi (B)"
+  },
+  "btnLoopClearTitle": {
+    "message": "A-B Döngüsünü Temizle"
+  },
+  "audioBoostTitle": {
+    "message": "Ses Yükseltici"
+  },
+  "audioCompressorText": {
+    "message": "Gece"
+  },
+  "audioCompressorTitle": {
+    "message": "Gece modu: yüksek ve alçak sesleri dengeler"
+  },
+  "audioMonoText": {
+    "message": "Mono"
+  },
+  "audioMonoTitle": {
+    "message": "Stereo kanalları mono yap"
+  },
+  "audioResetTitle": {
+    "message": "Sesi sıfırla"
+  },
+  "toastPip": {
+    "message": "PiP değiştirildi"
+  },
+  "toastCinema": {
+    "message": "Sinema Modu değiştirildi"
+  },
+  "toastLoopA": {
+    "message": "A noktası ayarlandı"
+  },
+  "toastLoopB": {
+    "message": "B noktası ayarlandı — döngü aktif"
+  },
+  "toastLoopClear": {
+    "message": "A-B döngüsü temizlendi"
+  },
+  "toastAudioReset": {
+    "message": "Ses yükseltici sıfırlandı"
+  },
+  "openSidePanelTitle": {
+    "message": "Yan Panelde Aç"
+  },
+  "matrixTitle": {
+    "message": "BoBo'dan Diğer Ücretsiz Araçlar"
+  },
+  "matrixDesc": {
+    "message": "Aynı geliştiriciden reklamsız, açık kaynaklı uzantılar."
+  },
+  "matrixXinsName": {
+    "message": "XinsSaver"
+  },
+  "matrixXinsDesc": {
+    "message": "X, Instagram ve Threads'ten tek tıkla HD video ve fotoğraf indirin."
+  },
+  "matrixDlName": {
+    "message": "BoBo Downloader"
+  },
+  "matrixDlDesc": {
+    "message": "Patreon, Fanbox ve Fantia'dan toplu orijinal medya indirin."
+  },
+  "matrixGetBtn": {
+    "message": "Edin ↗"
+  }
+}

@@ -1,0 +1,413 @@
+{
+  "extName": {
+    "message": "Control Viteză Video 16x/Audio 300%/Buclă AB - BoBo",
+    "description": "Extension display name"
+  },
+  "shortName": {
+    "message": "BoBo Speed",
+    "description": "Extension short name"
+  },
+  "extDesc": {
+    "message": "Controlează viteza video HTML5 de la 0.1x la 16x cu scurtături, volum 300%, mod noapte, buclă A-B și PiP.",
+    "description": "Extension description"
+  },
+  "popupTitle": {
+    "message": "BoBo Speed"
+  },
+  "statusReady": {
+    "message": "Gata"
+  },
+  "statusUnconnected": {
+    "message": "Neconectat"
+  },
+  "statusSystemPage": {
+    "message": "Pagină de sistem"
+  },
+  "statusPlaying": {
+    "message": "Redare activă"
+  },
+  "statusPageReady": {
+    "message": "Pagină pregătită"
+  },
+  "toggleExtTitle": {
+    "message": "Activează / Dezactivează extensia"
+  },
+  "extEnabledTitle": {
+    "message": "Extensie activă (clic pentru dezactivare)"
+  },
+  "extDisabledTitle": {
+    "message": "Extensie dezactivată (clic pentru activare)"
+  },
+  "openOptionsTitle": {
+    "message": "Setări"
+  },
+  "speedLabel": {
+    "message": "VITEZĂ"
+  },
+  "decreaseSpeedTitle": {
+    "message": "Scade viteza cu 0.1×"
+  },
+  "increaseSpeedTitle": {
+    "message": "Crește viteza cu 0.1×"
+  },
+  "resetSpeedTitle": {
+    "message": "Resetează la 1.0× normal"
+  },
+  "resetSpeedText": {
+    "message": "1.00× Normal"
+  },
+  "quickPresetsTitle": {
+    "message": "Presetări rapide"
+  },
+  "rewind10sTitle": {
+    "message": "Înapoi 10 secunde"
+  },
+  "forward10sTitle": {
+    "message": "Înainte 10 secunde"
+  },
+  "toggleHudTitle": {
+    "message": "Afișează / Ascunde panoul flotant"
+  },
+  "toggleHudText": {
+    "message": "Panou"
+  },
+  "toastSpeed": {
+    "message": "Viteză: $1×"
+  },
+  "toastReset": {
+    "message": "Resetat la 1.00× normal"
+  },
+  "toastSwitched": {
+    "message": "Schimbat la $1×"
+  },
+  "toastRewind10": {
+    "message": "Înapoi 10s ⏪"
+  },
+  "toastForward10": {
+    "message": "Înainte 10s ⏩"
+  },
+  "toastToggleHud": {
+    "message": "Panou flotant comutat"
+  },
+  "toastExtActivated": {
+    "message": "Extensie activată"
+  },
+  "toastExtDisabled": {
+    "message": "Extensie dezactivată (reîncarcă pagina)"
+  },
+  "reviewTitle": {
+    "message": "⚡ Îți place BoBo Speed?"
+  },
+  "reviewDesc": {
+    "message": "Fără reclame și open source. O recenzie de 5 stele este cel mai bun sprijin!"
+  },
+  "reviewDescSaved": {
+    "message": "Ai economisit deja $MIN$ minute. Gratuit și fără reclame. Oferă-ne 5 stele!",
+    "placeholders": {
+      "min": {
+        "content": "$1"
+      }
+    }
+  },
+  "reviewDescSavedHours": {
+    "message": "Ai economisit deja $HOURS$ ore. Gratuit și fără reclame. Oferă-ne 5 stele!",
+    "placeholders": {
+      "hours": {
+        "content": "$1"
+      }
+    }
+  },
+  "reviewDescSavedDays": {
+    "message": "Ai economisit deja $DAYS$ zile. Gratuit și fără reclame. Oferă-ne 5 stele!",
+    "placeholders": {
+      "days": {
+        "content": "$1"
+      }
+    }
+  },
+  "reviewDismissTitle": {
+    "message": "Nu mai afișa"
+  },
+  "reviewRateBtn": {
+    "message": "⭐ Oferă 5 stele"
+  },
+  "reviewRateBtnTwoStep": {
+    "message": "👍 Funcționează grozav!"
+  },
+  "reviewIssueBtn": {
+    "message": "💬 Problemă"
+  },
+  "reviewLaterBtn": {
+    "message": "Mai târziu"
+  },
+  "reviewOptionsBtn": {
+    "message": "Setări / Feedback"
+  },
+  "reviewCloseBtn": {
+    "message": "Închide"
+  },
+  "reviewIssueDesc": {
+    "message": "Ne cerem scuze. Trimite e-mail la support@tihub.com sau copiază jurnalul de diagnostic din Setări."
+  },
+  "optionsPageTitle": {
+    "message": "BoBo Speed - Setări"
+  },
+  "brandTag": {
+    "message": "Control Viteză Video"
+  },
+  "saveBtnTitle": {
+    "message": "Salvează toate modificările"
+  },
+  "saveBtnText": {
+    "message": "Salvează setările"
+  },
+  "prefSectionTitle": {
+    "message": "Preferințe"
+  },
+  "prefSectionDesc": {
+    "message": "Configurează redarea, memoria vitezei și scurtăturile exclusive"
+  },
+  "rememberSpeedTitle": {
+    "message": "Memorează viteza"
+  },
+  "rememberSpeedDesc": {
+    "message": "Aplică automat ultima viteză folosită videoclipurilor noi."
+  },
+  "audioBooleanTitle": {
+    "message": "Activează pe audio"
+  },
+  "audioBooleanDesc": {
+    "message": "Activează controlul vitezei pentru elemente HTML5 <audio>."
+  },
+  "startHiddenTitle": {
+    "message": "Ascunde implicit panoul"
+  },
+  "startHiddenDesc": {
+    "message": "Ascunde panoul la încărcare; afișează doar prin scurtătură."
+  },
+  "exclusiveKeysTitle": {
+    "message": "Mod scurtături exclusive"
+  },
+  "exclusiveKeysDesc": {
+    "message": "Previne conflictele cu scurtăturile native ale site-ului."
+  },
+  "shortcutsSectionTitle": {
+    "message": "Scurtături tastatură"
+  },
+  "shortcutsSectionDesc": {
+    "message": "Clic pe câmp și apasă o tastă; Backspace sau Esc șterge."
+  },
+  "addShortcutTitle": {
+    "message": "Adaugă scurtătură personalizată"
+  },
+  "addShortcutText": {
+    "message": "Adaugă scurtătură"
+  },
+  "colAction": {
+    "message": "Acțiune"
+  },
+  "colKey": {
+    "message": "Tastă"
+  },
+  "colVal": {
+    "message": "Pas / Valoare"
+  },
+  "colDel": {
+    "message": "Șterge"
+  },
+  "actionSlower": {
+    "message": "Mai lent"
+  },
+  "actionFaster": {
+    "message": "Mai rapid"
+  },
+  "actionRewind": {
+    "message": "Înapoi"
+  },
+  "actionAdvance": {
+    "message": "Înainte"
+  },
+  "actionReset": {
+    "message": "Resetare (1.0x)"
+  },
+  "actionFast": {
+    "message": "Viteză preferată"
+  },
+  "actionMuted": {
+    "message": "Fără sunet"
+  },
+  "actionSofter": {
+    "message": "Scade volumul"
+  },
+  "actionLouder": {
+    "message": "Crește volumul"
+  },
+  "actionPause": {
+    "message": "Pauză / Redare"
+  },
+  "actionMark": {
+    "message": "Setează marcaj"
+  },
+  "actionJump": {
+    "message": "Sari la marcaj"
+  },
+  "actionDisplay": {
+    "message": "Afișează / Ascunde panoul"
+  },
+  "placeholderPressKey": {
+    "message": "apasă o tastă"
+  },
+  "placeholderValue": {
+    "message": "valoare (0.10)"
+  },
+  "placeholderSiteRule": {
+    "message": "youtube.com sau /regex/"
+  },
+  "placeholderGlobal": {
+    "message": "(global)"
+  },
+  "errInvalidRegex": {
+    "message": "Eroare: Regex invalid pentru regula de site: \"$1\". Nu s-a salvat."
+  },
+  "errSpeedRange": {
+    "message": "Eroare: Viteza pentru \"$1\" trebuie să fie între $2 și $3."
+  },
+  "errCssSyntax": {
+    "message": "Eroare: CSS are erori de sintaxă. Corectează-le înainte de salvare."
+  },
+  "errCssLimit": {
+    "message": "Eroare: CSS depășește limita de 8KB ($1KB). Redu dimensiunea."
+  },
+  "errSaveFailed": {
+    "message": "Eroare: salvarea setărilor a eșuat"
+  },
+  "errSaveException": {
+    "message": "Eroare la salvare: $1"
+  },
+  "errLoadOptions": {
+    "message": "Eroare la încărcarea setărilor: $1"
+  },
+  "statusRestoringDefaults": {
+    "message": "Se restaurează valorile..."
+  },
+  "statusDefaultsRestored": {
+    "message": "Setările implicite au fost restaurate"
+  },
+  "errRestoreDefaults": {
+    "message": "Eroare restaurare: $1"
+  },
+  "statusExported": {
+    "message": "Setări exportate"
+  },
+  "errExport": {
+    "message": "Eroare export: $1"
+  },
+  "statusImported": {
+    "message": "Setări importate cu succes"
+  },
+  "errImport": {
+    "message": "Import eșuat: $1"
+  },
+  "errInvalidJson": {
+    "message": "Fișierul nu este un JSON valid"
+  },
+  "errInvalidSettingsFile": {
+    "message": "Fișierul nu pare să fie o configurație BoBo Speed"
+  },
+  "errImportWrite": {
+    "message": "Nu s-au putut salva setările importate"
+  },
+  "actionTemporarySpeed": {
+    "message": "Ține apăsat pt. viteză temp."
+  },
+  "actionPip": {
+    "message": "Picture-in-Picture"
+  },
+  "actionCinema": {
+    "message": "Mod Cinema"
+  },
+  "actionLoop": {
+    "message": "Buclă A-B"
+  },
+  "btnPipText": {
+    "message": "PiP"
+  },
+  "btnPipTitle": {
+    "message": "Comută Picture-in-Picture"
+  },
+  "btnCinemaText": {
+    "message": "Cinema"
+  },
+  "btnCinemaTitle": {
+    "message": "Comută întunecarea Cinema"
+  },
+  "btnLoopATitle": {
+    "message": "Setează începutul buclei (A)"
+  },
+  "btnLoopBTitle": {
+    "message": "Setează sfârșitul buclei (B)"
+  },
+  "btnLoopClearTitle": {
+    "message": "Șterge bucla A-B"
+  },
+  "audioBoostTitle": {
+    "message": "Amplificator Audio"
+  },
+  "audioCompressorText": {
+    "message": "Noapte"
+  },
+  "audioCompressorTitle": {
+    "message": "Mod noapte: echilibrează sunetele tari și slabe"
+  },
+  "audioMonoText": {
+    "message": "Mono"
+  },
+  "audioMonoTitle": {
+    "message": "Combină stereo în mono"
+  },
+  "audioResetTitle": {
+    "message": "Resetează audio"
+  },
+  "toastPip": {
+    "message": "Picture-in-Picture comutat"
+  },
+  "toastCinema": {
+    "message": "Mod Cinema comutat"
+  },
+  "toastLoopA": {
+    "message": "Punctul A setat"
+  },
+  "toastLoopB": {
+    "message": "Punctul B setat — în buclă"
+  },
+  "toastLoopClear": {
+    "message": "Bucla A-B ștearsă"
+  },
+  "toastAudioReset": {
+    "message": "Audio resetat"
+  },
+  "openSidePanelTitle": {
+    "message": "Deschide în panoul lateral"
+  },
+  "matrixTitle": {
+    "message": "Mai multe instrumente gratuite BoBo"
+  },
+  "matrixDesc": {
+    "message": "Extensii open source fără reclame de la același dezvoltator."
+  },
+  "matrixXinsName": {
+    "message": "XinsSaver"
+  },
+  "matrixXinsDesc": {
+    "message": "Descarcă video și poze HD de pe X, Instagram și Threads cu 1 clic."
+  },
+  "matrixDlName": {
+    "message": "BoBo Downloader"
+  },
+  "matrixDlDesc": {
+    "message": "Descarcă în lot media originală de pe Patreon, Fanbox și Fantia."
+  },
+  "matrixGetBtn": {
+    "message": "Obține ↗"
+  }
+}

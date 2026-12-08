@@ -1,0 +1,413 @@
+{
+  "extName": {
+    "message": "เร่งความเร็ววิดีโอ 16x/เพิ่มเสียง 300%/วนซ้ำ AB - BoBo",
+    "description": "Extension display name"
+  },
+  "shortName": {
+    "message": "BoBo Speed",
+    "description": "Extension short name"
+  },
+  "extDesc": {
+    "message": "ควบคุมความเร็ววิดีโอ HTML5 0.1x–16x ด้วยคีย์ลัด เพิ่มเสียง 300% โหมดกลางคืน วนซ้ำ A-B และ PiP",
+    "description": "Extension description"
+  },
+  "popupTitle": {
+    "message": "BoBo Speed"
+  },
+  "statusReady": {
+    "message": "พร้อมใช้งาน"
+  },
+  "statusUnconnected": {
+    "message": "ไม่ได้เชื่อมต่อ"
+  },
+  "statusSystemPage": {
+    "message": "หน้าระบบ"
+  },
+  "statusPlaying": {
+    "message": "กำลังเล่น"
+  },
+  "statusPageReady": {
+    "message": "หน้าเว็บพร้อม"
+  },
+  "toggleExtTitle": {
+    "message": "เปิด / ปิดส่วนขยาย"
+  },
+  "extEnabledTitle": {
+    "message": "เปิดใช้งานอยู่ (คลิกเพื่อปิด)"
+  },
+  "extDisabledTitle": {
+    "message": "ปิดใช้งานอยู่ (คลิกเพื่อเปิด)"
+  },
+  "openOptionsTitle": {
+    "message": "ตั้งค่า"
+  },
+  "speedLabel": {
+    "message": "ความเร็วในการเล่น"
+  },
+  "decreaseSpeedTitle": {
+    "message": "ลดความเร็ว 0.1×"
+  },
+  "increaseSpeedTitle": {
+    "message": "เพิ่มความเร็ว 0.1×"
+  },
+  "resetSpeedTitle": {
+    "message": "รีเซ็ตเป็น 1.0× ปกติ"
+  },
+  "resetSpeedText": {
+    "message": "1.00× ปกติ"
+  },
+  "quickPresetsTitle": {
+    "message": "ความเร็วที่ใช้บ่อย"
+  },
+  "rewind10sTitle": {
+    "message": "ย้อนกลับ 10 วินาที"
+  },
+  "forward10sTitle": {
+    "message": "ข้ามไปข้างหน้า 10 วินาที"
+  },
+  "toggleHudTitle": {
+    "message": "แสดง / ซ่อนแถบควบคุมลอย"
+  },
+  "toggleHudText": {
+    "message": "แถบลอย"
+  },
+  "toastSpeed": {
+    "message": "ความเร็ว: $1×"
+  },
+  "toastReset": {
+    "message": "รีเซ็ตเป็น 1.00× แล้ว"
+  },
+  "toastSwitched": {
+    "message": "เปลี่ยนเป็น $1× แล้ว"
+  },
+  "toastRewind10": {
+    "message": "ย้อนกลับ 10 วิ ⏪"
+  },
+  "toastForward10": {
+    "message": "ไปข้างหน้า 10 วิ ⏩"
+  },
+  "toastToggleHud": {
+    "message": "สลับแถบควบคุมลอยแล้ว"
+  },
+  "toastExtActivated": {
+    "message": "เปิดใช้งานส่วนขยายแล้ว"
+  },
+  "toastExtDisabled": {
+    "message": "ปิดใช้งานส่วนขยายแล้ว (รีเฟรชหน้า)"
+  },
+  "reviewTitle": {
+    "message": "⚡ ชอบ BoBo Speed ไหม?"
+  },
+  "reviewDesc": {
+    "message": "ไม่มีโฆษณา & โอเพนซอร์ส รีวิว 5 ดาวคือกำลังใจที่ดีที่สุด!"
+  },
+  "reviewDescSaved": {
+    "message": "ช่วยประหยัดเวลาไปแล้ว $MIN$ นาที ฟรีไม่มีโฆษณา ให้ 5 ดาวเป็นกำลังใจหน่อยนะ!",
+    "placeholders": {
+      "min": {
+        "content": "$1"
+      }
+    }
+  },
+  "reviewDescSavedHours": {
+    "message": "ช่วยประหยัดเวลาไปแล้ว $HOURS$ ชั่วโมง ฟรีไม่มีโฆษณา ให้ 5 ดาวเป็นกำลังใจหน่อยนะ!",
+    "placeholders": {
+      "hours": {
+        "content": "$1"
+      }
+    }
+  },
+  "reviewDescSavedDays": {
+    "message": "ช่วยประหยัดเวลาไปแล้ว $DAYS$ วัน ฟรีไม่มีโฆษณา ให้ 5 ดาวเป็นกำลังใจหน่อยนะ!",
+    "placeholders": {
+      "days": {
+        "content": "$1"
+      }
+    }
+  },
+  "reviewDismissTitle": {
+    "message": "ไม่ต้องแสดงอีก"
+  },
+  "reviewRateBtn": {
+    "message": "⭐ ให้ 5 ดาว"
+  },
+  "reviewRateBtnTwoStep": {
+    "message": "👍 ใช้งานดีมาก!"
+  },
+  "reviewIssueBtn": {
+    "message": "💬 พบปัญหา"
+  },
+  "reviewLaterBtn": {
+    "message": "ไว้ทีหลัง"
+  },
+  "reviewOptionsBtn": {
+    "message": "ตั้งค่า / ข้อเสนอแนะ"
+  },
+  "reviewCloseBtn": {
+    "message": "ปิด"
+  },
+  "reviewIssueDesc": {
+    "message": "ขออภัยในความไม่สะดวก ส่งอีเมลมาที่ support@tihub.com หรือคัดลอกบันทึกการวินิจฉัยในหน้าตั้งค่า"
+  },
+  "optionsPageTitle": {
+    "message": "BoBo Speed - ตั้งค่า"
+  },
+  "brandTag": {
+    "message": "ตัวควบคุมความเร็ววิดีโอ"
+  },
+  "saveBtnTitle": {
+    "message": "บันทึกการเปลี่ยนแปลงทั้งหมด"
+  },
+  "saveBtnText": {
+    "message": "บันทึกการตั้งค่า"
+  },
+  "prefSectionTitle": {
+    "message": "การตั้งค่าทั่วไป"
+  },
+  "prefSectionDesc": {
+    "message": "ตั้งค่าการเล่นสื่อ การจำความเร็ว และคีย์ลัดแบบพิเศษ"
+  },
+  "rememberSpeedTitle": {
+    "message": "จำความเร็วในการเล่น"
+  },
+  "rememberSpeedDesc": {
+    "message": "ใช้ความเร็วล่าสุดกับวิดีโอที่เปิดใหม่โดยอัตโนมัติ"
+  },
+  "audioBooleanTitle": {
+    "message": "เปิดใช้กับไฟล์เสียง"
+  },
+  "audioBooleanDesc": {
+    "message": "เปิดควบคุมความเร็วสำหรับองค์ประกอบ HTML5 <audio>"
+  },
+  "startHiddenTitle": {
+    "message": "ซ่อนแถบควบคุมเป็นค่าเริ่มต้น"
+  },
+  "startHiddenDesc": {
+    "message": "ซ่อนแถบลอยเมื่อโหลดหน้า และแสดงเมื่อกดคีย์ลัดเท่านั้น"
+  },
+  "exclusiveKeysTitle": {
+    "message": "โหมดคีย์ลัดแบบพิเศษ"
+  },
+  "exclusiveKeysDesc": {
+    "message": "ป้องกันคีย์ลัดชนกับคีย์ลัดของเว็บไซต์"
+  },
+  "shortcutsSectionTitle": {
+    "message": "คีย์ลัด"
+  },
+  "shortcutsSectionDesc": {
+    "message": "คลิกในช่องแล้วกดปุ่มที่ต้องการ กด Backspace หรือ Esc เพื่อล้าง"
+  },
+  "addShortcutTitle": {
+    "message": "เพิ่มคีย์ลัดเอง"
+  },
+  "addShortcutText": {
+    "message": "เพิ่มคีย์ลัด"
+  },
+  "colAction": {
+    "message": "การทำงาน"
+  },
+  "colKey": {
+    "message": "คีย์ลัด"
+  },
+  "colVal": {
+    "message": "ขั้น / ค่า"
+  },
+  "colDel": {
+    "message": "ลบ"
+  },
+  "actionSlower": {
+    "message": "ช้าลง"
+  },
+  "actionFaster": {
+    "message": "เร็วขึ้น"
+  },
+  "actionRewind": {
+    "message": "ย้อนกลับ"
+  },
+  "actionAdvance": {
+    "message": "ไปข้างหน้า"
+  },
+  "actionReset": {
+    "message": "รีเซ็ต (1.0x)"
+  },
+  "actionFast": {
+    "message": "ความเร็วที่ชอบ"
+  },
+  "actionMuted": {
+    "message": "ปิดเสียง"
+  },
+  "actionSofter": {
+    "message": "ลดเสียง"
+  },
+  "actionLouder": {
+    "message": "เพิ่มเสียง"
+  },
+  "actionPause": {
+    "message": "หยุด / เล่น"
+  },
+  "actionMark": {
+    "message": "ตั้งจุดมาร์ก"
+  },
+  "actionJump": {
+    "message": "ข้ามไปยังจุดมาร์ก"
+  },
+  "actionDisplay": {
+    "message": "แสดง / ซ่อนแถบควบคุม"
+  },
+  "placeholderPressKey": {
+    "message": "กดปุ่ม"
+  },
+  "placeholderValue": {
+    "message": "ค่า (0.10)"
+  },
+  "placeholderSiteRule": {
+    "message": "youtube.com หรือ /regex/"
+  },
+  "placeholderGlobal": {
+    "message": "(ทั้งหมด)"
+  },
+  "errInvalidRegex": {
+    "message": "ข้อผิดพลาด: Regex กฎเว็บไซต์ไม่ถูกต้อง: \"$1\""
+  },
+  "errSpeedRange": {
+    "message": "ข้อผิดพลาด: ความเร็วสำหรับ \"$1\" ต้องอยู่ระหว่าง $2 ถึง $3"
+  },
+  "errCssSyntax": {
+    "message": "ข้อผิดพลาด: CSS มีข้อผิดพลาดทางไวยากรณ์"
+  },
+  "errCssLimit": {
+    "message": "ข้อผิดพลาด: CSS เกินขีดจำกัด 8KB ($1KB)"
+  },
+  "errSaveFailed": {
+    "message": "ข้อผิดพลาด: บันทึกการตั้งค่าไม่สำเร็จ"
+  },
+  "errSaveException": {
+    "message": "ข้อผิดพลาดในการบันทึก: $1"
+  },
+  "errLoadOptions": {
+    "message": "ข้อผิดพลาดในการโหลด: $1"
+  },
+  "statusRestoringDefaults": {
+    "message": "กำลังคืนค่าเริ่มต้น..."
+  },
+  "statusDefaultsRestored": {
+    "message": "คืนค่าเริ่มต้นแล้ว"
+  },
+  "errRestoreDefaults": {
+    "message": "คืนค่าเริ่มต้นไม่สำเร็จ: $1"
+  },
+  "statusExported": {
+    "message": "ส่งออกการตั้งค่าแล้ว"
+  },
+  "errExport": {
+    "message": "ส่งออกไม่สำเร็จ: $1"
+  },
+  "statusImported": {
+    "message": "นำเข้าการตั้งค่าสำเร็จ"
+  },
+  "errImport": {
+    "message": "นำเข้าไม่สำเร็จ: $1"
+  },
+  "errInvalidJson": {
+    "message": "ไฟล์ไม่ใช่ JSON ที่ถูกต้อง"
+  },
+  "errInvalidSettingsFile": {
+    "message": "ไฟล์ไม่ใช่การตั้งค่าของ BoBo Speed"
+  },
+  "errImportWrite": {
+    "message": "บันทึกการตั้งค่าที่นำเข้าไม่สำเร็จ"
+  },
+  "actionTemporarySpeed": {
+    "message": "กดค้างเพื่อเร่งชั่วคราว"
+  },
+  "actionPip": {
+    "message": "ภาพซ้อนภาพ (PiP)"
+  },
+  "actionCinema": {
+    "message": "โหมดโรงภาพยนตร์"
+  },
+  "actionLoop": {
+    "message": "วนซ้ำ A-B"
+  },
+  "btnPipText": {
+    "message": "PiP"
+  },
+  "btnPipTitle": {
+    "message": "สลับภาพซ้อนภาพ"
+  },
+  "btnCinemaText": {
+    "message": "โรงหนัง"
+  },
+  "btnCinemaTitle": {
+    "message": "สลับโหมดมืดโรงภาพยนตร์"
+  },
+  "btnLoopATitle": {
+    "message": "ตั้งจุดเริ่มต้นวนซ้ำ (A)"
+  },
+  "btnLoopBTitle": {
+    "message": "ตั้งจุดสิ้นสุดวนซ้ำ (B)"
+  },
+  "btnLoopClearTitle": {
+    "message": "ล้างการวนซ้ำ A-B"
+  },
+  "audioBoostTitle": {
+    "message": "ตัวขยายเสียง"
+  },
+  "audioCompressorText": {
+    "message": "กลางคืน"
+  },
+  "audioCompressorTitle": {
+    "message": "โหมดกลางคืน: ปรับสมดุลเสียงดังและเบา"
+  },
+  "audioMonoText": {
+    "message": "โมโน"
+  },
+  "audioMonoTitle": {
+    "message": "รวมสเตอริโอเป็นโมโน"
+  },
+  "audioResetTitle": {
+    "message": "รีเซ็ตเสียง"
+  },
+  "toastPip": {
+    "message": "สลับ PiP แล้ว"
+  },
+  "toastCinema": {
+    "message": "สลับโหมดโรงภาพยนตร์แล้ว"
+  },
+  "toastLoopA": {
+    "message": "ตั้งจุด A แล้ว"
+  },
+  "toastLoopB": {
+    "message": "ตั้งจุด B แล้ว — กำลังวนซ้ำ"
+  },
+  "toastLoopClear": {
+    "message": "ล้างการวนซ้ำ A-B แล้ว"
+  },
+  "toastAudioReset": {
+    "message": "รีเซ็ตเสียงแล้ว"
+  },
+  "openSidePanelTitle": {
+    "message": "เปิดในแผงด้านข้าง"
+  },
+  "matrixTitle": {
+    "message": "เครื่องมือฟรีเพิ่มเติมจาก BoBo"
+  },
+  "matrixDesc": {
+    "message": "ส่วนขยายโอเพนซอร์สไร้โฆษณาจากผู้พัฒนาเดียวกัน"
+  },
+  "matrixXinsName": {
+    "message": "XinsSaver"
+  },
+  "matrixXinsDesc": {
+    "message": "ดาวน์โหลดวิดีโอและภาพ HD จาก X, Instagram & Threads ใน 1 คลิก"
+  },
+  "matrixDlName": {
+    "message": "BoBo Downloader"
+  },
+  "matrixDlDesc": {
+    "message": "ดาวน์โหลดสื่อต้นฉบับจำนวนมากจาก Patreon, Fanbox & Fantia"
+  },
+  "matrixGetBtn": {
+    "message": "รับเลย ↗"
+  }
+}
