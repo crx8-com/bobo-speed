@@ -409,5 +409,20 @@
   },
   "matrixGetBtn": {
     "message": "入手 ↗"
+  },
+  "audioSkipText": {
+    "message": "無音スキップ"
+  },
+  "audioSkipTitle": {
+    "message": "無音区間を自動で早送りスキップ"
+  },
+  "speedLockText": {
+    "message": "速度ロック"
+  },
+  "speedLockTitle": {
+    "message": "サイトによる1xリセットを防止"
+  },
+  "savedTimeLabel": {
+    "message": "⏱ 累計節約時間: $1"
   }
 }

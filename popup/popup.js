@@ -74,12 +74,15 @@
     const audioGainVal = document.querySelector("#audio-gain-val");
     const audioCompBtn = document.querySelector("#btn-audio-comp");
     const audioMonoBtn = document.querySelector("#btn-audio-mono");
+    const audioSkipBtn = document.querySelector("#btn-audio-skip");
+    const speedLockBtn = document.querySelector("#btn-speed-lock");
+    const savedTimePill = document.querySelector("#saved-time-pill");
     const audioResetBtn = document.querySelector("#btn-audio-reset");
     let currentSpeed = 1;
     let slowerStep = 0.1;
     let fasterStep = 0.1;
     let toastTimer = null;
-    let audioFxState = { gain: 1, compressor: false, mono: false };
+    let audioFxState = { gain: 1, compressor: false, mono: false, skipSilence: false, speedLock: false };
     init();
     function init() {
       chrome.storage.sync.get(["enabled", "lastSpeed", "keyBindings"], (storage) => {
@@ -104,15 +107,38 @@
         }
         checkActiveTabMedia();
         loadTabEnhancements();
+        renderSavedTimePill();
         updateSpeedDisplay(currentSpeed);
       });
       bindEvents();
+    }
+    function renderSavedTimePill() {
+      if (!savedTimePill) return;
+      try {
+        chrome.storage.local.get({ boboSpeedStats: {} }, (res) => {
+          const totalMin = Math.floor((res?.boboSpeedStats?.savedSec || 0) / 60);
+          if (totalMin < 1) {
+            savedTimePill.style.display = "none";
+            return;
+          }
+          const h = Math.floor(totalMin / 60);
+          const m = totalMin % 60;
+          const formatted = h > 0 ? `${h}h ${m}m` : `${m}m`;
+          const tpl = t("savedTimeLabel");
+          savedTimePill.textContent = tpl && tpl !== "savedTimeLabel"
+            ? tpl.replace("$1", formatted)
+            : `⏱ Saved ${formatted} with BoBo Speed`;
+          savedTimePill.style.display = "block";
+        });
+      } catch {}
     }
     function updateAudioUI() {
       if (audioGainSlider) audioGainSlider.value = Math.round(audioFxState.gain * 100);
       if (audioGainVal) audioGainVal.textContent = `${Math.round(audioFxState.gain * 100)}%`;
       audioCompBtn?.classList.toggle("active", !!audioFxState.compressor);
       audioMonoBtn?.classList.toggle("active", !!audioFxState.mono);
+      audioSkipBtn?.classList.toggle("active", !!audioFxState.skipSilence);
+      speedLockBtn?.classList.toggle("active", !!audioFxState.speedLock);
     }
     function loadTabEnhancements() {
       chrome.tabs.query({ active: true, currentWindow: true }, (tabs) => {
@@ -411,8 +437,16 @@
         audioFxState.mono = !audioFxState.mono;
         pushAudioFx();
       });
+      audioSkipBtn?.addEventListener("click", () => {
+        audioFxState.skipSilence = !audioFxState.skipSilence;
+        pushAudioFx();
+      });
+      speedLockBtn?.addEventListener("click", () => {
+        audioFxState.speedLock = !audioFxState.speedLock;
+        pushAudioFx();
+      });
       audioResetBtn?.addEventListener("click", () => {
-        audioFxState = { gain: 1, compressor: false, mono: false };
+        audioFxState = { gain: 1, compressor: false, mono: false, skipSilence: false, speedLock: false };
         pushAudioFx();
         showToast(t("toastAudioReset"));
       });

@@ -409,5 +409,20 @@
   },
   "matrixGetBtn": {
     "message": "Ottieni ↗"
+  },
+  "audioSkipText": {
+    "message": "Skip Silence"
+  },
+  "audioSkipTitle": {
+    "message": "Automatically speed through silent pauses"
+  },
+  "speedLockText": {
+    "message": "Speed Lock"
+  },
+  "speedLockTitle": {
+    "message": "Prevent online courses from resetting speed to 1x"
+  },
+  "savedTimeLabel": {
+    "message": "⏱ Saved $1 so far"
   }
 }

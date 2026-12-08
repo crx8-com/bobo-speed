@@ -583,3 +583,22 @@ body {
 .toast-tip.hide {
   display: none;
 }
+
+/* 2x2 audio & smart toggles + Time Saved pill */
+.audio-toggles {
+  display: grid !important;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 6px;
+}
+.saved-time-pill {
+  margin-top: 8px;
+  padding: 6px 10px;
+  border-radius: 10px;
+  background: rgba(14, 165, 233, 0.08);
+  border: 1px solid rgba(14, 165, 233, 0.22);
+  color: #0369a1;
+  font-size: 11.5px;
+  font-weight: 600;
+  text-align: center;
+  letter-spacing: 0.01em;
+}

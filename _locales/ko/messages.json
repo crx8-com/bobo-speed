@@ -409,5 +409,20 @@
   },
   "matrixGetBtn": {
     "message": "설치 ↗"
+  },
+  "audioSkipText": {
+    "message": "무음 건너뛰기"
+  },
+  "audioSkipTitle": {
+    "message": "무음 구간을 자동으로 빠르게 건너뜀"
+  },
+  "speedLockText": {
+    "message": "배속 잠금"
+  },
+  "speedLockTitle": {
+    "message": "강의 사이트의 1x 자동 초기화 방지"
+  },
+  "savedTimeLabel": {
+    "message": "⏱ 총 절약 시간: $1"
   }
 }

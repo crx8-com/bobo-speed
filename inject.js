@@ -4308,16 +4308,25 @@ meet.google.com`.replace(regStrip2, ""),
     applyAudioFx(video, fx) {
       if (!video) return;
       const state = (window.VSC_enhancements = window.VSC_enhancements || {
-        audioFx: { gain: 1, compressor: false, mono: false },
+        audioFx: { gain: 1, compressor: false, mono: false, skipSilence: false, speedLock: false },
         cinemaActive: false,
         loop: { a: null, b: null }
       });
       const gainVal = Math.max(0, Math.min(3, Number(fx?.gain ?? 1)));
       const useComp = !!fx?.compressor;
       const useMono = !!fx?.mono;
-      state.audioFx = { gain: gainVal, compressor: useComp, mono: useMono };
-      const needsChain = Math.abs(gainVal - 1) > 0.01 || useComp || useMono;
-      if (!video._vscAudio && !needsChain) return;
+      const useSkip = !!fx?.skipSilence;
+      const useLock = !!fx?.speedLock;
+      state.audioFx = { gain: gainVal, compressor: useComp, mono: useMono, skipSilence: useSkip, speedLock: useLock };
+
+      // Anti-Reset Speed Lock (defends against LMS/course sites resetting playbackRate to 1.0)
+      this.applySpeedLock(video, useLock);
+
+      const needsChain = Math.abs(gainVal - 1) > 0.01 || useComp || useMono || useSkip;
+      if (!video._vscAudio && !needsChain) {
+        this.applySkipSilence(video, false);
+        return;
+      }
       try {
         if (!video._vscAudio) {
           const AudioCtx = window.AudioContext || window.webkitAudioContext;
@@ -4326,10 +4335,13 @@ meet.google.com`.replace(regStrip2, ""),
           const source = ctx.createMediaElementSource(video);
           const comp = ctx.createDynamicsCompressor();
           const gain = ctx.createGain();
+          const analyser = ctx.createAnalyser();
+          analyser.fftSize = 512;
           source.connect(comp);
+          source.connect(analyser);
           comp.connect(gain);
           gain.connect(ctx.destination);
-          video._vscAudio = { ctx, source, comp, gain };
+          video._vscAudio = { ctx, source, comp, gain, analyser };
         }
         const { ctx, comp, gain } = video._vscAudio;
         if (ctx.state === "suspended") ctx.resume().catch(() => {});
@@ -4346,8 +4358,106 @@ meet.google.com`.replace(regStrip2, ""),
         }
         gain.channelCountMode = "explicit";
         gain.channelCount = useMono ? 1 : 2;
+        this.applySkipSilence(video, useSkip);
       } catch (err) {
         window.VSC.logger?.debug?.("AudioFx init failed:", err);
+      }
+    }
+    /**
+     * 静音自动跳过 (Skip Silence via Web Audio AnalyserNode)
+     */
+    applySkipSilence(video, enabled) {
+      if (!video) return;
+      if (!enabled) {
+        if (video._vscSkipTimer) {
+          clearInterval(video._vscSkipTimer);
+          video._vscSkipTimer = null;
+        }
+        if (video._vscSkipping && typeof video._vscSkipBaseRate === "number") {
+          video._vscSkipping = false;
+          try { video.playbackRate = video._vscSkipBaseRate; } catch {}
+        }
+        return;
+      }
+      if (!video._vscAudio?.analyser) return;
+      if (video._vscSkipTimer) return;
+      const analyser = video._vscAudio.analyser;
+      const buf = new Uint8Array(analyser.fftSize);
+      let silentMs = 0;
+      const INTERVAL = 80;
+      const SILENCE_RMS = 0.015;
+      const TRIGGER_MS = 320;
+      video._vscSkipTimer = setInterval(() => {
+        if (!video.isConnected) {
+          this.applySkipSilence(video, false);
+          return;
+        }
+        if (video.paused || video.ended) {
+          silentMs = 0;
+          return;
+        }
+        analyser.getByteTimeDomainData(buf);
+        let sum = 0;
+        for (let i = 0; i < buf.length; i++) {
+          const norm = (buf[i] - 128) / 128;
+          sum += norm * norm;
+        }
+        const rms = Math.sqrt(sum / buf.length);
+        if (rms < SILENCE_RMS) {
+          silentMs += INTERVAL;
+          if (!video._vscSkipping && silentMs >= TRIGGER_MS) {
+            const base = Number(video.playbackRate) || 1;
+            video._vscSkipBaseRate = base;
+            video._vscSkipping = true;
+            const fast = Math.min(4.0, Math.max(base * 1.8, 3.0));
+            try { video.playbackRate = Number(fast.toFixed(2)); } catch {}
+          }
+        } else {
+          silentMs = 0;
+          if (video._vscSkipping) {
+            video._vscSkipping = false;
+            const restore = typeof video._vscLockedRate === "number"
+              ? video._vscLockedRate
+              : (video._vscSkipBaseRate || 1);
+            try { video.playbackRate = restore; } catch {}
+          }
+        }
+      }, INTERVAL);
+    }
+    /**
+     * 强力防重置锁速 (Anti-Reset Speed Lock for LMS/Online Courses)
+     */
+    applySpeedLock(video, enabled) {
+      if (!video) return;
+      if (!enabled) {
+        if (video._vscLockHandler) {
+          video.removeEventListener("ratechange", video._vscLockHandler, true);
+          video._vscLockHandler = null;
+        }
+        if (video._vscLockTimer) {
+          clearInterval(video._vscLockTimer);
+          video._vscLockTimer = null;
+        }
+        video._vscLockedRate = null;
+        return;
+      }
+      video._vscLockedRate = video._vscSkipBaseRate || Number(video.playbackRate) || 1;
+      const enforce = () => {
+        if (!video.isConnected) {
+          this.applySpeedLock(video, false);
+          return;
+        }
+        if (video._vscSkipping || video.paused || typeof video._vscLockedRate !== "number") return;
+        if (Math.abs(video.playbackRate - video._vscLockedRate) > 0.01) {
+          try { video.playbackRate = video._vscLockedRate; } catch {}
+        }
+      };
+      if (!video._vscLockHandler) {
+        video._vscLockHandler = enforce;
+        video.addEventListener("ratechange", enforce, true);
+      }
+      if (!video._vscLockTimer) {
+        video._vscLockTimer = setInterval(enforce, 500);
       }
     }
     /**

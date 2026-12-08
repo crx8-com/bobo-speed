@@ -409,5 +409,20 @@
   },
   "matrixGetBtn": {
     "message": "获取 ↗"
+  },
+  "audioSkipText": {
+    "message": "跳过静音"
+  },
+  "audioSkipTitle": {
+    "message": "自动加速跳过视频中的停顿与静音空白"
+  },
+  "speedLockText": {
+    "message": "防重置锁速"
+  },
+  "speedLockTitle": {
+    "message": "强力锁定当前倍速，防止网课平台自动重置回 1x"
+  },
+  "savedTimeLabel": {
+    "message": "⏱ 已累计为你省下 $1"
   }
 }
