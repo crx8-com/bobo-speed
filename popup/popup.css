@@ -602,3 +602,44 @@ body {
   text-align: center;
   letter-spacing: 0.01em;
 }
+
+.whats-new-banner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  margin-bottom: 10px;
+  padding: 7px 10px;
+  border-radius: 10px;
+  background: linear-gradient(135deg, rgba(14,165,233,0.12), rgba(56,189,248,0.08));
+  border: 1px solid rgba(14,165,233,0.28);
+  font-size: 11px;
+  color: #0369a1;
+}
+.whats-new-text {
+  font-weight: 600;
+  line-height: 1.35;
+}
+.whats-new-actions {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  flex-shrink: 0;
+}
+.whats-new-actions a {
+  color: #0284c7;
+  font-weight: 700;
+  text-decoration: none;
+  white-space: nowrap;
+}
+.whats-new-actions a:hover { text-decoration: underline; }
+.whats-new-actions button {
+  background: transparent;
+  border: none;
+  color: #64748b;
+  font-size: 14px;
+  line-height: 1;
+  cursor: pointer;
+  padding: 0 2px;
+}
+.whats-new-actions button:hover { color: #0f172a; }

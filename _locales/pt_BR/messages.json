@@ -424,5 +424,11 @@
   },
   "savedTimeLabel": {
     "message": "⏱ Saved $1 so far"
+  },
+  "whatsNewText": {
+    "message": "✨ New: Skip Silence · Speed Lock · Time Saved"
+  },
+  "whatsNewLink": {
+    "message": "What's new ↗"
   }
 }

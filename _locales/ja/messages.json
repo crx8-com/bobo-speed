@@ -424,5 +424,11 @@
   },
   "savedTimeLabel": {
     "message": "⏱ 累計節約時間: $1"
+  },
+  "whatsNewText": {
+    "message": "✨ 新機能：無音スキップ・速度ロック・節約時間"
+  },
+  "whatsNewLink": {
+    "message": "更新履歴 ↗"
   }
 }

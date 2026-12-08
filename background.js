@@ -415,8 +415,14 @@
     } catch {
     }
   });
-  chrome.runtime.onInstalled.addListener(async () => {
+  chrome.runtime.onInstalled.addListener(async (details) => {
     console.log("Video Speed Controller installed/updated");
+    if (details?.reason === "update") {
+      try {
+        const ver = chrome.runtime.getManifest()?.version || "";
+        if (ver) await chrome.storage.local.set({ boboWhatsNewVersion: ver });
+      } catch {}
+    }
     await migrateConfig();
     await migrateKeyBindingsV2();
     await initializeIcon();

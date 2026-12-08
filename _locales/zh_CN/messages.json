@@ -424,5 +424,11 @@
   },
   "savedTimeLabel": {
     "message": "⏱ 已累计为你省下 $1"
+  },
+  "whatsNewText": {
+    "message": "✨ 新功能：跳过静音 · 防重置锁速 · 累计省时"
+  },
+  "whatsNewLink": {
+    "message": "更新日志 ↗"
   }
 }

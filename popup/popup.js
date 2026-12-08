@@ -108,9 +108,29 @@
         checkActiveTabMedia();
         loadTabEnhancements();
         renderSavedTimePill();
+        renderWhatsNewBanner();
         updateSpeedDisplay(currentSpeed);
       });
       bindEvents();
+    }
+    function renderWhatsNewBanner() {
+      const banner = document.querySelector("#whats-new-banner");
+      const closeBtn = document.querySelector("#whats-new-close");
+      const linkEl = document.querySelector("#whats-new-link");
+      if (!banner) return;
+      try {
+        chrome.storage.local.get(["boboWhatsNewVersion", "boboWhatsNewDismissed"], (res) => {
+          const ver = res?.boboWhatsNewVersion;
+          if (!ver || res?.boboWhatsNewDismissed === ver) return;
+          banner.style.display = "flex";
+          const dismiss = () => {
+            banner.style.display = "none";
+            chrome.storage.local.set({ boboWhatsNewDismissed: ver });
+          };
+          closeBtn?.addEventListener("click", dismiss, { once: true });
+          linkEl?.addEventListener("click", dismiss, { once: true });
+        });
+      } catch {}
     }
     function renderSavedTimePill() {
       if (!savedTimePill) return;

@@ -424,5 +424,11 @@
   },
   "savedTimeLabel": {
     "message": "⏱ 총 절약 시간: $1"
+  },
+  "whatsNewText": {
+    "message": "✨ 새 기능: 무음 건너뛰기 · 배속 잠금 · 절약 시간"
+  },
+  "whatsNewLink": {
+    "message": "업데이트 ↗"
   }
 }
