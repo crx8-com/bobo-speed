@@ -13,7 +13,7 @@
 
 **[CRX8 (https://crx8.com)](https://crx8.com)** Official Open Source Project • Modern Manifest V3 HTML5 Video Speed Controller & Audio Enhancer for Edge, Chrome, and Chromium-based browsers.
 
-[🌐 Official Site & Guides (TIHUB)](https://tihub.com/speed) • [🧩 CRX8 Hub](https://crx8.com) • [⚡ Install from Edge Add-ons](https://microsoftedge.microsoft.com/addons/detail/kaephlignbhbmcpgnpnbodnbphehamlh) • [🚀 Install from Chrome Web Store](https://chromewebstore.google.com/detail/hefjfbkjdcnnfabcjinadgemanbkamaa)
+[🌐 Official Site & Guides](https://speed.tihub.com/) • [⏱️ Speed Calculator](https://speed.tihub.com/calculator) • [🧩 CRX8 Hub](https://crx8.com) • [⚡ Install from Edge Add-ons](https://microsoftedge.microsoft.com/addons/detail/kaephlignbhbmcpgnpnbodnbphehamlh) • [🚀 Install from Chrome Web Store](https://chromewebstore.google.com/detail/hefjfbkjdcnnfabcjinadgemanbkamaa)
 
 <br />
 
