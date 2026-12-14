@@ -171,7 +171,11 @@
           docEl.dispatchEvent(new CustomEvent("VSC_STORAGE_CHANGED", { detail: relayChanges }));
         }
       });
-      chrome.runtime.onMessage.addListener((request) => {
+      chrome.runtime.onMessage.addListener((request, _sender, sendResponse) => {
+        if (request?.type === "VSC_GET_HOST") {
+          sendResponse({ host: location.hostname || "" });
+          return false;
+        }
         if (bridgeActive) {
           docEl.dispatchEvent(new CustomEvent("VSC_MESSAGE", { detail: request }));
         }

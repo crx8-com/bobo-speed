@@ -189,6 +189,21 @@
     <!-- 累计省时正反馈胶囊 -->
     <div id="saved-time-pill" class="saved-time-pill" style="display:none;"></div>
 
+    <!-- 场景化矩阵推荐卡片 (按当前标签页域名智能匹配，关闭后 7 天不再提示) -->
+    <aside id="domain-promo-card" class="domain-promo-card" style="display:none;" aria-label="Recommended tool">
+      <a id="domain-promo-link" class="domain-promo-link" href="https://tihub.com/tools" target="_blank" rel="noopener noreferrer">
+        <div class="domain-promo-meta">
+          <div class="domain-promo-title-row">
+            <span id="domain-promo-badge" class="domain-promo-badge">推荐</span>
+            <span id="domain-promo-title" class="domain-promo-title">波波效率工具矩阵</span>
+          </div>
+          <div id="domain-promo-desc" class="domain-promo-desc">探索更多免费浏览器效率插件</div>
+        </div>
+        <span id="domain-promo-cta" class="domain-promo-cta">查看 ↗</span>
+      </a>
+      <button id="domain-promo-close" class="domain-promo-close" type="button" title="7 天内不再提示" aria-label="Close recommendation">×</button>
+    </aside>
+
     <!-- 底部状态反馈 Toast -->
     <div id="status" class="toast-tip hide"></div>
   </div>

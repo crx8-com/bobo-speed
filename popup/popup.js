@@ -109,9 +109,117 @@
         loadTabEnhancements();
         renderSavedTimePill();
         renderWhatsNewBanner();
+        renderDomainPromoCard();
         updateSpeedDisplay(currentSpeed);
       });
       bindEvents();
+    }
+    function renderDomainPromoCard() {
+      const card = document.querySelector("#domain-promo-card");
+      const linkEl = document.querySelector("#domain-promo-link");
+      const badgeEl = document.querySelector("#domain-promo-badge");
+      const titleEl = document.querySelector("#domain-promo-title");
+      const descEl = document.querySelector("#domain-promo-desc");
+      const ctaEl = document.querySelector("#domain-promo-cta");
+      const closeBtn = document.querySelector("#domain-promo-close");
+      if (!card || !linkEl) return;
+
+      const DISMISS_KEY = "bobo_speed_domain_promo_dismissed_until";
+      const DISMISS_MS = 7 * 24 * 60 * 60 * 1000;
+      const isZh = !FORCE_EN && /^zh\b/i.test(chrome.i18n?.getUILanguage?.() || navigator.language || "");
+
+      const pickPromo = (hostname) => {
+        const host = String(hostname || "").toLowerCase();
+        if (host === "bilibili.com" || host.endsWith(".bilibili.com")) {
+          return {
+            url: "https://tihub.com/bilibili",
+            badge: isZh ? "B站" : "Bilibili",
+            title: isZh ? "波波 B站下载助手" : "BoBo Bilibili Downloader",
+            desc: isZh ? "一键无损下载 B 站视频与字幕" : "Lossless Bilibili video & subtitle downloader",
+            cta: isZh ? "获取 ↗" : "Get ↗"
+          };
+        }
+        if (host === "youtube.com" || host.endsWith(".youtube.com") || host === "youtu.be") {
+          return {
+            url: "https://crx8.com/cleantube",
+            badge: "YouTube",
+            title: "CleanTube & YouTube Comment Exporter",
+            desc: isZh ? "YouTube 沉浸专注模式 & 评论一键导出" : "Distraction-free YouTube & comment export",
+            cta: isZh ? "了解 ↗" : "Try ↗"
+          };
+        }
+        if (host === "xiaohongshu.com" || host.endsWith(".xiaohongshu.com")) {
+          return {
+            url: "https://tihub.com/xhs-download",
+            badge: isZh ? "小红书" : "RedNote",
+            title: isZh ? "波波小红书下载助手" : "RedNote (XHS) Downloader",
+            desc: isZh ? "无水印原图、实况图与高清视频一键保存" : "Watermark-free HD photos, Live Photos & videos",
+            cta: isZh ? "获取 ↗" : "Get ↗"
+          };
+        }
+        if (host === "douyin.com" || host.endsWith(".douyin.com")) {
+          return {
+            url: "https://tihub.com/dy",
+            badge: isZh ? "抖音" : "Douyin",
+            title: isZh ? "波波抖音运营助手" : "BoBo Douyin Assistant",
+            desc: isZh ? "抖音批量互动、养号与运营效率神器" : "Douyin workflow & engagement helper",
+            cta: isZh ? "了解 ↗" : "Try ↗"
+          };
+        }
+        return {
+          url: "https://tihub.com/tools",
+          badge: isZh ? "推荐" : "Tools",
+          title: isZh ? "波波效率工具矩阵" : "BoBo Productivity Suite",
+          desc: isZh ? "探索更多免费浏览器效率插件与在线工具" : "More free browser extensions & web tools",
+          cta: isZh ? "查看 ↗" : "Explore ↗"
+        };
+      };
+
+      const renderForHost = (host) => {
+        const promo = pickPromo(host);
+        linkEl.href = promo.url;
+        if (badgeEl) badgeEl.textContent = promo.badge;
+        if (titleEl) titleEl.textContent = promo.title;
+        if (descEl) descEl.textContent = promo.desc;
+        if (ctaEl) ctaEl.textContent = promo.cta;
+        if (closeBtn) closeBtn.title = isZh ? "7 天内不再提示" : "Hide for 7 days";
+        card.style.display = "flex";
+      };
+
+      try {
+        chrome.storage.local.get(DISMISS_KEY, (res) => {
+          const until = Number(res?.[DISMISS_KEY] || 0);
+          if (until && Date.now() < until) return;
+
+          closeBtn?.addEventListener("click", () => {
+            card.style.display = "none";
+            chrome.storage.local.set({ [DISMISS_KEY]: Date.now() + DISMISS_MS });
+          }, { once: true });
+
+          chrome.tabs.query({ active: true, currentWindow: true }, (tabs) => {
+            const tab = tabs?.[0];
+            if (tab?.url) {
+              try {
+                renderForHost(new URL(tab.url).hostname);
+                return;
+              } catch {}
+            }
+            if (tab?.id) {
+              try {
+                chrome.tabs.sendMessage(tab.id, { type: "VSC_GET_HOST" }, (resp) => {
+                  if (chrome.runtime.lastError || !resp?.host) {
+                    renderForHost("");
+                  } else {
+                    renderForHost(resp.host);
+                  }
+                });
+                return;
+              } catch {}
+            }
+            renderForHost("");
+          });
+        });
+      } catch {}
     }
     function renderWhatsNewBanner() {
       const banner = document.querySelector("#whats-new-banner");
