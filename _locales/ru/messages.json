@@ -1,0 +1,392 @@
+{
+  "extName": {
+    "message": "Скорость видео 16x/Звук/Петля AB - BoBo",
+    "description": "Отображаемое имя расширения"
+  },
+  "shortName": {
+    "message": "BoBo Speed",
+    "description": "Короткое имя расширения"
+  },
+  "extDesc": {
+    "message": "Управляйте скоростью HTML5-видео от 0.1x до 16x: удержание ускорения, усиление звука до 300%, ночной режим, петля A-B и PiP.",
+    "description": "Описание расширения"
+  },
+  "popupTitle": {
+    "message": "BoBo Speed"
+  },
+  "statusReady": {
+    "message": "Готово"
+  },
+  "statusUnconnected": {
+    "message": "Не подключено"
+  },
+  "statusSystemPage": {
+    "message": "Системная страница"
+  },
+  "statusPlaying": {
+    "message": "Воспроизведение"
+  },
+  "statusPageReady": {
+    "message": "Страница готова"
+  },
+  "toggleExtTitle": {
+    "message": "Включить / Отключить расширение"
+  },
+  "extEnabledTitle": {
+    "message": "Включено (нажмите для отключения)"
+  },
+  "extDisabledTitle": {
+    "message": "Отключено (нажмите для включения)"
+  },
+  "openOptionsTitle": {
+    "message": "Настройки"
+  },
+  "speedLabel": {
+    "message": "СКОРОСТЬ"
+  },
+  "decreaseSpeedTitle": {
+    "message": "Замедлить на 0.1×"
+  },
+  "increaseSpeedTitle": {
+    "message": "Ускорить на 0.1×"
+  },
+  "resetSpeedTitle": {
+    "message": "Сбросить до 1.0×"
+  },
+  "resetSpeedText": {
+    "message": "1.00× Обычная"
+  },
+  "quickPresetsTitle": {
+    "message": "Быстрый выбор"
+  },
+  "rewind10sTitle": {
+    "message": "Назад на 10 сек"
+  },
+  "forward10sTitle": {
+    "message": "Вперёд на 10 сек"
+  },
+  "toggleHudTitle": {
+    "message": "Показать / Скрыть панель"
+  },
+  "toggleHudText": {
+    "message": "Панель"
+  },
+  "toastSpeed": {
+    "message": "Скорость: $1×"
+  },
+  "toastReset": {
+    "message": "Сброшено до 1.00×"
+  },
+  "toastSwitched": {
+    "message": "Переключено на $1×"
+  },
+  "toastRewind10": {
+    "message": "Назад на 10с ⏪"
+  },
+  "toastForward10": {
+    "message": "Вперёд на 10с ⏩"
+  },
+  "toastToggleHud": {
+    "message": "Панель переключена"
+  },
+  "toastExtActivated": {
+    "message": "Расширение включено"
+  },
+  "toastExtDisabled": {
+    "message": "Отключено (обновите страницу)"
+  },
+  "reviewTitle": {
+    "message": "⚡ Нравится BoBo Speed?"
+  },
+  "reviewDesc": {
+    "message": "Без рекламы и бесплатно. Оценка 5 звёзд — лучшая поддержка!"
+  },
+  "reviewDescSaved": {
+    "message": "Уже сэкономлено $MIN$ мин. Без рекламы и с открытым кодом. Отзыв на 5 звёзд — лучшая поддержка!",
+    "placeholders": {
+      "min": {
+        "content": "$1"
+      }
+    }
+  },
+  "reviewDescSavedHours": {
+    "message": "Уже сэкономлено $HOURS$ ч. Без рекламы и с открытым кодом. Отзыв на 5 звёзд — лучшая поддержка!",
+    "placeholders": {
+      "hours": {
+        "content": "$1"
+      }
+    }
+  },
+  "reviewDescSavedDays": {
+    "message": "Уже сэкономлено $DAYS$ дн. Без рекламы и с открытым кодом. Отзыв на 5 звёзд — лучшая поддержка!",
+    "placeholders": {
+      "days": {
+        "content": "$1"
+      }
+    }
+  },
+  "reviewDismissTitle": {
+    "message": "Больше не показывать"
+  },
+  "reviewRateBtn": {
+    "message": "⭐ Оценить на 5★"
+  },
+  "reviewRateBtnTwoStep": {
+    "message": "👍 Отлично!"
+  },
+  "reviewIssueBtn": {
+    "message": "💬 Проблема"
+  },
+  "reviewLaterBtn": {
+    "message": "Позже"
+  },
+  "reviewOptionsBtn": {
+    "message": "Настройки / Отзыв"
+  },
+  "reviewCloseBtn": {
+    "message": "Закрыть"
+  },
+  "reviewIssueDesc": {
+    "message": "Извините за неудобства. Напишите на support@tihub.com."
+  },
+  "optionsPageTitle": {
+    "message": "BoBo Speed - Настройки"
+  },
+  "brandTag": {
+    "message": "Контроллер скорости видео"
+  },
+  "saveBtnTitle": {
+    "message": "Сохранить все изменения"
+  },
+  "saveBtnText": {
+    "message": "Сохранить"
+  },
+  "prefSectionTitle": {
+    "message": "Основные настройки"
+  },
+  "prefSectionDesc": {
+    "message": "Настройка воспроизведения, памяти скорости и клавиш"
+  },
+  "rememberSpeedTitle": {
+    "message": "Запоминать скорость воспроизведения"
+  },
+  "rememberSpeedDesc": {
+    "message": "Автоматически применять последнюю скорость к новым видео."
+  },
+  "audioBooleanTitle": {
+    "message": "Поддержка аудио"
+  },
+  "audioBooleanDesc": {
+    "message": "Включить контроллер скорости для элементов <audio>."
+  },
+  "startHiddenTitle": {
+    "message": "Скрывать панель по умолчанию"
+  },
+  "startHiddenDesc": {
+    "message": "Скрывать при загрузке и показывать только по горячей клавише."
+  },
+  "exclusiveKeysTitle": {
+    "message": "Эксклюзивный режим клавиш"
+  },
+  "exclusiveKeysDesc": {
+    "message": "Перехватывать нажатия во избежание конфликтов с сайтом."
+  },
+  "shortcutsSectionTitle": {
+    "message": "Горячие клавиши"
+  },
+  "shortcutsSectionDesc": {
+    "message": "Нажмите на поле и выберите клавишу; Backspace или Esc для очистки."
+  },
+  "addShortcutTitle": {
+    "message": "Добавить горячую клавишу"
+  },
+  "addShortcutText": {
+    "message": "Добавить"
+  },
+  "colAction": {
+    "message": "Действие"
+  },
+  "colKey": {
+    "message": "Клавиша"
+  },
+  "colVal": {
+    "message": "Значение / Шаг"
+  },
+  "colDel": {
+    "message": "Удалить"
+  },
+  "actionSlower": {
+    "message": "Медленнее (Slower)"
+  },
+  "actionFaster": {
+    "message": "Быстрее (Faster)"
+  },
+  "actionRewind": {
+    "message": "Назад (Rewind)"
+  },
+  "actionAdvance": {
+    "message": "Вперёд (Advance)"
+  },
+  "actionReset": {
+    "message": "Сброс 1.0x (Reset)"
+  },
+  "actionFast": {
+    "message": "Быстрая скорость (Preferred speed)"
+  },
+  "actionMuted": {
+    "message": "Без звука (Mute)"
+  },
+  "actionSofter": {
+    "message": "Тише (Decrease volume)"
+  },
+  "actionLouder": {
+    "message": "Громче (Increase volume)"
+  },
+  "actionPause": {
+    "message": "Пауза / Воспр. (Pause)"
+  },
+  "actionMark": {
+    "message": "Поставить метку (Set marker)"
+  },
+  "actionJump": {
+    "message": "Перейти к метке (Jump to marker)"
+  },
+  "actionDisplay": {
+    "message": "Показать/Скрыть панель"
+  },
+  "placeholderPressKey": {
+    "message": "нажмите клавишу"
+  },
+  "placeholderValue": {
+    "message": "значение (0.10)"
+  },
+  "placeholderSiteRule": {
+    "message": "youtube.com или /regex/"
+  },
+  "placeholderGlobal": {
+    "message": "(глобально)"
+  },
+  "errInvalidRegex": {
+    "message": "Ошибка: неверное регулярное выражение \"$1\"."
+  },
+  "errSpeedRange": {
+    "message": "Ошибка: скорость для \"$1\" должна быть от $2 до $3."
+  },
+  "errCssSyntax": {
+    "message": "Ошибка: синтаксическая ошибка в CSS."
+  },
+  "errCssLimit": {
+    "message": "Ошибка: CSS превышает лимит 8 КБ ($1 КБ)."
+  },
+  "errSaveFailed": {
+    "message": "Ошибка: не удалось сохранить настройки"
+  },
+  "errSaveException": {
+    "message": "Ошибка сохранения: $1"
+  },
+  "errLoadOptions": {
+    "message": "Ошибка загрузки: $1"
+  },
+  "statusRestoringDefaults": {
+    "message": "Восстановление настроек..."
+  },
+  "statusDefaultsRestored": {
+    "message": "Настройки по умолчанию восстановлены"
+  },
+  "errRestoreDefaults": {
+    "message": "Ошибка сброса: $1"
+  },
+  "statusExported": {
+    "message": "Настройки экспортированы"
+  },
+  "errExport": {
+    "message": "Ошибка экспорта: $1"
+  },
+  "statusImported": {
+    "message": "Настройки импортированы"
+  },
+  "errImport": {
+    "message": "Ошибка импорта: $1"
+  },
+  "errInvalidJson": {
+    "message": "Файл не является корректным JSON"
+  },
+  "errInvalidSettingsFile": {
+    "message": "Неверный файл настроек"
+  },
+  "errImportWrite": {
+    "message": "Не удалось сохранить импортированные настройки"
+  },
+  "actionTemporarySpeed": {
+    "message": "Удержание врем. скорости"
+  },
+  "actionPip": {
+    "message": "Картинка в картинке (PiP)"
+  },
+  "actionCinema": {
+    "message": "Режим кинотеатра (Cinema)"
+  },
+  "actionLoop": {
+    "message": "Петля A-B (Loop)"
+  },
+  "btnPipText": {
+    "message": "PiP"
+  },
+  "btnPipTitle": {
+    "message": "Переключить картинку в картинке"
+  },
+  "btnCinemaText": {
+    "message": "Кино"
+  },
+  "btnCinemaTitle": {
+    "message": "Вкл/выкл затемнение экрана"
+  },
+  "btnLoopATitle": {
+    "message": "Задать начало A"
+  },
+  "btnLoopBTitle": {
+    "message": "Задать конец B"
+  },
+  "btnLoopClearTitle": {
+    "message": "Сбросить петлю A-B"
+  },
+  "audioBoostTitle": {
+    "message": "Усиление звука"
+  },
+  "audioCompressorText": {
+    "message": "Ночь"
+  },
+  "audioCompressorTitle": {
+    "message": "Ночной режим: выравнивание громкости"
+  },
+  "audioMonoText": {
+    "message": "Моно"
+  },
+  "audioMonoTitle": {
+    "message": "Объединить в моно"
+  },
+  "audioResetTitle": {
+    "message": "Сбросить звук"
+  },
+  "toastPip": {
+    "message": "PiP переключён"
+  },
+  "toastCinema": {
+    "message": "Режим кино переключён"
+  },
+  "toastLoopA": {
+    "message": "Точка A задана"
+  },
+  "toastLoopB": {
+    "message": "Точка B задана — повтор"
+  },
+  "toastLoopClear": {
+    "message": "Петля A-B сброшена"
+  },
+  "toastAudioReset": {
+    "message": "Настройки звука сброшены"
+  },
+  "openSidePanelTitle": {
+    "message": "Открыть на боковой панели"
+  }
+}

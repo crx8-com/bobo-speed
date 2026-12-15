@@ -1,0 +1,392 @@
+{
+  "extName": {
+    "message": "影片倍速播放加速/16倍速/聲音增強/AB循環/子母畫面快捷鍵-波波倍速",
+    "description": "擴充功能顯示名稱"
+  },
+  "shortName": {
+    "message": "波波倍速",
+    "description": "擴充功能簡短名稱"
+  },
+  "extDesc": {
+    "message": "全網HTML5影片倍速控制與聲音增強！支援0.1x至16x無級調速、音量放大300%、夜間壓縮、AB片段循環、子母畫面與按住臨時倍速快捷鍵，線上課程高效省時！",
+    "description": "擴充功能描述"
+  },
+  "popupTitle": {
+    "message": "波波倍速"
+  },
+  "statusReady": {
+    "message": "就緒"
+  },
+  "statusUnconnected": {
+    "message": "未連線"
+  },
+  "statusSystemPage": {
+    "message": "系統頁面"
+  },
+  "statusPlaying": {
+    "message": "媒體播放中"
+  },
+  "statusPageReady": {
+    "message": "頁面就緒"
+  },
+  "toggleExtTitle": {
+    "message": "啟用/停用擴充功能"
+  },
+  "extEnabledTitle": {
+    "message": "擴充功能已啟用 (點擊停用)"
+  },
+  "extDisabledTitle": {
+    "message": "擴充功能已停用 (點擊啟用)"
+  },
+  "openOptionsTitle": {
+    "message": "詳細設定"
+  },
+  "speedLabel": {
+    "message": "播放倍速"
+  },
+  "decreaseSpeedTitle": {
+    "message": "減速 0.1×"
+  },
+  "increaseSpeedTitle": {
+    "message": "加速 0.1×"
+  },
+  "resetSpeedTitle": {
+    "message": "重設為 1.0× 原速"
+  },
+  "resetSpeedText": {
+    "message": "1.00× 原速"
+  },
+  "quickPresetsTitle": {
+    "message": "快速預設"
+  },
+  "rewind10sTitle": {
+    "message": "倒轉 10 秒"
+  },
+  "forward10sTitle": {
+    "message": "快轉 10 秒"
+  },
+  "toggleHudTitle": {
+    "message": "顯示/隱藏頁面懸浮控制器"
+  },
+  "toggleHudText": {
+    "message": "浮層"
+  },
+  "toastSpeed": {
+    "message": "速度: $1×"
+  },
+  "toastReset": {
+    "message": "已重設為 1.00× 原速"
+  },
+  "toastSwitched": {
+    "message": "已切換至 $1×"
+  },
+  "toastRewind10": {
+    "message": "倒轉 10 秒 ⏪"
+  },
+  "toastForward10": {
+    "message": "快轉 10 秒 ⏩"
+  },
+  "toastToggleHud": {
+    "message": "已切換懸浮控制器顯示"
+  },
+  "toastExtActivated": {
+    "message": "擴充功能已啟用"
+  },
+  "toastExtDisabled": {
+    "message": "擴充功能已停用 (重新整理後生效)"
+  },
+  "reviewTitle": {
+    "message": "⚡ 波波倍速用得順手嗎？"
+  },
+  "reviewDesc": {
+    "message": "純淨無廣告、開源免費，給個 5 星好評就是最大的支持！"
+  },
+  "reviewDescSaved": {
+    "message": "已幫你省下 $MIN$ 分鐘。純淨無廣告、開源免費，給個 5 星好評就是最大的支持！",
+    "placeholders": {
+      "min": {
+        "content": "$1"
+      }
+    }
+  },
+  "reviewDescSavedHours": {
+    "message": "已幫你省下 $HOURS$ 小時。純淨無廣告、開源免費，給個 5 星好評就是最大的支持！",
+    "placeholders": {
+      "hours": {
+        "content": "$1"
+      }
+    }
+  },
+  "reviewDescSavedDays": {
+    "message": "已幫你省下 $DAYS$ 天。純淨無廣告、開源免費，給個 5 星好評就是最大的支持！",
+    "placeholders": {
+      "days": {
+        "content": "$1"
+      }
+    }
+  },
+  "reviewDismissTitle": {
+    "message": "不再提示"
+  },
+  "reviewRateBtn": {
+    "message": "⭐ 給個 5 星好評"
+  },
+  "reviewRateBtnTwoStep": {
+    "message": "👍 挺順手，給個好評"
+  },
+  "reviewIssueBtn": {
+    "message": "💬 遇到問題"
+  },
+  "reviewLaterBtn": {
+    "message": "稍後"
+  },
+  "reviewOptionsBtn": {
+    "message": "前往設定 / 回饋"
+  },
+  "reviewCloseBtn": {
+    "message": "關閉"
+  },
+  "reviewIssueDesc": {
+    "message": "抱歉造成不便，可寄信至 support@tihub.com 或在設定頁複製診斷日誌聯繫我們排查。"
+  },
+  "optionsPageTitle": {
+    "message": "波波倍速 - 設定"
+  },
+  "brandTag": {
+    "message": "影片調速神器"
+  },
+  "saveBtnTitle": {
+    "message": "儲存所有變更"
+  },
+  "saveBtnText": {
+    "message": "儲存設定"
+  },
+  "prefSectionTitle": {
+    "message": "功能偏好"
+  },
+  "prefSectionDesc": {
+    "message": "設定音訊與影片播放、狀態記憶及快捷鍵獨佔行為"
+  },
+  "rememberSpeedTitle": {
+    "message": "記憶播放倍速"
+  },
+  "rememberSpeedDesc": {
+    "message": "自動將最新使用的倍速套用到後續開啟的所有新影片。"
+  },
+  "audioBooleanTitle": {
+    "message": "音訊調速支援"
+  },
+  "audioBooleanDesc": {
+    "message": "為網頁中的純音訊播放元素（<audio>）也啟用倍速控制器。"
+  },
+  "startHiddenTitle": {
+    "message": "預設隱藏懸浮控制器"
+  },
+  "startHiddenDesc": {
+    "message": "頁面載入時隱藏影片浮層，僅在按下快捷鍵時顯示。"
+  },
+  "exclusiveKeysTitle": {
+    "message": "快捷鍵獨佔模式"
+  },
+  "exclusiveKeysDesc": {
+    "message": "攔截按鍵冒泡，防止影片網站內建快捷鍵與調速衝突。"
+  },
+  "shortcutsSectionTitle": {
+    "message": "快捷鍵中心"
+  },
+  "shortcutsSectionDesc": {
+    "message": "系統預置了最常用的預設快捷鍵。點擊輸入框並按下任意鍵即可修改；按 Backspace 或 Esc 清空。"
+  },
+  "addShortcutTitle": {
+    "message": "新增自訂快捷鍵規則"
+  },
+  "addShortcutText": {
+    "message": "新增按鍵綁定"
+  },
+  "colAction": {
+    "message": "執行動作"
+  },
+  "colKey": {
+    "message": "對應快捷鍵"
+  },
+  "colVal": {
+    "message": "步進 / 數值"
+  },
+  "colDel": {
+    "message": "操作"
+  },
+  "actionSlower": {
+    "message": "減慢速度 (Slower)"
+  },
+  "actionFaster": {
+    "message": "增加速度 (Faster)"
+  },
+  "actionRewind": {
+    "message": "倒轉 (Rewind)"
+  },
+  "actionAdvance": {
+    "message": "快轉 (Advance)"
+  },
+  "actionReset": {
+    "message": "恢復原速 1.0x (Reset)"
+  },
+  "actionFast": {
+    "message": "切換預設速度 (Preferred speed)"
+  },
+  "actionMuted": {
+    "message": "靜音開關 (Mute)"
+  },
+  "actionSofter": {
+    "message": "降低音量 (Decrease volume)"
+  },
+  "actionLouder": {
+    "message": "增加音量 (Increase volume)"
+  },
+  "actionPause": {
+    "message": "暫停/播放 (Pause)"
+  },
+  "actionMark": {
+    "message": "記錄時間點 (Set marker)"
+  },
+  "actionJump": {
+    "message": "跳轉到時間點 (Jump to marker)"
+  },
+  "actionDisplay": {
+    "message": "顯示/隱藏懸浮控制器 (Toggle controller)"
+  },
+  "placeholderPressKey": {
+    "message": "按下按鍵"
+  },
+  "placeholderValue": {
+    "message": "數值 (0.10)"
+  },
+  "placeholderSiteRule": {
+    "message": "youtube.com 或 /正則/"
+  },
+  "placeholderGlobal": {
+    "message": "(全域)"
+  },
+  "errInvalidRegex": {
+    "message": "錯誤：網站規則正則表達式無效 \"$1\"，無法儲存。"
+  },
+  "errSpeedRange": {
+    "message": "錯誤：\"$1\" 的倍速必須在 $2 到 $3 之間。"
+  },
+  "errCssSyntax": {
+    "message": "錯誤：自訂 CSS 存在語法錯誤，請修復後再儲存。"
+  },
+  "errCssLimit": {
+    "message": "錯誤：自訂 CSS 超過 8KB 儲存限制 ($1KB)，請精簡。"
+  },
+  "errSaveFailed": {
+    "message": "錯誤：儲存設定失敗"
+  },
+  "errSaveException": {
+    "message": "儲存設定失敗：$1"
+  },
+  "errLoadOptions": {
+    "message": "載入設定失敗：$1"
+  },
+  "statusRestoringDefaults": {
+    "message": "正在恢復預設設定..."
+  },
+  "statusDefaultsRestored": {
+    "message": "已恢復預設設定"
+  },
+  "errRestoreDefaults": {
+    "message": "恢復預設設定失敗：$1"
+  },
+  "statusExported": {
+    "message": "設定已匯出"
+  },
+  "errExport": {
+    "message": "匯出設定失敗：$1"
+  },
+  "statusImported": {
+    "message": "設定匯入成功"
+  },
+  "errImport": {
+    "message": "匯入失敗：$1"
+  },
+  "errInvalidJson": {
+    "message": "檔案不是有效的 JSON 格式"
+  },
+  "errInvalidSettingsFile": {
+    "message": "檔案不是有效的倍速控制器設定檔"
+  },
+  "errImportWrite": {
+    "message": "寫入匯入的設定失敗"
+  },
+  "actionTemporarySpeed": {
+    "message": "按住臨時倍速 (Hold speed)"
+  },
+  "actionPip": {
+    "message": "子母畫面 (PiP)"
+  },
+  "actionCinema": {
+    "message": "劇院暗幕 (Cinema)"
+  },
+  "actionLoop": {
+    "message": "A-B 片段循環 (Loop)"
+  },
+  "btnPipText": {
+    "message": "子母畫面"
+  },
+  "btnPipTitle": {
+    "message": "切換子母畫面"
+  },
+  "btnCinemaText": {
+    "message": "暗幕"
+  },
+  "btnCinemaTitle": {
+    "message": "開啟/關閉劇院暗幕"
+  },
+  "btnLoopATitle": {
+    "message": "設循環起點 A"
+  },
+  "btnLoopBTitle": {
+    "message": "設循環終點 B"
+  },
+  "btnLoopClearTitle": {
+    "message": "清除 A-B 循環"
+  },
+  "audioBoostTitle": {
+    "message": "聲音增強"
+  },
+  "audioCompressorText": {
+    "message": "夜間壓縮"
+  },
+  "audioCompressorTitle": {
+    "message": "夜間模式：平衡大小音量"
+  },
+  "audioMonoText": {
+    "message": "單聲道"
+  },
+  "audioMonoTitle": {
+    "message": "合併為單聲道"
+  },
+  "audioResetTitle": {
+    "message": "重設聲音增強"
+  },
+  "toastPip": {
+    "message": "已切換子母畫面"
+  },
+  "toastCinema": {
+    "message": "已切換劇院暗幕"
+  },
+  "toastLoopA": {
+    "message": "已標記起點 A"
+  },
+  "toastLoopB": {
+    "message": "已設終點 B，開始循環"
+  },
+  "toastLoopClear": {
+    "message": "已清除 A-B 循環"
+  },
+  "toastAudioReset": {
+    "message": "已重設聲音增強"
+  },
+  "openSidePanelTitle": {
+    "message": "在側邊欄開啟"
+  }
+}

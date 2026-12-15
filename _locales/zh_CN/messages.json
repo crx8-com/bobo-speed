@@ -1,0 +1,392 @@
+{
+  "extName": {
+    "message": "视频倍速播放加速/16倍速/声音增强/AB循环/画中画快捷键-波波倍速",
+    "description": "扩展显示名称"
+  },
+  "shortName": {
+    "message": "波波倍速",
+    "description": "扩展简短名称"
+  },
+  "extDesc": {
+    "message": "全网HTML5视频倍速控制与声音增强！支持0.1x至16x无级调速、音量放大300%、夜间压缩、AB片段循环、画中画与按住临时倍速快捷键，网课学习追剧高效省时！",
+    "description": "扩展描述"
+  },
+  "popupTitle": {
+    "message": "波波倍速"
+  },
+  "statusReady": {
+    "message": "就绪"
+  },
+  "statusUnconnected": {
+    "message": "未连接"
+  },
+  "statusSystemPage": {
+    "message": "系统页面"
+  },
+  "statusPlaying": {
+    "message": "媒体播放中"
+  },
+  "statusPageReady": {
+    "message": "页面就绪"
+  },
+  "toggleExtTitle": {
+    "message": "启用/禁用扩展"
+  },
+  "extEnabledTitle": {
+    "message": "扩展已启用 (点击禁用)"
+  },
+  "extDisabledTitle": {
+    "message": "扩展已禁用 (点击启用)"
+  },
+  "openOptionsTitle": {
+    "message": "详细设置"
+  },
+  "speedLabel": {
+    "message": "播放倍速"
+  },
+  "decreaseSpeedTitle": {
+    "message": "减速 0.1×"
+  },
+  "increaseSpeedTitle": {
+    "message": "加速 0.1×"
+  },
+  "resetSpeedTitle": {
+    "message": "复位至 1.0× 原速"
+  },
+  "resetSpeedText": {
+    "message": "1.00× 原速"
+  },
+  "quickPresetsTitle": {
+    "message": "快速预设"
+  },
+  "rewind10sTitle": {
+    "message": "快退 10 秒"
+  },
+  "forward10sTitle": {
+    "message": "快进 10 秒"
+  },
+  "toggleHudTitle": {
+    "message": "显示/隐藏页面悬浮球"
+  },
+  "toggleHudText": {
+    "message": "浮层"
+  },
+  "toastSpeed": {
+    "message": "速度: $1×"
+  },
+  "toastReset": {
+    "message": "已重置为 1.00× 原速"
+  },
+  "toastSwitched": {
+    "message": "已切换至 $1×"
+  },
+  "toastRewind10": {
+    "message": "快退 10 秒 ⏪"
+  },
+  "toastForward10": {
+    "message": "快进 10 秒 ⏩"
+  },
+  "toastToggleHud": {
+    "message": "切换悬浮控制器显示"
+  },
+  "toastExtActivated": {
+    "message": "扩展已激活"
+  },
+  "toastExtDisabled": {
+    "message": "扩展已停用 (需刷新生效)"
+  },
+  "reviewTitle": {
+    "message": "⚡ 波波倍速用得顺手吗？"
+  },
+  "reviewDesc": {
+    "message": "纯净无广告、开源免费，给个 5 星好评就是最大的支持！"
+  },
+  "reviewDescSaved": {
+    "message": "已帮你省下 $MIN$ 分钟。纯净无广告、开源免费，给个 5 星好评就是最大的支持！",
+    "placeholders": {
+      "min": {
+        "content": "$1"
+      }
+    }
+  },
+  "reviewDescSavedHours": {
+    "message": "已帮你省下 $HOURS$ 小时。纯净无广告、开源免费，给个 5 星好评就是最大的支持！",
+    "placeholders": {
+      "hours": {
+        "content": "$1"
+      }
+    }
+  },
+  "reviewDescSavedDays": {
+    "message": "已帮你省下 $DAYS$ 天。纯净无广告、开源免费，给个 5 星好评就是最大的支持！",
+    "placeholders": {
+      "days": {
+        "content": "$1"
+      }
+    }
+  },
+  "reviewDismissTitle": {
+    "message": "不再提示"
+  },
+  "reviewRateBtn": {
+    "message": "⭐ 给个 5 星好评"
+  },
+  "reviewRateBtnTwoStep": {
+    "message": "👍 挺顺手，给个好评"
+  },
+  "reviewIssueBtn": {
+    "message": "💬 遇到问题"
+  },
+  "reviewLaterBtn": {
+    "message": "稍后"
+  },
+  "reviewOptionsBtn": {
+    "message": "去设置 / 反馈"
+  },
+  "reviewCloseBtn": {
+    "message": "关闭"
+  },
+  "reviewIssueDesc": {
+    "message": "抱歉带来不便，可发邮件至 support@tihub.com 或在设置页复制诊断日志联系我们排查。"
+  },
+  "optionsPageTitle": {
+    "message": "波波倍速 - 设置"
+  },
+  "brandTag": {
+    "message": "视频调速神器"
+  },
+  "saveBtnTitle": {
+    "message": "保存所有修改"
+  },
+  "saveBtnText": {
+    "message": "保存配置"
+  },
+  "prefSectionTitle": {
+    "message": "功能偏好"
+  },
+  "prefSectionDesc": {
+    "message": "配置音视频播放、状态记忆及键盘独占响应行为"
+  },
+  "rememberSpeedTitle": {
+    "message": "记忆播放倍速"
+  },
+  "rememberSpeedDesc": {
+    "message": "自动将最新使用的调速应用到后续打开的所有新视频。"
+  },
+  "audioBooleanTitle": {
+    "message": "音频调速支持"
+  },
+  "audioBooleanDesc": {
+    "message": "为网页中的纯音频播放元素（<audio>）也启用倍速控制器。"
+  },
+  "startHiddenTitle": {
+    "message": "默认隐藏浮层控制器"
+  },
+  "startHiddenDesc": {
+    "message": "页面加载时隐藏视频浮层，仅在按下快捷键时显示。"
+  },
+  "exclusiveKeysTitle": {
+    "message": "快捷键独占模式"
+  },
+  "exclusiveKeysDesc": {
+    "message": "拦截按键冒泡，防止视频网站自带快捷键与调速冲突。"
+  },
+  "shortcutsSectionTitle": {
+    "message": "快捷键中心"
+  },
+  "shortcutsSectionDesc": {
+    "message": "系统预置了最常用的默认快捷键。点击输入框并按下键盘任意键即可修改；按 Backspace 或 Esc 清空。"
+  },
+  "addShortcutTitle": {
+    "message": "添加自定义快捷键规则"
+  },
+  "addShortcutText": {
+    "message": "新增按键绑定"
+  },
+  "colAction": {
+    "message": "执行动作"
+  },
+  "colKey": {
+    "message": "对应快捷键"
+  },
+  "colVal": {
+    "message": "步进 / 数值"
+  },
+  "colDel": {
+    "message": "操作"
+  },
+  "actionSlower": {
+    "message": "减慢速度 (Slower)"
+  },
+  "actionFaster": {
+    "message": "增加速度 (Faster)"
+  },
+  "actionRewind": {
+    "message": "快退 (Rewind)"
+  },
+  "actionAdvance": {
+    "message": "快进 (Advance)"
+  },
+  "actionReset": {
+    "message": "恢复原速 1.0x (Reset)"
+  },
+  "actionFast": {
+    "message": "切换预设速度 (Preferred speed)"
+  },
+  "actionMuted": {
+    "message": "静音开关 (Mute)"
+  },
+  "actionSofter": {
+    "message": "降低音量 (Decrease volume)"
+  },
+  "actionLouder": {
+    "message": "增加音量 (Increase volume)"
+  },
+  "actionPause": {
+    "message": "暂停/播放 (Pause)"
+  },
+  "actionMark": {
+    "message": "记录时间点 (Set marker)"
+  },
+  "actionJump": {
+    "message": "跳转到时间点 (Jump to marker)"
+  },
+  "actionDisplay": {
+    "message": "显隐浮层控制器 (Toggle controller)"
+  },
+  "placeholderPressKey": {
+    "message": "按下按键"
+  },
+  "placeholderValue": {
+    "message": "数值 (0.10)"
+  },
+  "placeholderSiteRule": {
+    "message": "youtube.com 或 /正则/"
+  },
+  "placeholderGlobal": {
+    "message": "(全局)"
+  },
+  "errInvalidRegex": {
+    "message": "错误：站点规则正则表达式无效 \"$1\"，无法保存。"
+  },
+  "errSpeedRange": {
+    "message": "错误：\"$1\" 的倍速必须在 $2 到 $3 之间。"
+  },
+  "errCssSyntax": {
+    "message": "错误：自定义 CSS 存在语法错误，请修复后再保存。"
+  },
+  "errCssLimit": {
+    "message": "错误：自定义 CSS 超过 8KB 存储限制 ($1KB)，请精简。"
+  },
+  "errSaveFailed": {
+    "message": "错误：保存设置到存储失败"
+  },
+  "errSaveException": {
+    "message": "保存设置失败：$1"
+  },
+  "errLoadOptions": {
+    "message": "加载设置失败：$1"
+  },
+  "statusRestoringDefaults": {
+    "message": "正在恢复默认设置..."
+  },
+  "statusDefaultsRestored": {
+    "message": "已恢复默认设置"
+  },
+  "errRestoreDefaults": {
+    "message": "恢复默认设置失败：$1"
+  },
+  "statusExported": {
+    "message": "设置已导出"
+  },
+  "errExport": {
+    "message": "导出设置失败：$1"
+  },
+  "statusImported": {
+    "message": "设置导入成功"
+  },
+  "errImport": {
+    "message": "导入失败：$1"
+  },
+  "errInvalidJson": {
+    "message": "文件不是有效的 JSON 格式"
+  },
+  "errInvalidSettingsFile": {
+    "message": "文件不是有效的倍速控制器配置文件"
+  },
+  "errImportWrite": {
+    "message": "写入导入的设置失败"
+  },
+  "actionTemporarySpeed": {
+    "message": "按住临时倍速 (Hold speed)"
+  },
+  "actionPip": {
+    "message": "画中画 (PiP)"
+  },
+  "actionCinema": {
+    "message": "影院暗幕 (Cinema)"
+  },
+  "actionLoop": {
+    "message": "A-B 片段循环 (Loop)"
+  },
+  "btnPipText": {
+    "message": "画中画"
+  },
+  "btnPipTitle": {
+    "message": "切换画中画播放"
+  },
+  "btnCinemaText": {
+    "message": "暗幕"
+  },
+  "btnCinemaTitle": {
+    "message": "开启/关闭影院聚光灯暗幕"
+  },
+  "btnLoopATitle": {
+    "message": "设循环起点 A"
+  },
+  "btnLoopBTitle": {
+    "message": "设循环终点 B"
+  },
+  "btnLoopClearTitle": {
+    "message": "清除 A-B 循环"
+  },
+  "audioBoostTitle": {
+    "message": "声音增强"
+  },
+  "audioCompressorText": {
+    "message": "夜间压缩"
+  },
+  "audioCompressorTitle": {
+    "message": "夜间模式：压低突发高音、抬高人声"
+  },
+  "audioMonoText": {
+    "message": "单声道"
+  },
+  "audioMonoTitle": {
+    "message": "左右声道合并为单声道"
+  },
+  "audioResetTitle": {
+    "message": "重置声音增强"
+  },
+  "toastPip": {
+    "message": "已切换画中画"
+  },
+  "toastCinema": {
+    "message": "已切换影院暗幕"
+  },
+  "toastLoopA": {
+    "message": "已标记循环起点 A"
+  },
+  "toastLoopB": {
+    "message": "已设终点 B，开始循环"
+  },
+  "toastLoopClear": {
+    "message": "已清除 A-B 循环"
+  },
+  "toastAudioReset": {
+    "message": "已重置声音增强"
+  },
+  "openSidePanelTitle": {
+    "message": "在侧边栏打开"
+  }
+}

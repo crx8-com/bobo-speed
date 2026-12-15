@@ -1,0 +1,392 @@
+{
+  "extName": {
+    "message": "동영상 16배속/소리 증폭/AB 구간반복/PiP-BoBo",
+    "description": "확장 프로그램 표시 이름"
+  },
+  "shortName": {
+    "message": "BoBo Speed",
+    "description": "확장 프로그램 짧은 이름"
+  },
+  "extDesc": {
+    "message": "HTML5 동영상을 0.1배~16배까지 자유롭게 배속 조절! 길게 눌러 임시 배속, 300% 볼륨 증폭, 야간 압축, A-B 구간 반복 및 PiP를 지원합니다.",
+    "description": "확장 프로그램 설명"
+  },
+  "popupTitle": {
+    "message": "BoBo Speed"
+  },
+  "statusReady": {
+    "message": "준비됨"
+  },
+  "statusUnconnected": {
+    "message": "연결 안 됨"
+  },
+  "statusSystemPage": {
+    "message": "시스템 페이지"
+  },
+  "statusPlaying": {
+    "message": "미디어 재생 중"
+  },
+  "statusPageReady": {
+    "message": "페이지 준비됨"
+  },
+  "toggleExtTitle": {
+    "message": "확장 프로그램 사용/중지"
+  },
+  "extEnabledTitle": {
+    "message": "사용 중 (클릭하여 중지)"
+  },
+  "extDisabledTitle": {
+    "message": "중지됨 (클릭하여 사용)"
+  },
+  "openOptionsTitle": {
+    "message": "설정"
+  },
+  "speedLabel": {
+    "message": "재생 속도"
+  },
+  "decreaseSpeedTitle": {
+    "message": "0.1× 느리게"
+  },
+  "increaseSpeedTitle": {
+    "message": "0.1× 빠르게"
+  },
+  "resetSpeedTitle": {
+    "message": "1.0× 기본 속도로 재설정"
+  },
+  "resetSpeedText": {
+    "message": "1.00× 기본"
+  },
+  "quickPresetsTitle": {
+    "message": "빠른 프리셋"
+  },
+  "rewind10sTitle": {
+    "message": "10초 뒤로"
+  },
+  "forward10sTitle": {
+    "message": "10초 앞으로"
+  },
+  "toggleHudTitle": {
+    "message": "플로팅 컨트롤러 표시/숨기기"
+  },
+  "toggleHudText": {
+    "message": "오버레이"
+  },
+  "toastSpeed": {
+    "message": "속도: $1×"
+  },
+  "toastReset": {
+    "message": "1.00× 기본 속도로 재설정됨"
+  },
+  "toastSwitched": {
+    "message": "$1×(으)로 전환됨"
+  },
+  "toastRewind10": {
+    "message": "10초 뒤로 ⏪"
+  },
+  "toastForward10": {
+    "message": "10초 앞으로 ⏩"
+  },
+  "toastToggleHud": {
+    "message": "플로팅 컨트롤러 전환됨"
+  },
+  "toastExtActivated": {
+    "message": "확장 프로그램 활성화됨"
+  },
+  "toastExtDisabled": {
+    "message": "비활성화됨 (새로고침 필요)"
+  },
+  "reviewTitle": {
+    "message": "⚡ BoBo Speed가 마음에 드시나요?"
+  },
+  "reviewDesc": {
+    "message": "광고 없는 오픈소스! 별 5개 리뷰가 큰 힘이 됩니다."
+  },
+  "reviewDescSaved": {
+    "message": "지금까지 $MIN$분을 절약했어요. 광고 없는 오픈소스입니다. 별점 5개 리뷰가 가장 큰 응원이에요!",
+    "placeholders": {
+      "min": {
+        "content": "$1"
+      }
+    }
+  },
+  "reviewDescSavedHours": {
+    "message": "지금까지 $HOURS$시간을 절약했어요. 광고 없는 오픈소스입니다. 별점 5개 리뷰가 가장 큰 응원이에요!",
+    "placeholders": {
+      "hours": {
+        "content": "$1"
+      }
+    }
+  },
+  "reviewDescSavedDays": {
+    "message": "지금까지 $DAYS$일을 절약했어요. 광고 없는 오픈소스입니다. 별점 5개 리뷰가 가장 큰 응원이에요!",
+    "placeholders": {
+      "days": {
+        "content": "$1"
+      }
+    }
+  },
+  "reviewDismissTitle": {
+    "message": "다시 보지 않기"
+  },
+  "reviewRateBtn": {
+    "message": "⭐ 별 5개 남기기"
+  },
+  "reviewRateBtnTwoStep": {
+    "message": "👍 좋아요!"
+  },
+  "reviewIssueBtn": {
+    "message": "💬 문제 신고"
+  },
+  "reviewLaterBtn": {
+    "message": "나중에"
+  },
+  "reviewOptionsBtn": {
+    "message": "설정 / 피드백"
+  },
+  "reviewCloseBtn": {
+    "message": "닫기"
+  },
+  "reviewIssueDesc": {
+    "message": "불편을 드려 죄송합니다. support@tihub.com으로 문의하시거나 설정에서 진단 로그를 확인해 주세요."
+  },
+  "optionsPageTitle": {
+    "message": "BoBo Speed - 설정"
+  },
+  "brandTag": {
+    "message": "비디오 속도 컨트롤러"
+  },
+  "saveBtnTitle": {
+    "message": "모든 변경 사항 저장"
+  },
+  "saveBtnText": {
+    "message": "설정 저장"
+  },
+  "prefSectionTitle": {
+    "message": "기본 설정"
+  },
+  "prefSectionDesc": {
+    "message": "재생, 속도 기억 및 단축키 독점 동작을 설정합니다"
+  },
+  "rememberSpeedTitle": {
+    "message": "재생 속도 기억"
+  },
+  "rememberSpeedDesc": {
+    "message": "마지막으로 사용한 속도를 새 동영상에 자동으로 적용합니다."
+  },
+  "audioBooleanTitle": {
+    "message": "오디오 요소 지원"
+  },
+  "audioBooleanDesc": {
+    "message": "웹 페이지의 순수 오디오(<audio>) 요소에도 속도 컨트롤러를 사용합니다."
+  },
+  "startHiddenTitle": {
+    "message": "컨트롤러 기본 숨김"
+  },
+  "startHiddenDesc": {
+    "message": "페이지 로드 시 숨기고 단축키를 누를 때만 표시합니다."
+  },
+  "exclusiveKeysTitle": {
+    "message": "단축키 독점 모드"
+  },
+  "exclusiveKeysDesc": {
+    "message": "키 이벤트 버블링을 차단하여 사이트 기본 단축키와의 충돌을 방지합니다."
+  },
+  "shortcutsSectionTitle": {
+    "message": "단축키 설정"
+  },
+  "shortcutsSectionDesc": {
+    "message": "입력란을 클릭하고 원하는 키를 눌러 변경하세요. Backspace 또는 Esc로 초기화합니다."
+  },
+  "addShortcutTitle": {
+    "message": "사용자 지정 단축키 추가"
+  },
+  "addShortcutText": {
+    "message": "단축키 추가"
+  },
+  "colAction": {
+    "message": "동작"
+  },
+  "colKey": {
+    "message": "단축키"
+  },
+  "colVal": {
+    "message": "단계 / 값"
+  },
+  "colDel": {
+    "message": "삭제"
+  },
+  "actionSlower": {
+    "message": "느리게 (Slower)"
+  },
+  "actionFaster": {
+    "message": "빠르게 (Faster)"
+  },
+  "actionRewind": {
+    "message": "되감기 (Rewind)"
+  },
+  "actionAdvance": {
+    "message": "빨리감기 (Advance)"
+  },
+  "actionReset": {
+    "message": "기본 속도 1.0x (Reset)"
+  },
+  "actionFast": {
+    "message": "선호 속도 (Preferred speed)"
+  },
+  "actionMuted": {
+    "message": "음소거 (Mute)"
+  },
+  "actionSofter": {
+    "message": "볼륨 낮추기 (Decrease volume)"
+  },
+  "actionLouder": {
+    "message": "볼륨 높이기 (Increase volume)"
+  },
+  "actionPause": {
+    "message": "일시정지/재생 (Pause)"
+  },
+  "actionMark": {
+    "message": "마커 설정 (Set marker)"
+  },
+  "actionJump": {
+    "message": "마커로 이동 (Jump to marker)"
+  },
+  "actionDisplay": {
+    "message": "컨트롤러 표시/숨기기 (Toggle)"
+  },
+  "placeholderPressKey": {
+    "message": "키 입력"
+  },
+  "placeholderValue": {
+    "message": "값 (0.10)"
+  },
+  "placeholderSiteRule": {
+    "message": "youtube.com 또는 /정규식/"
+  },
+  "placeholderGlobal": {
+    "message": "(전역)"
+  },
+  "errInvalidRegex": {
+    "message": "오류: 잘못된 사이트 규칙 정규식 \"$1\". 저장할 수 없습니다."
+  },
+  "errSpeedRange": {
+    "message": "오류: \"$1\"의 속도는 $2에서 $3 사이여야 합니다."
+  },
+  "errCssSyntax": {
+    "message": "오류: CSS 구문 오류가 있습니다. 수정 후 저장하세요."
+  },
+  "errCssLimit": {
+    "message": "오류: CSS가 8KB 제한($1KB)을 초과했습니다."
+  },
+  "errSaveFailed": {
+    "message": "오류: 설정 저장 실패"
+  },
+  "errSaveException": {
+    "message": "설정 저장 오류: $1"
+  },
+  "errLoadOptions": {
+    "message": "설정 로드 오류: $1"
+  },
+  "statusRestoringDefaults": {
+    "message": "기본값 복원 중..."
+  },
+  "statusDefaultsRestored": {
+    "message": "기본 설정이 복원되었습니다"
+  },
+  "errRestoreDefaults": {
+    "message": "복원 오류: $1"
+  },
+  "statusExported": {
+    "message": "설정을 내보냈습니다"
+  },
+  "errExport": {
+    "message": "내보내기 오류: $1"
+  },
+  "statusImported": {
+    "message": "설정을 가져왔습니다"
+  },
+  "errImport": {
+    "message": "가져오기 실패: $1"
+  },
+  "errInvalidJson": {
+    "message": "유효한 JSON 파일이 아닙니다"
+  },
+  "errInvalidSettingsFile": {
+    "message": "올바른 설정 파일이 아닙니다"
+  },
+  "errImportWrite": {
+    "message": "가져온 설정 저장 실패"
+  },
+  "actionTemporarySpeed": {
+    "message": "길게 눌러 임시 배속 (Hold)"
+  },
+  "actionPip": {
+    "message": "화면 속 화면 (PiP)"
+  },
+  "actionCinema": {
+    "message": "시네마 모드 (Cinema)"
+  },
+  "actionLoop": {
+    "message": "A-B 구간 반복 (Loop)"
+  },
+  "btnPipText": {
+    "message": "PiP"
+  },
+  "btnPipTitle": {
+    "message": "화면 속 화면 전환"
+  },
+  "btnCinemaText": {
+    "message": "시네마"
+  },
+  "btnCinemaTitle": {
+    "message": "시네마 어둡게 전환"
+  },
+  "btnLoopATitle": {
+    "message": "반복 시작점 A 설정"
+  },
+  "btnLoopBTitle": {
+    "message": "반복 종료점 B 설정"
+  },
+  "btnLoopClearTitle": {
+    "message": "A-B 반복 해제"
+  },
+  "audioBoostTitle": {
+    "message": "오디오 향상"
+  },
+  "audioCompressorText": {
+    "message": "야간 압축"
+  },
+  "audioCompressorTitle": {
+    "message": "야간 모드: 큰 소리 억제 및 대화 강조"
+  },
+  "audioMonoText": {
+    "message": "모노"
+  },
+  "audioMonoTitle": {
+    "message": "스테레오를 모노로 병합"
+  },
+  "audioResetTitle": {
+    "message": "오디오 설정 초기화"
+  },
+  "toastPip": {
+    "message": "화면 속 화면 전환됨"
+  },
+  "toastCinema": {
+    "message": "시네마 모드 전환됨"
+  },
+  "toastLoopA": {
+    "message": "반복 시작점 A 설정됨"
+  },
+  "toastLoopB": {
+    "message": "종료점 B 설정됨 — 반복 중"
+  },
+  "toastLoopClear": {
+    "message": "A-B 반복 해제됨"
+  },
+  "toastAudioReset": {
+    "message": "오디오 설정 초기화됨"
+  },
+  "openSidePanelTitle": {
+    "message": "사이드 패널에서 열기"
+  }
+}
